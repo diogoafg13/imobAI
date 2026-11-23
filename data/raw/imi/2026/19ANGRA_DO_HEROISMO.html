@@ -86,69 +86,88 @@
     <a href="#footer">Ir para o rodapé</a>
 </div>
 
+<!-- HEADER-->
+<header>
+
+
+
+
+    <!-- META_PROPERTIES -->
+    <meta id="pfstatic-url" name="pfstatic-url" content="https://static.portaldasfinancas.gov.pt/app/pfstatic_static/t2/">
+    <meta id="appstatic-url" name="appstatic-url" content="//static.portaldasfinancas.gov.pt/app/portalfin_static/">
+    <meta id="portalfin-url" name="portalfin-url" content="https://www.portaldasfinancas.gov.pt/">
+    <meta id="autentica-url" name="autentica-url" content="https://www.acesso.gov.pt/">
+
+
+
+
+    <!-- END META_PROPERTIES -->
+
+
+<!-- FONTS -->
+<link href='https://static.portaldasfinancas.gov.pt/app/pfstatic_static/t2/fonts/main.css' rel='stylesheet' type='text/css'>
+
+<link rel="stylesheet" href="https://static.portaldasfinancas.gov.pt/app/pfstatic_static/t2/css/actAs.css">
+
+<script src="https://static.portaldasfinancas.gov.pt/app/pfstatic_static/t2/js/pf-bundle-properties.js"></script>
+
+
+
+
+
+
+
+<div role="banner" class="pf-main-header ">
+
+    <div class="pf-main-header-head">
+        <div class="pf-container-wrapper">
+            <div class="pf-container-fluid">
+                                    <div class="pf-row pf-user-bar">
+                        <div class="pf-hidden-xs pf-col-sm-5">
+                            <div class="pf-date pf-user-welcome">
+                                Segunda-feira, 23 novembro 2026
+                            </div>
+                        </div>
+                        <div class="pf-col-xs-12 pf-col-sm-7 pf-logged-out-header">
+                            <ul class="pf-login pf-header-marginButtons">
+                                <li>
+                                    <a href="https://www.acesso.gov.pt/unauthed/novoUtilizadorForm?partID=PFIN&path=/at/html/index.html" class="pf-btn-outline">Registar-se</a>
+                                </li>
+                                <li>
+                                    <a href="https://sitfiscal.portaldasfinancas.gov.pt/geral/dashboard" class="pf-btn-default">Iniciar Sessão</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                            </div>
+        </div>
+    </div>
+
+    </div>
+
+
+
+
+
+
+
+<script src="https://static.portaldasfinancas.gov.pt/app/pfstatic_static/t2/js/lib/jQuery/jquery-3.7.1.min.js"></script>
+
+<!-- Bundle files configurations -->
+
+<script src="https://static.portaldasfinancas.gov.pt/app/pfstatic_static/t2/js/pf-bundle-headerOnly.js"></script>
+
+
+<!-- 2026-11-06T17:34:47Z | 3.4.1-6829 -->
+<!-- pfview-2.1.2-6749 -->
+<!-- atauth-2.2.1-14077 -->
+<!-- PFSTATIC-1.9.0-6751 -->
+</header>
+
 <table id="main_Table" cellpadding="0" cellspacing="0">
     <tr>
         <td class="left_margin"><img src="/pf/img/pixel.gif" height="500" width="2" alt="" title="" /></td>
         <td class="conteudo" valign="top">
-            <!-- HEADER-->
-            <script type="text/javascript">
-
-    /**
-     * Mensagem de Welcome a utilizador
-     */
-
-    function getWelcomeMessage(){
-        var currentdate = new Date();
-        var currentHour = currentdate.getHours();
-
-        var cumprimento = '';
-
-        if (currentHour >= 19 || currentHour < 6) {
-            cumprimento = 'Boa noite, ';
-        }
-        else if (currentHour >= 12 && currentHour < 19) {
-            cumprimento = 'Boa tarde, ';
-        }
-        else {
-            // currentHour >= 6 && currentHour < 12
-            cumprimento = 'Bom dia, ';
-        }
-        document.write(cumprimento);
-    }
-
-    /**
-     * Data
-     */
-
-    function getFormatedYar(number) {
-        return (number < 1000) ? number + 1900 : number;
-    }
-
-    function getFormatedDate() {
-        var now = new Date();
-        var days = ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado"];
-        var months = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
-        var date = now.getDate();
-        var today = days[now.getDay()] + ", " + date + " " + months[now.getMonth()] + " " + (getFormatedYar(now.getYear()));
-        document.write(today);
-    }
-
-</script>
-
-<table cellpadding="0" cellspacing="0" id="header">
-    <tr>
-                    <td class="left">
-                <script>getFormatedDate()</script>
-            </td>
-
-            <td class="header-middle-center logout-header">
-                <a href="https://www.acesso.gov.pt/unauthed/novoUtilizadorForm?partID=PFIN&path=/at/html/index.html" class="btn-outline" style="text-transform: none;">Registar-se</a>
-                <a href="//sitfiscal.portaldasfinancas.gov.pt/geral/dashboard" class="btn-default">Iniciar Sessão</a>
-            </td>
-        
-    </tr>
-</table>
-
             <!-- CONTEUDO -->
             <table cellpadding="0" cellspacing="0" id="main_area">
                 <tr>
@@ -300,7 +319,6 @@
 	}
 	
 	function onLoadBody () {
-					alert( 'Não existem taxas IMI definidas para o ano e Distrito que seleccionou.' );
 			}
 
 	function writeIt(str) {
@@ -326,7 +344,26 @@
 			</tr>
 	<tr class="iTR">
 		<td>
-							<strong><script>writeIt('Não existem taxas IMI definidas para o ano e Distrito que seleccionou.');</script></strong>
+							<table class="iT">
+					<tr class="iTR" align="center">
+						<th class="ccTD"><b>Código Municipio</b></th>
+						<th class="ccTD"><b>Município</b></th>
+																			<th class="ccTD"><b>Prédios Urbanos<br>Avaliados nos Termos<br>do CIMI</b></th>
+												<th class="ccTD"><b>Prédios Rústicos</b></th>
+						<th class="ccTD"><b>Taxas por freguesia</b></th>
+												<th class="ccTD"><b>Dedução fixa por agregado</b></th>
+						
+					</tr>
+											<tr align="center" class="iTR">
+							<td align="center" class="table_space">1903</td>
+							<td align="center" class="table_space">SANTA CRUZ DA GRACIOSA</td>
+							                                                        <td align="center" class="table_space"> 0,3000 % </td>
+                            							<td align="center" class="table_space"> 0,80 % </td>
+							<td align="center" class="table_space"></td>
+														<td align="center" class="table_space"><a href="external/matrizes/imi/consultaDeducao.action?anoConsulta=2026&codigoMunicipio=1903">+Info</a></td>
+							
+						</tr>
+									</table>
 					</td>
 	</tr>
 </table>
@@ -560,7 +597,7 @@
                     <td class="footer-font footer-color-gray-darker" id="footer-rgpd-content"></td>
                 </tr>
                 <tr>
-                    <td class="footer-font footer-color-gray-dark">Última atualização em 2026-10-30 | 3.3.17-hotfix-02-6801 | Autoridade Tributária e Aduaneira</td>
+                    <td class="footer-font footer-color-gray-dark">Última atualização em 2026-11-06 | 3.4.1-6829 | Autoridade Tributária e Aduaneira</td>
                 </tr>
 
             </table>

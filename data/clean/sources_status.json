@@ -1,5 +1,5 @@
 {
- "date": "20261116",
+ "date": "20261123",
  "ine": {
   "sales_price_annual": "sem código (config)",
   "building_permits": "sem código (config)",
@@ -49,8 +49,8 @@
   "dwellings_licensed_t2": "ok (9243 linhas, 2026-09) [dim_3=2 'T2']",
   "dwellings_licensed_t3": "ok (9243 linhas, 2026-09) [dim_3=3 'T3']",
   "dwellings_licensed_t4": "ok (9243 linhas, 2026-09) [dim_3=4 'T4 ou mais']",
-  "tourism_guests": "ok (19432 linhas, 2026-08) [dim_3=T 'Total']",
-  "tourism_guests_al": "ok (19432 linhas, 2026-08) [dim_3=02 'Alojamento local']",
+  "tourism_guests": "ok (19779 linhas, 2026-09) [dim_3=T 'Total']",
+  "tourism_guests_al": "ok (19779 linhas, 2026-09) [dim_3=02 'Alojamento local']",
   "tourism_occupancy": "ok (1388 linhas, 2025) [dim_3=T 'Total']",
   "construction_cost": "ok (321 linhas, 2026-09) [dim_3=T 'Total']",
   "construction_cost_materials": "ok (321 linhas, 2026-09) [dim_3=1 'Materiais']",
@@ -73,7 +73,7 @@
   "euribor_3m": "ok (394 pontos, 2026-10)",
   "euribor_6m": "ok (394 pontos, 2026-10)",
   "euribor_12m": "ok (394 pontos, 2026-10)",
-  "mortgage_rate_pt": "ok (321 pontos, 2026-09)",
+  "mortgage_rate_pt": "CACHE (HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=60))",
   "mortgage_volume_pt": "ok (285 pontos, 2026-09)",
   "mortgage_volume_pure_pt": "ok (110 pontos, 2026-09)",
   "mortgage_rate_pt_fix_f": "ok (321 pontos, 2026-09)",
@@ -91,10 +91,10 @@
   "imi_rates": "ok (cache: taxas de 2025; 2026 ainda incompleto)"
  },
  "turismo": {
-  "al_rnal": "ok (112111 registos, https://dadosabertos.turismodeportugal.pt/api/download/v1/items/4e62eb1977564991bd01e61d7aa8266f/csv?layers=6)"
+  "al_rnal": "ok (112186 registos, https://dadosabertos.turismodeportugal.pt/api/download/v1/items/4e62eb1977564991bd01e61d7aa8266f/csv?layers=6)"
  },
  "osm": {
-  "osm_points": "ok (school: 9373, health: 4354, station: 831; 2 quadrículas novas; 2 falhas ((36, -9, 37, -8): 502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter))"
+  "osm_points": "ok (school: 9373, health: 4354, station: 831; 2 quadrículas novas; 2 falhas ((36, -8, 37, -7): 504 Server Error: Gateway Timeout for url: https://overpass.private.coffee/api/interpreter))"
  },
  "apa": {
   "flood_zones": "ok (cache de 2026-11-09: 63 polígonos, pretorno=T0100)"
@@ -102,7 +102,7 @@
  "stale": [],
  "discover": {
   "ine_probe": "nada novo (17 já sondados)",
-  "ine_catalog": "ok (13243 indicadores; opc=2: 13243)",
+  "ine_catalog": "ok (13281 indicadores; opc=2: 13281)",
   "ogc": "dgt: 94 coleções, ^crus: 1, cadastro: 1, srup_: 19; exemplos com dados: crus, cadastro, srup_ran, srup_ren_areal, srup_areas_protegidas, srup_zec, srup_zpe, srup_perigosidade_inc_rural",
   "services": "apa_inundacoes: 8 camadas"
  }
