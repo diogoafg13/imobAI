@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-23",
+"updated": "2026-11-30",
 "complete": true,
 "scanned": [],
 "items": [
@@ -1008,7 +1008,7 @@
 "title": "Indicador de confiança (Saldo de respostas extremas) da construção",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à construção e obras públicas"
 },
 {
@@ -1016,7 +1016,7 @@
 "title": "Apreciação sobre a atividade nos últimos 3 meses (Saldo de respostas extremas) da construção",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à construção e obras públicas"
 },
 {
@@ -1024,7 +1024,7 @@
 "title": "Apreciação sobre a carteira de encomendas (Saldo de respostas extremas) da construção",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à construção e obras públicas"
 },
 {
@@ -1032,7 +1032,7 @@
 "title": "Perspetivas sobre o emprego nos próximos 3 meses (Saldo de respostas extremas) da construção",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à construção e obras públicas"
 },
 {
@@ -1040,7 +1040,7 @@
 "title": "Perspetivas sobre os preços de venda nos próximos 3 meses (Saldo de respostas extremas) na construção",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à construção e obras públicas"
 },
 {
@@ -5672,7 +5672,7 @@
 "title": "Passageiros transportados (N.º) pelas empresas exploradoras de sistema ferroviário ligeiro",
 "geo": "Sistema de metropolitano",
 "periodicity": "Mensal",
-"last": "S3A202608",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte por metropolitano"
 },
 {
@@ -5680,7 +5680,7 @@
 "title": "Passageiros-quilómetro transportados (N.º) pelas empresas exploradoras de sistema ferroviário ligeiro",
 "geo": "Sistema de metropolitano",
 "periodicity": "Mensal",
-"last": "S3A202608",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte por metropolitano"
 },
 {
@@ -5688,7 +5688,7 @@
 "title": "Lugares-quilómetro oferecidos (N.º) pelas empresas exploradoras de sistema ferroviário ligeiro",
 "geo": "Sistema de metropolitano",
 "periodicity": "Mensal",
-"last": "S3A202608",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte por metropolitano"
 },
 {
@@ -5696,7 +5696,7 @@
 "title": "Passageiros transportados (N.º) pelas empresas exploradoras de sistema ferroviário pesado",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202608",
+"last": "S3A202609",
 "source": "INE, Inquérito ao tráfego por caminho de ferro"
 },
 {
@@ -5704,7 +5704,7 @@
 "title": "Passageiros-quilómetro transportados (N.º) pelas empresas exploradoras de sistema ferroviário pesado",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202608",
+"last": "S3A202609",
 "source": "INE, Inquérito ao tráfego por caminho de ferro"
 },
 {
@@ -7368,7 +7368,7 @@
 "title": "Perspetivas sobre os preços de venda nos próximos 3 meses (Saldo de respostas extremas) do comércio",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio"
 },
 {
@@ -7376,7 +7376,7 @@
 "title": "Perspetivas sobre o emprego nos próximos 3 meses (Saldo de respostas extremas) do comércio",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio"
 },
 {
@@ -7384,7 +7384,7 @@
 "title": "Perspetivas sobre a atividade nos próximos 3 meses (Saldo de respostas extremas) do comércio",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio"
 },
 {
@@ -7416,7 +7416,7 @@
 "title": "Perspetivas sobre o volume de encomendas a fornecedores nos próximos 3 meses (Saldo de respostas extremas) do comércio",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio"
 },
 {
@@ -7424,7 +7424,7 @@
 "title": "Apreciação sobre o volume de stocks (Saldo de respostas extremas) do comércio",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio"
 },
 {
@@ -7432,7 +7432,7 @@
 "title": "Apreciação sobre o volume de vendas nos últimos 3 meses (Saldo de respostas extremas) do comércio",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio"
 },
 {
@@ -7440,7 +7440,7 @@
 "title": "Indicador de confiança (Saldo de respostas extremas) do comércio",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio"
 },
 {
@@ -7448,7 +7448,7 @@
 "title": "Perspetiva sobre aquisição de bens de equipamento nos próximos 12 meses (Saldo de respostas extremas) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores"
 },
 {
@@ -7456,7 +7456,7 @@
 "title": "Oportunidade de compra de bens duradouros (Saldo de respostas extremas) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores"
 },
 {
@@ -7464,7 +7464,7 @@
 "title": "Perspetiva sobre evolução do desemprego nos próximos 12 meses (Saldo de respostas extremas) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores"
 },
 {
@@ -7472,7 +7472,7 @@
 "title": "Perspetivas sobre a evolução dos preços nos próximos 12 meses (Saldo de respostas extremas) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores"
 },
 {
@@ -7480,7 +7480,7 @@
 "title": "Apreciação sobre a evolução dos preços nos últimos 12 meses (Saldo de respostas extremas) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores"
 },
 {
@@ -7488,7 +7488,7 @@
 "title": "Perspetiva sobre a situação económica do país nos próximos 12 meses (Saldo de respostas extremas) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores"
 },
 {
@@ -7496,7 +7496,7 @@
 "title": "Apreciação sobre a situação económica do país nos últimos 12 meses (Saldo de respostas extremas) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores"
 },
 {
@@ -7504,7 +7504,7 @@
 "title": "Perspetiva sobre a situação financeira do agregado familiar nos próximos 12 meses (Saldo de respostas extremas) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores"
 },
 {
@@ -7512,7 +7512,7 @@
 "title": "Apreciação sobre a situação financeira do agregado familiar nos últimos 12 meses (Saldo de respostas extremas) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores"
 },
 {
@@ -7520,7 +7520,7 @@
 "title": "Indicador de confiança dos consumidores (Saldo de respostas extremas)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores"
 },
 {
@@ -7536,7 +7536,7 @@
 "title": "Apreciação sobre a capacidade atual de poupança do agregado familiar (Saldo de respostas extremas) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores"
 },
 {
@@ -7544,7 +7544,7 @@
 "title": "Perspetiva sobre oportunidade de realização de poupança nos próximos 12 meses (Saldo de respostas extremas) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores"
 },
 {
@@ -7576,7 +7576,7 @@
 "title": "Perspetivas sobre o emprego nos próximos 3 meses (Saldo de respostas extremas) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora"
 },
 {
@@ -7584,7 +7584,7 @@
 "title": "Perspetivas sobre os preços de venda nos próximos 3 meses (Saldo de respostas extremas) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora"
 },
 {
@@ -7592,7 +7592,7 @@
 "title": "Perspetivas sobre a produção nos próximos 3 meses (Saldo de respostas extremas) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora"
 },
 {
@@ -7600,7 +7600,7 @@
 "title": "Apreciação sobre os stocks de produtos acabados (Saldo de respostas extremas) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora"
 },
 {
@@ -7608,7 +7608,7 @@
 "title": "Apreciação sobre a procura externa (Saldo de respostas extremas) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora"
 },
 {
@@ -7616,7 +7616,7 @@
 "title": "Apreciação sobre a procura interna (Saldo de respostas extremas) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora"
 },
 {
@@ -7624,7 +7624,7 @@
 "title": "Apreciação sobre a procura global (Saldo de respostas extremas) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora"
 },
 {
@@ -7632,7 +7632,7 @@
 "title": "Apreciação sobre a produção nos últimos 3 meses (Saldo de respostas extremas) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora"
 },
 {
@@ -7640,7 +7640,7 @@
 "title": "Indicador de confiança (Saldo de respostas extremas) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora"
 },
 {
@@ -7736,7 +7736,7 @@
 "title": "Perspetivas sobre a procura nos próximos 3 meses (Saldo de respostas extremas) dos serviços",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos serviços"
 },
 {
@@ -7744,7 +7744,7 @@
 "title": "Perspetivas sobre os preços de prestação de serviços nos próximos 3 meses (Saldo de respostas extremas) dos serviços",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos serviços"
 },
 {
@@ -7752,7 +7752,7 @@
 "title": "Perspetivas sobre a evolução dos preços nos próximos 3 meses (SRE - Valores corrigidos de sazonalidade) dos serviços",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos serviços"
 },
 {
@@ -7760,7 +7760,7 @@
 "title": "Apreciação sobre a carteira de encomendas global nos últimos 3 meses (SRE - Valores corrigidos de sazonalidade) dos Serviços",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos serviços"
 },
 {
@@ -7768,7 +7768,7 @@
 "title": "Apreciação sobre a carteira de encomendas global nos últimos 3 meses (Saldo de respostas extremas) dos serviços",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos serviços"
 },
 {
@@ -7792,7 +7792,7 @@
 "title": "Perspetivas sobre o emprego nos próximos 3 meses (SRE - Valores corrigidos de sazonalidade) dos serviços",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos serviços"
 },
 {
@@ -7800,7 +7800,7 @@
 "title": "Perspetivas sobre o emprego nos próximos 3 meses (Saldo de respostas extremas) dos serviços",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos serviços"
 },
 {
@@ -7824,7 +7824,7 @@
 "title": "Apreciação sobre a atividade nos últimos 3 meses (SRE - Valores corrigidos de sazonalidade) dos serviços",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos serviços"
 },
 {
@@ -7832,7 +7832,7 @@
 "title": "Apreciação sobre a atividade nos últimos 3 meses (Saldo de respostas extremas) dos serviços",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos serviços"
 },
 {
@@ -7840,7 +7840,7 @@
 "title": "Indicador de confiança (SRE - Valores corrigidos de sazonalidade) dos serviços",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos serviços"
 },
 {
@@ -7848,7 +7848,7 @@
 "title": "Indicador de confiança (Saldo de respostas extremas) dos serviços",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos serviços"
 },
 {
@@ -7912,7 +7912,7 @@
 "title": "Indicador de clima económico (% - mm3m)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquéritos qualitativos de conjuntura"
 },
 {
@@ -8040,7 +8040,7 @@
 "title": "Perspetivas sobre a procura nos próximos 3 meses (SRE - Valores corrigidos de sazonalidade) dos serviços",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos serviços"
 },
 {
@@ -11336,7 +11336,7 @@
 "title": "Esperança de vida aos 65 anos (Metodologia 2007 - Anos)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S16A20232025",
+"last": "S16A20242026",
 "source": "INE, Tábuas completas de mortalidade"
 },
 {
@@ -38304,7 +38304,7 @@
 "title": "Organizações patronais (N.º)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
 },
 {
@@ -38312,7 +38312,7 @@
 "title": "Associados (N.º) das organizações patronais",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
 },
 {
@@ -38320,7 +38320,7 @@
 "title": "Pessoal ao serviço (N.º) das organizações patronais",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
 },
 {
@@ -38328,7 +38328,7 @@
 "title": "Ações de formação (N.º) das organizações patronais",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
 },
 {
@@ -38336,7 +38336,7 @@
 "title": "Formandos (N.º) das organizações patronais",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
 },
 {
@@ -52496,7 +52496,7 @@
 "title": "Resíduos produzidos (t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Agência Portuguesa do Ambiente"
 },
 {
@@ -52504,7 +52504,7 @@
 "title": "Resíduos valorizados (t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Agência Portuguesa do Ambiente"
 },
 {
@@ -52512,7 +52512,7 @@
 "title": "Produtos colocados no mercado (t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Agência Portuguesa do Ambiente"
 },
 {
@@ -52520,7 +52520,7 @@
 "title": "Resíduos recolhidos (t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Agência Portuguesa do Ambiente"
 },
 {
@@ -53800,7 +53800,7 @@
 "title": "População empregada com idade entre 16 e 74 anos (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53808,7 +53808,7 @@
 "title": "População empregada com idade entre 16 e 74 anos (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53816,7 +53816,7 @@
 "title": "Taxa de emprego (%) da população residente com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53824,7 +53824,7 @@
 "title": "Taxa de emprego (%) da população residente com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53832,7 +53832,7 @@
 "title": "População desempregada com idade entre 16 e 74 anos (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53840,7 +53840,7 @@
 "title": "População desempregada com idade entre 16 e 74 anos (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53848,7 +53848,7 @@
 "title": "Taxa de desemprego (%) da população ativa com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53856,7 +53856,7 @@
 "title": "Taxa de desemprego (%) da população ativa com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53864,7 +53864,7 @@
 "title": "População empregada com idade entre 16 e 74 anos (Ajustada de sazonalidade - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53872,7 +53872,7 @@
 "title": "População empregada com idade entre 16 e 74 anos (Ajustada de sazonalidade - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53880,7 +53880,7 @@
 "title": "Taxa de emprego (Ajustada de sazonalidade - %) da população residente com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53888,7 +53888,7 @@
 "title": "Taxa de emprego (Ajustada de sazonalidade - %) da população residente com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53896,7 +53896,7 @@
 "title": "População desempregada com idade entre 16 e 74 anos (Ajustada de sazonalidade - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53904,7 +53904,7 @@
 "title": "População desempregada com idade entre 16 e 74 anos (Ajustada de sazonalidade - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53912,7 +53912,7 @@
 "title": "Taxa de desemprego (Ajustada de sazonalidade - %) da população ativa com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -53920,7 +53920,7 @@
 "title": "Taxa de desemprego (Ajustada de sazonalidade - %) da população ativa com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -59160,7 +59160,7 @@
 "title": "Resíduos urbanos recolhidos por habitante (kg/ hab.)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -59168,7 +59168,7 @@
 "title": "Proporção de resíduos urbanos recolhidos seletivamente (%)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -59184,7 +59184,7 @@
 "title": "Resíduos urbanos recolhidos seletivamente por habitante (kg/ hab.)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -61728,7 +61728,7 @@
 "title": "Proporção de resíduos urbanos depositados em aterro (%)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -65936,7 +65936,7 @@
 "title": "Resíduos urbanos recolhidos (t)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -65944,7 +65944,7 @@
 "title": "Resíduos urbanos geridos (t)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -65952,7 +65952,7 @@
 "title": "Resíduos urbanos recolhidos (t)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -67432,7 +67432,7 @@
 "title": "Dormidas (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -67464,7 +67464,7 @@
 "title": "Hóspedes (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -67472,7 +67472,7 @@
 "title": "Proveitos totais (€) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -67480,7 +67480,7 @@
 "title": "Proveitos de aposento (€) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -68805,10 +68805,10 @@
 },
 {
 "varcd": "0009987",
-"title": "Movimento transfronteiriço de resíduos (Lista laranja) ( t )",
+"title": "Movimento transfronteiriço de resíduos (Lista laranja - t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Agência Portuguesa do Ambiente"
 },
 {
@@ -69280,7 +69280,7 @@
 "title": "População inativa com idade entre 16 e 74 anos (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69288,7 +69288,7 @@
 "title": "População inativa com idade entre 16 e 74 anos (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69296,7 +69296,7 @@
 "title": "População ativa com idade entre 16 e 74 anos (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69304,7 +69304,7 @@
 "title": "População ativa com idade entre 16 e 74 anos (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69312,7 +69312,7 @@
 "title": "Taxa de inatividade (%) da população residente com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69320,7 +69320,7 @@
 "title": "Taxa de inatividade (%) da população residente com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69328,7 +69328,7 @@
 "title": "Taxa de atividade (%) da população residente com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69336,7 +69336,7 @@
 "title": "Taxa de atividade (%) da população residente com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69344,7 +69344,7 @@
 "title": "População inativa com idade entre 16 e 74 anos (Ajustada de sazonalidade - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69352,7 +69352,7 @@
 "title": "População inativa com idade entre 16 e 74 anos (Ajustada de sazonalidade - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69360,7 +69360,7 @@
 "title": "População ativa com idade entre 16 e 74 anos (Ajustada de sazonalidade - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69368,7 +69368,7 @@
 "title": "População ativa com idade entre 16 e 74 anos (Ajustada de sazonalidade - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69376,7 +69376,7 @@
 "title": "Taxa de inatividade (Ajustada de sazonalidade - %) da população residente com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69384,7 +69384,7 @@
 "title": "Taxa de inatividade (Ajustada de sazonalidade - %) da população residente com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69392,7 +69392,7 @@
 "title": "Taxa de atividade (Ajustada de sazonalidade - %) da população residente com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69400,7 +69400,7 @@
 "title": "Taxa de atividade (Ajustada de sazonalidade - %) da população residente com idade entre 16 e 74 anos",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69544,7 +69544,7 @@
 "title": "Subutilização do trabalho (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69552,7 +69552,7 @@
 "title": "Subutilização do trabalho (Ajustada de sazonalidade - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69560,7 +69560,7 @@
 "title": "Taxa de subutilização do trabalho (%)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -69568,7 +69568,7 @@
 "title": "Taxa de subutilização do trabalho (Ajustada de sazonalidade - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -71952,7 +71952,7 @@
 "title": "Dormidas (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -71960,7 +71960,7 @@
 "title": "Hóspedes (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -74056,7 +74056,7 @@
 "title": "Sessões de cinema (Metodologia 2006 - N.º)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "Instituto do Cinema e Audiovisual"
 },
 {
@@ -74064,7 +74064,7 @@
 "title": "Espectadores de cinema (Metodologia 2006 - N.º)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "Instituto do Cinema e Audiovisual"
 },
 {
@@ -74072,7 +74072,7 @@
 "title": "Receitas de cinema (Metodologia 2006 - €)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "Instituto do Cinema e Audiovisual"
 },
 {
@@ -77312,7 +77312,7 @@
 "title": "Obstáculos à atividade (Série 2021 - %) da construção",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à construção e obras públicas"
 },
 {
@@ -77328,7 +77328,7 @@
 "title": "Horas efetivamente trabalhadas no ano (h) pelo individuo nas organizações patronais",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
 },
 {
@@ -77336,7 +77336,7 @@
 "title": "Suportes de divulgação das atividades (N.º) das organizações patronais",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
 },
 {
@@ -77344,7 +77344,7 @@
 "title": "Ações de divulgação das atividades (N.º) das organizações patronais",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
 },
 {
@@ -77352,7 +77352,7 @@
 "title": "Contas de Gastos, Rendimentos e Resultados (€) das organizações patronais",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
 },
 {
@@ -77360,7 +77360,7 @@
 "title": "Organizações patronais (N.º)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
 },
 {
@@ -77384,7 +77384,7 @@
 "title": "Serviços prestados aos associados (N.º) das organizações patronais",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
 },
 {
@@ -83656,7 +83656,7 @@
 "title": "Índice de volume de negócios no comércio - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83664,7 +83664,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83672,7 +83672,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83680,7 +83680,7 @@
 "title": "Índice de volume de negócios no comércio - bruto deflacionado (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83688,7 +83688,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário deflacionado (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83696,7 +83696,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade deflacionado (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83704,7 +83704,7 @@
 "title": "Índice de remunerações no comércio - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83712,7 +83712,7 @@
 "title": "Índice de emprego no comércio - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83720,7 +83720,7 @@
 "title": "Índice de horas trabalhadas no comércio - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83728,7 +83728,7 @@
 "title": "Índice de horas trabalhadas no comércio - ajustado de efeitos de calendário (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83736,7 +83736,7 @@
 "title": "Índice de volume de negócios no comércio - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83744,7 +83744,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83752,7 +83752,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83760,7 +83760,7 @@
 "title": "Índice de volume de negócios no comércio - bruto deflacionado (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83768,7 +83768,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário deflacionado (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83776,7 +83776,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade deflacionado (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83784,7 +83784,7 @@
 "title": "Índice de remunerações no comércio - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83792,7 +83792,7 @@
 "title": "Índice de emprego no comércio - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83800,7 +83800,7 @@
 "title": "Índice de horas trabalhadas no comércio - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83808,7 +83808,7 @@
 "title": "Índice de horas trabalhadas no comércio - ajustado de efeitos de calendário (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83816,7 +83816,7 @@
 "title": "Índice de volume de negócios no comércio - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83824,7 +83824,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83832,7 +83832,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83840,7 +83840,7 @@
 "title": "Índice de volume de negócios no comércio - bruto deflacionado (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83848,7 +83848,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário deflacionado (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83856,7 +83856,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade deflacionado (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83864,7 +83864,7 @@
 "title": "Índice de remunerações no comércio - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83872,7 +83872,7 @@
 "title": "Índice de emprego no comércio - bruto (Taxa de variação média anual - Base 2021 %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83880,7 +83880,7 @@
 "title": "Índice de horas trabalhadas no comércio - bruto (Taxa de variação média anual - Base 2021 %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83888,7 +83888,7 @@
 "title": "Índice de horas trabalhadas no comércio - ajustado de efeitos de calendário (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83896,7 +83896,7 @@
 "title": "Índice de volume de negócios no comércio - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83904,7 +83904,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83912,7 +83912,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83920,7 +83920,7 @@
 "title": "Índice de volume de negócios no comércio - bruto deflacionado (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83928,7 +83928,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário deflacionado (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83936,7 +83936,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade deflacionado (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83944,7 +83944,7 @@
 "title": "Índice de remunerações no comércio - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83952,7 +83952,7 @@
 "title": "Índice de emprego no comércio - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83960,7 +83960,7 @@
 "title": "Índice de horas trabalhadas no comércio - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83968,7 +83968,7 @@
 "title": "Índice de horas trabalhadas no comércio - ajustado de efeitos de calendário (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -84344,7 +84344,7 @@
 "title": "Proveitos totais (€) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -84352,7 +84352,7 @@
 "title": "Proveitos de aposento (€) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -84360,7 +84360,7 @@
 "title": "Dormidas (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -84368,7 +84368,7 @@
 "title": "Hóspedes (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -85576,7 +85576,7 @@
 "title": "Constituição de pessoas coletivas e entidades equiparadas (N.º)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "DGPJ - Direção Geral da Política da Justiça, Constituição e dissolução de pessoas coletivas e entidades equiparadas"
 },
 {
@@ -85584,7 +85584,7 @@
 "title": "Dissolução de pessoas coletivas e entidades equiparadas (N.º)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "DGPJ - Direção Geral da Política da Justiça, Constituição e dissolução de pessoas coletivas e entidades equiparadas"
 },
 {
@@ -85600,7 +85600,7 @@
 "title": "Avaliações bancárias de alojamentos familiares nos últimos 3 meses",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à avaliação bancária na habitação"
 },
 {
@@ -85608,7 +85608,7 @@
 "title": "Valor mediano de avaliação bancária (€/ m²)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à avaliação bancária na habitação"
 },
 {
@@ -85616,7 +85616,7 @@
 "title": "Valor mediano de avaliação bancária (Taxa de variação mensal - %)",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à avaliação bancária na habitação"
 },
 {
@@ -85624,7 +85624,7 @@
 "title": "Valor mediano de avaliação bancária (Taxa de variação homóloga - %)",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à avaliação bancária na habitação"
 },
 {
@@ -85632,7 +85632,7 @@
 "title": "Sessões de cinema (Metodologia 2006 - N.º)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "Instituto do Cinema e Audiovisual"
 },
 {
@@ -85640,7 +85640,7 @@
 "title": "Espectadores de cinema (Metodologia 2006 - N.º)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "Instituto do Cinema e Audiovisual"
 },
 {
@@ -85648,7 +85648,7 @@
 "title": "Receitas de cinema (Metodologia 2006 - €)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "Instituto do Cinema e Audiovisual"
 },
 {
@@ -89616,7 +89616,7 @@
 "title": "Resíduos urbanos recolhidos por habitante (kg/ hab.)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -89624,7 +89624,7 @@
 "title": "Proporção de resíduos urbanos recolhidos seletivamente (%)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -89632,7 +89632,7 @@
 "title": "Resíduos urbanos recolhidos seletivamente por habitante (kg/ hab.)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -89640,7 +89640,7 @@
 "title": "Proporção de resíduos urbanos depositados em aterro (%)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -89648,7 +89648,7 @@
 "title": "Resíduos urbanos recolhidos (t)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -89656,7 +89656,7 @@
 "title": "Resíduos urbanos geridos (t)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -89664,7 +89664,7 @@
 "title": "Resíduos urbanos recolhidos (t)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos resíduos urbanos"
 },
 {
@@ -94904,7 +94904,7 @@
 "title": "Produto interno bruto (B.1*g) a preços correntes (Base 2021 - €)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Contas nacionais trimestrais"
 },
 {
@@ -94912,7 +94912,7 @@
 "title": "Produto interno bruto (B.1*g) a preços correntes (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Contas nacionais trimestrais"
 },
 {
@@ -94920,7 +94920,7 @@
 "title": "Produto interno bruto dados encadeados em volume (B.1*g) (Base 2021 - €)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Contas nacionais trimestrais"
 },
 {
@@ -95744,7 +95744,7 @@
 "title": "Taxa de reciclagem de resíduos urbanos (%)",
 "geo": "NUTS III",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Agência Portuguesa do Ambiente"
 },
 {
@@ -95752,7 +95752,7 @@
 "title": "Taxa de reciclagem de resíduos urbanos (%)",
 "geo": "NUTS III",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Agência Portuguesa do Ambiente"
 },
 {
@@ -98536,7 +98536,7 @@
 "title": "Organizações patronais (N.º)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
 },
 {
@@ -98544,7 +98544,7 @@
 "title": "Associados (N.º) das organizações patronais",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
 },
 {
@@ -100800,7 +100800,7 @@
 "title": "Indicador de sentimento económico (Valores corrigidos de sazonalidade -) na Área Euro",
 "geo": "Área Euro",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Comissão Europeia"
 },
 {
@@ -100808,7 +100808,7 @@
 "title": "Indicador de confiança dos consumidores (SRE - Valores corrigidos de sazonalidade) na União Europeia",
 "geo": "União Europeia",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Comissão Europeia"
 },
 {
@@ -100816,7 +100816,7 @@
 "title": "Indicador de confiança dos consumidores (SRE - Valores corrigidos de sazonalidade) na Área Euro",
 "geo": "Área Euro",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Comissão Europeia"
 },
 {
@@ -100824,7 +100824,7 @@
 "title": "Indicador de confiança (SRE - Valores corrigidos de sazonalidade) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora, 2025"
 },
 {
@@ -100832,7 +100832,7 @@
 "title": "Indicador de confiança (SRE - Valores corrigidos de sazonalidade) do comércio",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio, 2025"
 },
 {
@@ -100840,7 +100840,7 @@
 "title": "Indicador de clima económico (%)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquéritos qualitativos de conjuntura"
 },
 {
@@ -100848,7 +100848,7 @@
 "title": "Perspetivas sobre a evolução dos preços nos próximos 12 meses (SRE - Valores corrigidos de sazonalidade) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores, 2025"
 },
 {
@@ -100856,7 +100856,7 @@
 "title": "Perspetivas sobre os preços de venda nos próximos 3 meses (SRE - Valores corrigidos de sazonalidade) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora, 2025"
 },
 {
@@ -100864,7 +100864,7 @@
 "title": "Perspetivas sobre os preços de venda nos próximos 3 meses (SRE - Valores corrigidos de sazonalidade) do comércio",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio, 2025"
 },
 {
@@ -100872,7 +100872,7 @@
 "title": "Apreciação sobre o volume de vendas nos últimos 3 meses em bens de investimento (Saldo de respostas extremas) do comércio por grosso",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio, 2025"
 },
 {
@@ -100880,7 +100880,7 @@
 "title": "Indicador de sentimento económico (Valores corrigidos de sazonalidade -) na União Europeia",
 "geo": "União Europeia",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Comissão Europeia"
 },
 {
@@ -100960,7 +100960,7 @@
 "title": "Indicador qualitativo de perspetivas de criação de emprego (Saldo de respostas extremas) pelas empresas",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquéritos qualitativos de conjuntura, 2025"
 },
 {
@@ -101080,7 +101080,7 @@
 "title": "Constituição de pessoas coletivas e entidades equiparadas (N.º)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "DGPJ - Direção Geral da Política da Justiça, Constituição e dissolução de pessoas coletivas e entidades equiparadas"
 },
 {
@@ -101088,7 +101088,7 @@
 "title": "Dissolução de pessoas coletivas e entidades equiparadas (N.º)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "DGPJ - Direção Geral da Política da Justiça, Constituição e dissolução de pessoas coletivas e entidades equiparadas"
 },
 {
@@ -101128,7 +101128,7 @@
 "title": "Perspetivas sobre a produção nos próximos 3 meses (SRE - Valores corrigidos de sazonalidade) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora, 2025"
 },
 {
@@ -101136,7 +101136,7 @@
 "title": "Apreciação sobre o volume de vendas nos últimos 3 meses (SRE - Valores corrigidos de sazonalidade) do comércio",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio, 2025"
 },
 {
@@ -101144,7 +101144,7 @@
 "title": "Perspetivas sobre a atividade nos próximos 3 meses (SRE - Valores corrigidos de sazonalidade) do comércio",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio, 2025"
 },
 {
@@ -101928,7 +101928,7 @@
 "title": "Desempregados inscritos em centros de emprego do IEFP (movimento ao longo do mês - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "Instituto do Emprego e Formação Profissional"
 },
 {
@@ -101936,7 +101936,7 @@
 "title": "Ofertas de emprego em centros de emprego do IEFP (movimento ao longo do mês - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "Instituto do Emprego e Formação Profissional"
 },
 {
@@ -102472,7 +102472,7 @@
 "title": "Incerteza da situação financeira do agregado familiar (Saldo de respostas extremas) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores, 2025"
 },
 {
@@ -102480,7 +102480,7 @@
 "title": "Oportunidade de compra de bens duradouros (SRE - Valores corrigidos de sazonalidade) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores, 2025"
 },
 {
@@ -102488,7 +102488,7 @@
 "title": "Apreciação sobre a situação económica do país nos últimos 12 meses (SRE - Valores corrigidos de sazonalidade) dos consumidores",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos consumidores, 2025"
 },
 {
@@ -102496,7 +102496,7 @@
 "title": "Subemprego da população empregada a tempo parcial (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -102504,7 +102504,7 @@
 "title": "População inativa à procura de emprego mas não disponível (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -102512,7 +102512,7 @@
 "title": "População inativa disponível mas que não procura emprego (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -102520,7 +102520,7 @@
 "title": "Subemprego da população empregada a tempo parcial (Ajustada de sazonalidade - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -102528,7 +102528,7 @@
 "title": "População inativa à procura de emprego mas não disponível (Ajustada de sazonalidade - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -102536,7 +102536,7 @@
 "title": "População inativa disponível mas que não procura emprego (Ajustada de sazonalidade - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas Mensais de Emprego e Desemprego com base no Inquérito ao Emprego"
 },
 {
@@ -102752,7 +102752,7 @@
 "title": "Incerteza sobre a evolução futura da atividade (Saldo de respostas extremas) da construção",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à construção e obras públicas, 2025"
 },
 {
@@ -102760,7 +102760,7 @@
 "title": "Obstáculos à atividade (Série 2021 - SRE - Valores corrigidos de sazonalidade) da construção",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à construção e obras públicas, 2025"
 },
 {
@@ -102848,7 +102848,7 @@
 "title": "Perspetivas sobre o volume de encomendas a fornecedores nos próximos 3 meses (SRE - Valores corrigidos de sazonalidade) do comércio",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio, 2025"
 },
 {
@@ -102856,7 +102856,7 @@
 "title": "Incerteza sobre a evolução futura da atividade (Saldo de respostas extremas) do comércio",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura ao comércio, 2025"
 },
 {
@@ -102896,7 +102896,7 @@
 "title": "Apreciação sobre a produção nos últimos 3 meses (SRE - Valores corrigidos de sazonalidade) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora, 2025"
 },
 {
@@ -102904,7 +102904,7 @@
 "title": "Incerteza sobre a evolução futura da atividade (Saldo de respostas extremas) da indústria transformadora",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura à indústria transformadora, 2025"
 },
 {
@@ -102928,7 +102928,7 @@
 "title": "Incerteza sobre a evolução futura da atividade (Saldo de respostas extremas) dos serviços",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito qualitativo de conjuntura aos serviços, 2025"
 },
 {
@@ -106250,6 +106250,78 @@
 "periodicity": "Anual",
 "last": "S7A2025",
 "source": "INE, Estatísticas dos indicadores agroambientais"
+},
+{
+"varcd": "0015025",
+"title": "Óbitos de 16 e mais anos de idade de empregados e de desempregados à procura de novo emprego (N.º)",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Óbitos"
+},
+{
+"varcd": "0015026",
+"title": "Óbitos de menos de 1 ano (N.º)",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Óbitos"
+},
+{
+"varcd": "0015027",
+"title": "Cônjuges empregados (Nos casamentos, entre pessoas de sexo oposto - N.º)",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Casamentos"
+},
+{
+"varcd": "0015028",
+"title": "Alunos inscritos no ensino superior em áreas de educação e formação relacionadas com a cultura (Metodologia 2026 - N.º)",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "7A2026_3",
+"source": "INE/ Direção-Geral de Estatísticas da Educação e Ciência - Estatísticas da Cultura"
+},
+{
+"varcd": "0015029",
+"title": "Diplomados no ensino superior em áreas de educação e formação relacionadas com a cultura (Metodologia 2026 - N.º)",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "7A2025_3",
+"source": "INE/ Direção-Geral de Estatísticas da Educação e Ciência - Estatísticas da Cultura"
+},
+{
+"varcd": "0015030",
+"title": "Organizações patronais (N.º)",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "Inquérito às Associações Patronais"
+},
+{
+"varcd": "0015031",
+"title": "Associados (N.º) das organizações patronais",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "Inquérito às Associações Patronais"
+},
+{
+"varcd": "0015032",
+"title": "Ações de formação (N.º) das organizações patronais",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "Inquérito às Associações Patronais"
+},
+{
+"varcd": "0015033",
+"title": "Formandos (N.º) das organizações patronais",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "Inquérito às Associações Patronais"
 }
 ]
 }
