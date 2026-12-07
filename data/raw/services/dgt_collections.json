@@ -4197,6 +4197,186 @@
             }
         },
         {
+            "id":"ortos2025-rgb",
+            "links":[
+                {
+                    "type":"text/html",
+                    "rel":"canonical",
+                    "title":"information",
+                    "href":"https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/daf5479d-29c8-4e0c-b7b8-0e1791891186",
+                    "hreflang":"pt-PT"
+                },
+                {
+                    "type":"text/html",
+                    "rel":"alternate",
+                    "title":"information (snig-view)",
+                    "href":"https://snig.dgterritorio.gov.pt/rndg/srv/api/records/daf5479d-29c8-4e0c-b7b8-0e1791891186/formatters/snig-view",
+                    "hreflang":"pt-PT"
+                },
+                {
+                    "type":"application/json",
+                    "rel":"root",
+                    "title":"The landing page of this server as JSON",
+                    "href":"https://ogcapi.dgterritorio.gov.pt?f=json"
+                },
+                {
+                    "type":"text/html",
+                    "rel":"root",
+                    "title":"The landing page of this server as HTML",
+                    "href":"https://ogcapi.dgterritorio.gov.pt?f=html"
+                },
+                {
+                    "type":"application/json",
+                    "rel":"self",
+                    "title":"This document as JSON",
+                    "href":"https://ogcapi.dgterritorio.gov.pt/collections/ortos2025-rgb?f=json"
+                },
+                {
+                    "type":"application/ld+json",
+                    "rel":"alternate",
+                    "title":"This document as RDF (JSON-LD)",
+                    "href":"https://ogcapi.dgterritorio.gov.pt/collections/ortos2025-rgb?f=jsonld"
+                },
+                {
+                    "type":"text/html",
+                    "rel":"alternate",
+                    "title":"This document as HTML",
+                    "href":"https://ogcapi.dgterritorio.gov.pt/collections/ortos2025-rgb?f=html"
+                },
+                {
+                    "type":"image/png",
+                    "rel":"http://www.opengis.net/def/rel/ogc/1.0/map",
+                    "title":"Map as png",
+                    "href":"https://ogcapi.dgterritorio.gov.pt/collections/ortos2025-rgb/map?f=png"
+                }
+            ],
+            "title":"Ortofotos 25 cm - Portugal Continental - 2025 - (Cor Verdadeira)",
+            "description":"Cobertura regular de ortofotos de 25 cm para Portugal Continental. Ortoimagens RGB+NIR obtidas por mosaico de fotografia a\u00e9rea digital ortorretificada (GSD 0.25 m). Seccionamento t\u00edpico 4 km \u00d7 2.5 km.",
+            "keywords":[
+                "Cor Verdadeira",
+                "DGT",
+                "Ortofotografia",
+                "Ortoimagens",
+                "RGB+NIR",
+                "CROA25",
+                "2025",
+                "HVD",
+                "INSPIRECORE",
+                "Nacional"
+            ],
+            "extent":{
+                "spatial":{
+                    "bbox":[
+                        [
+                            -10.1934,
+                            36.7643,
+                            -5.70954,
+                            42.2796
+                        ]
+                    ],
+                    "crs":"http://www.opengis.net/def/crs/EPSG/0/4326"
+                },
+                "temporal":{
+                    "interval":[
+                        [
+                            "2025-01-01T00:00:00+00:00",
+                            "2025-12-31T23:59:00+00:00"
+                        ]
+                    ]
+                }
+            }
+        },
+        {
+            "id":"ortos2025-irg",
+            "links":[
+                {
+                    "type":"text/html",
+                    "rel":"canonical",
+                    "title":"information",
+                    "href":"https://snig.dgterritorio.gov.pt/rndg/srv/por/catalog.search#/metadata/daf5479d-29c8-4e0c-b7b8-0e1791891186",
+                    "hreflang":"pt-PT"
+                },
+                {
+                    "type":"text/html",
+                    "rel":"alternate",
+                    "title":"information (snig-view)",
+                    "href":"https://snig.dgterritorio.gov.pt/rndg/srv/api/records/daf5479d-29c8-4e0c-b7b8-0e1791891186/formatters/snig-view",
+                    "hreflang":"pt-PT"
+                },
+                {
+                    "type":"application/json",
+                    "rel":"root",
+                    "title":"The landing page of this server as JSON",
+                    "href":"https://ogcapi.dgterritorio.gov.pt?f=json"
+                },
+                {
+                    "type":"text/html",
+                    "rel":"root",
+                    "title":"The landing page of this server as HTML",
+                    "href":"https://ogcapi.dgterritorio.gov.pt?f=html"
+                },
+                {
+                    "type":"application/json",
+                    "rel":"self",
+                    "title":"This document as JSON",
+                    "href":"https://ogcapi.dgterritorio.gov.pt/collections/ortos2025-irg?f=json"
+                },
+                {
+                    "type":"application/ld+json",
+                    "rel":"alternate",
+                    "title":"This document as RDF (JSON-LD)",
+                    "href":"https://ogcapi.dgterritorio.gov.pt/collections/ortos2025-irg?f=jsonld"
+                },
+                {
+                    "type":"text/html",
+                    "rel":"alternate",
+                    "title":"This document as HTML",
+                    "href":"https://ogcapi.dgterritorio.gov.pt/collections/ortos2025-irg?f=html"
+                },
+                {
+                    "type":"image/png",
+                    "rel":"http://www.opengis.net/def/rel/ogc/1.0/map",
+                    "title":"Map as png",
+                    "href":"https://ogcapi.dgterritorio.gov.pt/collections/ortos2025-irg/map?f=png"
+                }
+            ],
+            "title":"Ortofotos 25 cm - Portugal Continental - 2025 - (Falsa Cor)",
+            "description":"Cobertura regular de ortofotos de 25 cm para Portugal Continental. Ortoimagens RGB+NIR obtidas por mosaico de fotografia a\u00e9rea digital ortorretificada (GSD 0.25 m). Seccionamento t\u00edpico 4 km \u00d7 2.5 km.",
+            "keywords":[
+                "Falsa Cor",
+                "DGT",
+                "Ortofotografia",
+                "Ortoimagens",
+                "RGB+NIR",
+                "CROA25",
+                "2025",
+                "HVD",
+                "INSPIRECORE",
+                "Nacional"
+            ],
+            "extent":{
+                "spatial":{
+                    "bbox":[
+                        [
+                            -10.1934,
+                            36.7643,
+                            -5.70954,
+                            42.2796
+                        ]
+                    ],
+                    "crs":"http://www.opengis.net/def/crs/EPSG/0/4326"
+                },
+                "temporal":{
+                    "interval":[
+                        [
+                            "2025-01-01T00:00:00+00:00",
+                            "2025-12-31T23:59:00+00:00"
+                        ]
+                    ]
+                }
+            }
+        },
+        {
             "id":"geoide",
             "links":[
                 {

@@ -1,5 +1,5 @@
 {
- "date": "20261130",
+ "date": "20261207",
  "ine": {
   "sales_price_annual": "sem código (config)",
   "building_permits": "sem código (config)",
@@ -70,31 +70,31 @@
   "housing_credit_pc": "ok (1041 linhas, 2024)"
  },
  "macro": {
-  "euribor_3m": "ok (394 pontos, 2026-10)",
-  "euribor_6m": "ok (394 pontos, 2026-10)",
-  "euribor_12m": "ok (394 pontos, 2026-10)",
-  "mortgage_rate_pt": "ok (321 pontos, 2026-09)",
-  "mortgage_volume_pt": "ok (285 pontos, 2026-09)",
-  "mortgage_volume_pure_pt": "ok (110 pontos, 2026-09)",
-  "mortgage_rate_pt_fix_f": "ok (321 pontos, 2026-09)",
-  "mortgage_rate_pt_fix_i": "ok (228 pontos, 2026-09)",
-  "mortgage_rate_pt_fix_o": "ok (228 pontos, 2026-09)",
-  "mortgage_rate_pt_fix_p": "ok (221 pontos, 2026-09)",
-  "mortgage_share_variable_pt": "ok (285 pontos, 2026-09)",
+  "euribor_3m": "ok (395 pontos, 2026-11)",
+  "euribor_6m": "ok (395 pontos, 2026-11)",
+  "euribor_12m": "ok (395 pontos, 2026-11)",
+  "mortgage_rate_pt": "ok (322 pontos, 2026-10)",
+  "mortgage_volume_pt": "ok (286 pontos, 2026-10)",
+  "mortgage_volume_pure_pt": "ok (111 pontos, 2026-10)",
+  "mortgage_rate_pt_fix_f": "ok (322 pontos, 2026-10)",
+  "mortgage_rate_pt_fix_i": "ok (229 pontos, 2026-10)",
+  "mortgage_rate_pt_fix_o": "ok (229 pontos, 2026-10)",
+  "mortgage_rate_pt_fix_p": "ok (222 pontos, 2026-10)",
+  "mortgage_share_variable_pt": "ok (286 pontos, 2026-10)",
   "eurostat_hpi": "ok (74 pontos, 2026Q2)",
   "eurostat_hicp": "ok (123 pontos, 2026Q3)",
   "eurostat_hpi_eu": "ok (2086 pontos, 2026Q2)",
   "eurostat_hicp_eu": "ok (3305 pontos, 2026Q3)",
-  "bis_credit_gap": "ok (222 pontos, 2026Q1)"
+  "bis_credit_gap": "ok (223 pontos, 2026Q2)"
  },
  "at": {
   "imi_rates": "ok (cache: taxas de 2025; 2026 ainda incompleto)"
  },
  "turismo": {
-  "al_rnal": "ok (111898 registos, https://dadosabertos.turismodeportugal.pt/api/download/v1/items/4e62eb1977564991bd01e61d7aa8266f/csv?layers=6)"
+  "al_rnal": "ok (111694 registos, https://dadosabertos.turismodeportugal.pt/api/download/v1/items/4e62eb1977564991bd01e61d7aa8266f/csv?layers=6)"
  },
  "osm": {
-  "osm_points": "ok (school: 9373, health: 4354, station: 831; 0 quadrículas novas; 3 falhas ((36, -10, 37, -9): 504 Server Error: Gateway Time-out for url: https://maps.mail.ru/osm/tools/overpass/api/in))"
+  "osm_points": "ok (school: 9374, health: 4354, station: 831; 12 quadrículas novas; 4 falhas ((36, -10, 37, -9): 504 Server Error: Gateway Time-out for url: https://maps.mail.ru/osm/tools/overpass/api/in))"
  },
  "apa": {
   "flood_zones": "ok (cache de 2026-11-09: 63 polígonos, pretorno=T0100)"
@@ -102,8 +102,8 @@
  "stale": [],
  "discover": {
   "ine_probe": "nada novo (17 já sondados)",
-  "ine_catalog": "ok (13290 indicadores; opc=2: 13290)",
-  "ogc": "dgt: 94 coleções, ^crus: 1, cadastro: 1, srup_: 19; exemplos com dados: crus, cadastro, srup_ran, srup_ren_areal, srup_areas_protegidas, srup_zec, srup_zpe, srup_perigosidade_inc_rural",
+  "ine_catalog": "ok (13297 indicadores; opc=2: 13297)",
+  "ogc": "dgt: 96 coleções, ^crus: 1, cadastro: 1, srup_: 19; exemplos com dados: crus, cadastro, srup_ran, srup_ren_areal, srup_areas_protegidas, srup_zec, srup_zpe, srup_perigosidade_inc_rural",
   "services": "apa_inundacoes: 8 camadas"
  }
 }

@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30",
+"updated": "2026-12-07",
 "complete": true,
 "scanned": [],
 "items": [
@@ -12728,7 +12728,7 @@
 "title": "Movimento de mercadorias (t) nos portos",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17280,7 +17280,7 @@
 "title": "Movimento de embarcações de comércio (N.º)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17312,7 +17312,7 @@
 "title": "Arqueação bruta das embarcações de comércio (GT)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17352,7 +17352,7 @@
 "title": "Movimento de passageiros (N.º)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17552,7 +17552,7 @@
 "title": "Movimento de embarcações de comércio (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17560,7 +17560,7 @@
 "title": "Movimento de embarcações de comércio (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17568,7 +17568,7 @@
 "title": "Movimento de embarcações de comércio (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17576,7 +17576,7 @@
 "title": "Porte bruto das embarcações de comércio (TPB)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17584,7 +17584,7 @@
 "title": "Porte bruto das embarcações de comércio (TPB)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17592,7 +17592,7 @@
 "title": "Porte bruto das embarcações de comércio (TPB)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17600,7 +17600,7 @@
 "title": "Arqueação bruta das embarcações de comércio (GT)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17608,7 +17608,7 @@
 "title": "Arqueação bruta das embarcações de comércio (GT)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17616,7 +17616,7 @@
 "title": "Mercadorias carregadas (t)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17624,7 +17624,7 @@
 "title": "Mercadorias carregadas (t)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17632,7 +17632,7 @@
 "title": "Mercadorias descarregadas (t)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17640,7 +17640,7 @@
 "title": "Mercadorias descarregadas (t)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17648,7 +17648,7 @@
 "title": "Mercadorias carregadas (Tráfego nacional - t)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17656,7 +17656,7 @@
 "title": "Mercadorias descarregadas (Tráfego nacional - t)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17664,7 +17664,7 @@
 "title": "Mercadorias perigosas carregadas (t)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17672,7 +17672,7 @@
 "title": "Mercadorias perigosas descarregadas (t)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17680,7 +17680,7 @@
 "title": "Contentores carregados (N.º)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17688,7 +17688,7 @@
 "title": "Contentores descarregados (N.º)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17696,7 +17696,7 @@
 "title": "Mercadorias em contentores carregados (t)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17704,7 +17704,7 @@
 "title": "Mercadorias em contentores descarregados (t)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -17712,7 +17712,7 @@
 "title": "Movimento de passageiros (N.º)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -39653,26 +39653,26 @@
 },
 {
 "varcd": "0006061",
-"title": "Resíduos Setoriais produzidos (t)",
+"title": "Resíduos setoriais produzidos (t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Resíduos sectoriais"
 },
 {
 "varcd": "0006062",
-"title": "Resíduos Setoriais produzidos (t)",
+"title": "Resíduos setoriais produzidos (t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2045",
 "source": "INE, Resíduos sectoriais"
 },
 {
 "varcd": "0006063",
-"title": "Resíduos Setoriais produzidos (t)",
+"title": "Resíduos setoriais produzidos (t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Resíduos sectoriais"
 },
 {
@@ -46112,7 +46112,7 @@
 "title": "Pessoal ao serviço (N.º) nas unidades comerciais de dimensão relevante",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -46120,7 +46120,7 @@
 "title": "Pessoal ao serviço médio por unidade comercial de dimensão relevante (N.º)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -46128,7 +46128,7 @@
 "title": "Unidades comerciais de dimensão relevante (N.º)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -46136,7 +46136,7 @@
 "title": "Volume de vendas (€) das unidades comerciais de dimensão relevante",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -46176,7 +46176,7 @@
 "title": "Volume de vendas médio por unidade comercial de dimensão relevante (€)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -46184,7 +46184,7 @@
 "title": "Volume de negócios (€) das unidades comerciais de dimensão relevante",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -46192,7 +46192,7 @@
 "title": "Volume de vendas médio por m² de área de exposição e venda (€) nas unidades comerciais de dimensão relevante",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -46232,7 +46232,7 @@
 "title": "Volume de vendas (€) das unidades comerciais de dimensão relevante dedicadas ao comércio a retalho com predominância alimentar",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -46248,7 +46248,7 @@
 "title": "Volume de vendas (€) das unidades comerciais de dimensão relevante dedicadas ao comércio a retalho sem predominância alimentar",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -46264,7 +46264,7 @@
 "title": "Volume de vendas de produtos de marca própria (€) das unidades comerciais de dimensão relevante",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -46280,7 +46280,7 @@
 "title": "Distribuição do volume de vendas de produtos de marca própria (%) nas unidades comerciais de dimensão relevante que comercializam marca própria",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -47488,7 +47488,7 @@
 "title": "Peso da mercadoria transportada (t) pelos veículos pesados de mercadorias",
 "geo": "Continente",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Inquérito ao transporte rodoviário de mercadorias"
 },
 {
@@ -47496,7 +47496,7 @@
 "title": "Tonelada-quilómetro (tkm) dos Veículos pesados de mercadorias",
 "geo": "Continente",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Inquérito ao transporte rodoviário de mercadorias"
 },
 {
@@ -47504,7 +47504,7 @@
 "title": "Distância percorrida (km) pelos veículos pesados de mercadorias",
 "geo": "Continente",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Inquérito ao transporte rodoviário de mercadorias"
 },
 {
@@ -52224,7 +52224,7 @@
 "title": "Mercadorias carregadas (t)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -52232,7 +52232,7 @@
 "title": "Mercadorias carregadas (t)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -52240,7 +52240,7 @@
 "title": "Mercadorias descarregadas (t)",
 "geo": "Porto",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -52248,7 +52248,7 @@
 "title": "Mercadorias descarregadas (t)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202606",
+"last": "S3A202609",
 "source": "INE, Inquérito ao transporte marítimo de passageiros e mercadorias"
 },
 {
@@ -65960,15 +65960,15 @@
 "title": "Resíduos setoriais per capita (kg/ hab.)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2097",
 "source": "INE, Resíduos sectoriais"
 },
 {
 "varcd": "0009616",
-"title": "Proporção de resíduos Setoriais perigosos (%)",
+"title": "Proporção de resíduos setoriais perigosos (%)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Resíduos sectoriais"
 },
 {
@@ -69109,18 +69109,18 @@
 },
 {
 "varcd": "0010025",
-"title": "Resíduos Setoriais perigosos (t)",
+"title": "Resíduos setoriais perigosos (t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Resíduos sectoriais"
 },
 {
 "varcd": "0010026",
-"title": "Resíduos Setoriais não perigosos (t)",
+"title": "Resíduos setoriais não perigosos (t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Resíduos sectoriais"
 },
 {
@@ -71600,7 +71600,7 @@
 "title": "Resíduos setoriais produzidos (t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Resíduos sectoriais"
 },
 {
@@ -71936,7 +71936,7 @@
 "title": "Taxa de valorização de resíduos da construção e demolição (%)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Resíduos sectoriais"
 },
 {
@@ -82696,7 +82696,7 @@
 "title": "Índice de produção industrial - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82704,7 +82704,7 @@
 "title": "Índice de produção industrial - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82712,7 +82712,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82720,7 +82720,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82728,7 +82728,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82736,7 +82736,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82744,7 +82744,7 @@
 "title": "Índice de produção industrial - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82752,7 +82752,7 @@
 "title": "Índice de produção industrial - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82760,7 +82760,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82768,7 +82768,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82776,7 +82776,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82784,7 +82784,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82792,7 +82792,7 @@
 "title": "Índice de produção industrial - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82800,7 +82800,7 @@
 "title": "Índice de produção industrial - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82808,7 +82808,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82816,7 +82816,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82824,7 +82824,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82832,7 +82832,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82840,7 +82840,7 @@
 "title": "Índice de produção industrial - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82848,7 +82848,7 @@
 "title": "Índice de produção industrial - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82856,7 +82856,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82864,7 +82864,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82872,7 +82872,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -82880,7 +82880,7 @@
 "title": "Índice de produção industrial - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de produção industrial (Base 2021)"
 },
 {
@@ -98680,7 +98680,7 @@
 "title": "Pessoal ao serviço (N.º) nas unidades comerciais de dimensão relevante",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -98688,7 +98688,7 @@
 "title": "Unidades comerciais de dimensão relevante (N.º)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -98696,7 +98696,7 @@
 "title": "Volume de vendas (€) das unidades comerciais de dimensão relevante",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -98704,7 +98704,7 @@
 "title": "Volume de negócios (€) das unidades comerciais de dimensão relevante",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -98712,7 +98712,7 @@
 "title": "Volume de vendas médio por unidade comercial de dimensão relevante (€)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -98720,7 +98720,7 @@
 "title": "Pessoal ao serviço médio por unidade comercial de dimensão relevante (N.º)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -98728,7 +98728,7 @@
 "title": "Volume de vendas médio por m² de área de exposição e venda (€) nas unidades comerciais de dimensão relevante",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -98736,7 +98736,7 @@
 "title": "Volume de vendas (€) das unidades comerciais de dimensão relevante dedicadas ao comércio a retalho com predominância alimentar",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -98744,7 +98744,7 @@
 "title": "Volume de vendas (€) das unidades comerciais de dimensão relevante dedicadas ao comércio a retalho sem predominância alimentar",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -98752,7 +98752,7 @@
 "title": "Volume de vendas de produtos de marca própria (€) das unidades comerciais de dimensão relevante",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -98760,7 +98760,7 @@
 "title": "Distribuição do volume de vendas de produtos de marca própria (%) nas unidades comerciais de dimensão relevante que comercializam marca própria",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 },
 {
@@ -100536,7 +100536,7 @@
 "title": "Proporção de mercadorias chegadas por modo rodoviário (%) em transporte intracomunitário",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas do comércio internacional de bens por modo de transporte"
 },
 {
@@ -100544,7 +100544,7 @@
 "title": "Proporção de mercadorias expedidas por modo rodoviário (%) em transporte intracomunitário",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas do comércio internacional de bens por modo de transporte"
 },
 {
@@ -106322,6 +106322,62 @@
 "periodicity": "Anual",
 "last": "S7A2025",
 "source": "Inquérito às Associações Patronais"
+},
+{
+"varcd": "0015034",
+"title": "Resíduos setoriais produzidos (t)",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Resíduos sectoriais"
+},
+{
+"varcd": "0015035",
+"title": "Resíduos setoriais produzidos (t)",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Resíduos sectoriais"
+},
+{
+"varcd": "0015036",
+"title": "Resíduos setoriais perigosos (t)",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Resíduos sectoriais"
+},
+{
+"varcd": "0015037",
+"title": "Resíduos setoriais não perigosos (t)",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Resíduos sectoriais"
+},
+{
+"varcd": "0015038",
+"title": "Resíduos setoriais produzidos (t)",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Resíduos sectoriais"
+},
+{
+"varcd": "0015039",
+"title": "Distribuição de volume de vendas (%) nas unidades comerciais de dimensão relevante",
+"geo": "NUTS II",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
+},
+{
+"varcd": "0015040",
+"title": "Distribuição de volume de vendas (%) nas unidades comerciais de dimensão relevante",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
 }
 ]
 }
