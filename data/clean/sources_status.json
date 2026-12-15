@@ -91,19 +91,19 @@
   "imi_rates": "ok (cache: taxas de 2025; 2026 ainda incompleto)"
  },
  "turismo": {
-  "al_rnal": "ok (111726 registos, https://dadosabertos.turismodeportugal.pt/api/download/v1/items/4e62eb1977564991bd01e61d7aa8266f/csv?layers=6)"
+  "al_rnal": "ok (cache de 2026-12-15: 111726 registos)"
  },
  "osm": {
-  "osm_points": "ok (school: 9376, health: 4366, station: 827; 14 quadrículas novas; 3 falhas ((38, -8, 39, -7): Expecting value: line 1 column 1 (char 0)))"
+  "osm_points": "ok (school: 9407, health: 4389, station: 828; 10 quadrículas novas; 4 falhas ((41, -8, 42, -7): 504 Server Error: Gateway Time-out for url: https://maps.mail.ru/osm/tools/overpass/api/in))"
  },
  "apa": {
-  "flood_zones": "ok (63 polígonos, pretorno=T0100; disponíveis: ['T0100', 'T0020', 'T1000'])"
+  "flood_zones": "ok (cache de 2026-12-15: 63 polígonos, pretorno=T0100)"
  },
  "stale": [],
  "discover": {
   "ine_probe": "nada novo (17 já sondados)",
-  "ine_catalog": "ok (13297 indicadores; opc=2: 13297)",
-  "ogc": "dgt: 96 coleções, ^crus: 1, cadastro: 1, srup_: 19; exemplos com dados: crus, cadastro, srup_ran, srup_ren_areal, srup_areas_protegidas, srup_zec, srup_zpe, srup_perigosidade_inc_rural",
+  "ine_catalog": "ok (cache: 13297 indicadores)",
+  "ogc": "ok (cache: dgt: 96 coleções, ^crus: 1, cadastro: 1, srup_: 19; exemplos com dados: crus, cadastro, srup_ran, srup_ren_areal, srup_areas_protegidas, srup_zec, srup_zpe, srup_perigosidade_inc_rural)",
   "services": "apa_inundacoes: 8 camadas"
  }
 }
