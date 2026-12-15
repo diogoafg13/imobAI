@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07",
+"updated": "2026-12-15",
 "complete": true,
 "scanned": [],
 "items": [
@@ -5480,7 +5480,7 @@
 "title": "Passageiros embarcados (N.º) nos aeroportos",
 "geo": "Aeroporto",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos aeroportos e aeródromos"
 },
 {
@@ -5488,7 +5488,7 @@
 "title": "Passageiros desembarcados (N.º) nos Aeroportos",
 "geo": "Aeroporto",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos aeroportos e aeródromos"
 },
 {
@@ -5496,7 +5496,7 @@
 "title": "Passageiros em trânsito direto (N.º) nos aeroportos",
 "geo": "Aeroporto",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos aeroportos e aeródromos"
 },
 {
@@ -5504,7 +5504,7 @@
 "title": "Aeronaves descoladas (N.º) nos aeroportos",
 "geo": "Aeroporto",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos aeroportos e aeródromos"
 },
 {
@@ -5512,7 +5512,7 @@
 "title": "Aeronaves aterradas (N.º) nos aeroportos",
 "geo": "Aeroporto",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos aeroportos e aeródromos"
 },
 {
@@ -5520,7 +5520,7 @@
 "title": "Correio embarcado (t) nos aeroportos",
 "geo": "Aeroporto",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos aeroportos e aeródromos"
 },
 {
@@ -5528,7 +5528,7 @@
 "title": "Correio desembarcado (t) nos aeroportos",
 "geo": "Aeroporto",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos aeroportos e aeródromos"
 },
 {
@@ -5536,7 +5536,7 @@
 "title": "Carga embarcada (t) nos aeroportos",
 "geo": "Aeroporto",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos aeroportos e aeródromos"
 },
 {
@@ -5544,7 +5544,7 @@
 "title": "Carga desembarcada (t) nos aeroportos",
 "geo": "Aeroporto",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos aeroportos e aeródromos"
 },
 {
@@ -8744,7 +8744,7 @@
 "title": "Edifícios licenciados (N.º)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos projetos de obras de edificação e de demolição de edifícios"
 },
 {
@@ -8752,7 +8752,7 @@
 "title": "Fogos licenciados (N.º) em construções novas para habitação familiar",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos projetos de obras de edificação e de demolição de edifícios"
 },
 {
@@ -8864,7 +8864,7 @@
 "title": "Importações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -8872,7 +8872,7 @@
 "title": "Importações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -8880,7 +8880,7 @@
 "title": "Exportações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -8888,7 +8888,7 @@
 "title": "Exportações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -13576,7 +13576,7 @@
 "title": "Consumo final de energia (tep)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "DGEG, Estatísticas do carvão, petróleo, energia elétrica e gás natural"
 },
 {
@@ -14312,7 +14312,7 @@
 "title": "Consumo de energia primária (tep)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "DGEG, Estatísticas do carvão, petróleo, energia elétrica e gás natural"
 },
 {
@@ -14456,7 +14456,7 @@
 "title": "Veículos ligeiros de passageiros novos vendidos (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Associação do Comércio Automóvel de Portugal"
 },
 {
@@ -18496,7 +18496,7 @@
 "title": "Despesa consolidada em ambiente (€) dos organismos de administração pública",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Despesa consolidada da administração pública"
 },
 {
@@ -18592,7 +18592,7 @@
 "title": "Importações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal acumulado",
-"last": "S18A202609",
+"last": "S18A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -18600,7 +18600,7 @@
 "title": "Importações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal acumulado",
-"last": "S18A202609",
+"last": "S18A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -18608,7 +18608,7 @@
 "title": "Exportações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal acumulado",
-"last": "S18A202609",
+"last": "S18A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -18616,7 +18616,7 @@
 "title": "Exportações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal acumulado",
-"last": "S18A202609",
+"last": "S18A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -26880,7 +26880,7 @@
 "title": "Fogos concluídos (N.º) em construções novas para habitação familiar",
 "geo": "NUTS II",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Estatísticas das obras concluídas"
 },
 {
@@ -28976,7 +28976,7 @@
 "title": "Importações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -28984,7 +28984,7 @@
 "title": "Importações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal acumulado",
-"last": "S18A202609",
+"last": "S18A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -29000,7 +29000,7 @@
 "title": "Exportações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -29008,7 +29008,7 @@
 "title": "Exportações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal acumulado",
-"last": "S18A202609",
+"last": "S18A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -29248,7 +29248,7 @@
 "title": "Taxa de risco de pobreza (Após transferências sociais - %)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -29256,7 +29256,7 @@
 "title": "Taxa de risco de pobreza (Após transferências relativas a pensões - %)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -29264,7 +29264,7 @@
 "title": "Taxa de risco de pobreza (Antes de qualquer transferência social - %)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -29288,7 +29288,7 @@
 "title": "Taxa de risco de pobreza (Após transferências sociais - %) da população residente com 18 e mais anos de idade",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -29304,7 +29304,7 @@
 "title": "Desigualdade na distribuição de rendimentos S80/S20 (N.º)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -29312,7 +29312,7 @@
 "title": "Desigualdade na distribuição de rendimentos S90/S10 (N.º)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -29320,7 +29320,7 @@
 "title": "Dispersão do limiar do risco de pobreza - após transferências sociais (70% da mediana - %)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -29328,7 +29328,7 @@
 "title": "Dispersão do limiar do risco de pobreza - após transferências sociais (50% da mediana - %)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -29336,7 +29336,7 @@
 "title": "Dispersão do limiar do risco de pobreza - após transferências sociais (40% da mediana - %)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -29344,7 +29344,7 @@
 "title": "Limiar de risco de pobreza (€)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -35048,7 +35048,7 @@
 "title": "Taxa de risco de pobreza (Após transferências sociais - %)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -35136,7 +35136,7 @@
 "title": "Taxa de risco de pobreza (Após transferências sociais - %) dos agregados domésticos privados compostos por um adulto que vive só",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -37432,7 +37432,7 @@
 "title": "Importações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -37440,7 +37440,7 @@
 "title": "Exportações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -37448,7 +37448,7 @@
 "title": "Importações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal acumulado",
-"last": "S18A202609",
+"last": "S18A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -37456,7 +37456,7 @@
 "title": "Exportações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal acumulado",
-"last": "S18A202609",
+"last": "S18A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -39664,7 +39664,7 @@
 "title": "Resíduos setoriais produzidos (t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2045",
+"last": "S7A2025",
 "source": "INE, Resíduos sectoriais"
 },
 {
@@ -41088,7 +41088,7 @@
 "title": "Taxa de intensidade da pobreza (%)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -48296,7 +48296,7 @@
 "title": "Intensidade energética da economia em energia primária (tep/ €)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "DGEG, Balanço Energético"
 },
 {
@@ -53760,7 +53760,7 @@
 "title": "Taxa de cobertura das importações pelas exportações (%)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -53768,7 +53768,7 @@
 "title": "Taxa de variação homóloga (%) das exportações de bens",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -53776,7 +53776,7 @@
 "title": "Taxa de variação homóloga (%) das importações de bens",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -54528,7 +54528,7 @@
 "title": "Edifícios licenciados (N.º)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos projetos de obras de edificação e de demolição de edifícios"
 },
 {
@@ -54536,7 +54536,7 @@
 "title": "Fogos licenciados (N.º) em construções novas para habitação familiar",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos projetos de obras de edificação e de demolição de edifícios"
 },
 {
@@ -55192,7 +55192,7 @@
 "title": "Importações (kg) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -55200,7 +55200,7 @@
 "title": "Exportações (kg) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -55208,7 +55208,7 @@
 "title": "Importações (kg) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal acumulado",
-"last": "S18A202609",
+"last": "S18A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -55216,7 +55216,7 @@
 "title": "Exportações (kg) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal acumulado",
-"last": "S18A202609",
+"last": "S18A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -58408,7 +58408,7 @@
 "title": "Importações (€) de bens",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -58416,7 +58416,7 @@
 "title": "Exportações (€) de bens",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -65960,7 +65960,7 @@
 "title": "Resíduos setoriais per capita (kg/ hab.)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2097",
+"last": "S7A2025",
 "source": "INE, Resíduos sectoriais"
 },
 {
@@ -65984,7 +65984,7 @@
 "title": "Índices mensais de valor unitário das importações (Taxa de variação homóloga, valor - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -65992,7 +65992,7 @@
 "title": "Índices mensais de valor unitário das exportações (Taxa de variação homóloga, valor - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -66000,7 +66000,7 @@
 "title": "Índices mensais de valor unitário das importações (Taxa de variação homóloga, volume - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -66008,7 +66008,7 @@
 "title": "Índices mensais de valor unitário das exportações (Taxa de variação homóloga, volume - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -66016,7 +66016,7 @@
 "title": "Índices mensais de valor unitário das importações (Taxa de variação homóloga, preço - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -66024,7 +66024,7 @@
 "title": "Índices mensais de valor unitário das exportações (Taxa de variação homóloga, preço - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -66128,7 +66128,7 @@
 "title": "Índices trimestrais de valor unitário das importações (Taxa de variação homóloga, valor - %)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -66136,7 +66136,7 @@
 "title": "Índices trimestrais de valor unitário das exportações (Taxa de variação homóloga, valor - %)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -66144,7 +66144,7 @@
 "title": "Índices trimestrais de valor unitário das importações (Taxa de variação homóloga, preço - %)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -66152,7 +66152,7 @@
 "title": "Índices trimestrais de valor unitário das exportações (Taxa de variação homóloga, preço - %)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -66160,7 +66160,7 @@
 "title": "Índices trimestrais de valor unitário das importações (Taxa de variação homóloga, volume - %)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -66168,7 +66168,7 @@
 "title": "Índices trimestrais de valor unitário das exportações (Taxa de variação homóloga, volume - %)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -69408,7 +69408,7 @@
 "title": "Fogos licenciados em construções novas para habitação familiar nos últimos 3 meses (N.º)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos projetos de obras de edificação e de demolição de edifícios"
 },
 {
@@ -69576,7 +69576,7 @@
 "title": "Aeronaves aterradas (N.º) nos aeroportos",
 "geo": "Sub-região",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos aeroportos e aeródromos"
 },
 {
@@ -69584,7 +69584,7 @@
 "title": "Passageiros desembarcados (N.º) nos Aeroportos",
 "geo": "Sub-região",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos aeroportos e aeródromos"
 },
 {
@@ -69592,7 +69592,7 @@
 "title": "Passageiros embarcados (N.º) nos aeroportos",
 "geo": "Sub-região",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos aeroportos e aeródromos"
 },
 {
@@ -74080,7 +74080,7 @@
 "title": "Coeficiente de Gini do rendimento monetário bruto por adulto equivalente (%)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -80584,7 +80584,7 @@
 "title": "Taxa de privação material e social (%)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2025",
+"last": "S7A2026",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -81656,7 +81656,7 @@
 "title": "Índice de produção na construção e obras públicas - bruto (Taxa de variação homóloga trimestral - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81664,7 +81664,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga trimestral - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81672,7 +81672,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário (Taxa de variação homóloga trimestral - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81680,7 +81680,7 @@
 "title": "Índice de remunerações na construção e obras públicas - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81688,7 +81688,7 @@
 "title": "Índice de emprego na construção e obras públicas - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81696,7 +81696,7 @@
 "title": "Índice de horas trabalhadas na construção e obras públicas - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81704,7 +81704,7 @@
 "title": "Índice de horas trabalhadas na construção e obras públicas - ajustado de efeitos de calendário (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81720,7 +81720,7 @@
 "title": "Índice de produção na construção e obras públicas - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81728,7 +81728,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81736,7 +81736,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81744,7 +81744,7 @@
 "title": "Índice de remunerações na construção e obras públicas - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81752,7 +81752,7 @@
 "title": "Índice de emprego na construção e obras públicas - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81760,7 +81760,7 @@
 "title": "Índice de horas trabalhadas na construção e obras públicas - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81768,7 +81768,7 @@
 "title": "Índice de horas trabalhadas na construção e obras públicas - ajustado de efeitos de calendário (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81776,7 +81776,7 @@
 "title": "Índice de custo de construção de habitação nova (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de custo de construção de habitação nova (Base 2021)"
 },
 {
@@ -81784,7 +81784,7 @@
 "title": "Índice de custo de construção de habitação nova (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de custo de construção de habitação nova (Base 2021)"
 },
 {
@@ -81792,7 +81792,7 @@
 "title": "Índice de custo de construção de habitação nova (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de custo de construção de habitação nova (Base 2021)"
 },
 {
@@ -81800,7 +81800,7 @@
 "title": "Índice de custo de construção de habitação nova (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índice de custo de construção de habitação nova (Base 2021)"
 },
 {
@@ -81944,7 +81944,7 @@
 "title": "Índice de produção na construção e obras públicas - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81952,7 +81952,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -81960,7 +81960,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82024,7 +82024,7 @@
 "title": "Índice de produção na construção e obras públicas - bruto (Taxa de variação em cadeia trimestral - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82032,7 +82032,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82040,7 +82040,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82048,7 +82048,7 @@
 "title": "Índice de produção na construção e obras públicas - bruto (Taxa de variação homóloga trimestral - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82056,7 +82056,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga trimestral - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82064,7 +82064,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário (Taxa de variação homóloga trimestral - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82416,7 +82416,7 @@
 "title": "Índice de produção na construção e obras públicas - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82424,7 +82424,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82432,7 +82432,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82440,7 +82440,7 @@
 "title": "Índice de remunerações na construção e obras públicas - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82448,7 +82448,7 @@
 "title": "Índice de emprego na construção e obras públicas - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82456,7 +82456,7 @@
 "title": "Índice de horas trabalhadas na construção e obras públicas - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82464,7 +82464,7 @@
 "title": "Índice de horas trabalhadas na construção e obras públicas - ajustado de efeitos de calendário (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82472,7 +82472,7 @@
 "title": "Índice de produção na construção e obras públicas - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82480,7 +82480,7 @@
 "title": "Índice de produção na construção e obras públicas - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82488,7 +82488,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82496,7 +82496,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82504,7 +82504,7 @@
 "title": "Índice de produção na construção e obras públicas - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82512,7 +82512,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82520,7 +82520,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82528,7 +82528,7 @@
 "title": "Índice de produção na construção e obras públicas - bruto (Taxa de variação em cadeia trimestral - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82536,7 +82536,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação em cadeia trimestral - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82544,7 +82544,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário (Taxa de variação em cadeia trimestral - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82552,7 +82552,7 @@
 "title": "Índice de remunerações na construção e obras públicas - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82560,7 +82560,7 @@
 "title": "Índice de emprego na construção e obras públicas - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82568,7 +82568,7 @@
 "title": "Índice de horas trabalhadas na construção e obras públicas - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82576,7 +82576,7 @@
 "title": "Índice de horas trabalhadas na construção e obras públicas - ajustado de efeitos de calendário (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82584,7 +82584,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação em cadeia trimestral - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82592,7 +82592,7 @@
 "title": "Índice de produção na construção e obras públicas - ajustado de efeitos de calendário (Taxa de variação em cadeia trimestral - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82888,7 +82888,7 @@
 "title": "Índice de volume de negócios na indústria - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82896,7 +82896,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82904,7 +82904,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82912,7 +82912,7 @@
 "title": "Índice de remunerações na indústria - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82920,7 +82920,7 @@
 "title": "Índice de emprego na indústria - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82928,7 +82928,7 @@
 "title": "Índice de horas trabalhadas na indústria - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82936,7 +82936,7 @@
 "title": "Índice de horas trabalhadas na indústria - ajustado de efeitos de calendário (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82944,7 +82944,7 @@
 "title": "Índice de volume de negócios na indústria - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82952,7 +82952,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82960,7 +82960,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82968,7 +82968,7 @@
 "title": "Índice de volume de negócios na indústria - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82976,7 +82976,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82984,7 +82984,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -82992,7 +82992,7 @@
 "title": "Índice de remunerações na indústria - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83000,7 +83000,7 @@
 "title": "Índice de emprego na indústria - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83008,7 +83008,7 @@
 "title": "Índice de horas trabalhadas na indústria - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83016,7 +83016,7 @@
 "title": "Índice de horas trabalhadas na indústria - ajustado de efeitos de calendário (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83024,7 +83024,7 @@
 "title": "Índice de volume de negócios na indústria - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83032,7 +83032,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83040,7 +83040,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83048,7 +83048,7 @@
 "title": "Índice de volume de negócios na indústria - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83056,7 +83056,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83064,7 +83064,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83072,7 +83072,7 @@
 "title": "Índice de remunerações na indústria - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83080,7 +83080,7 @@
 "title": "Índice de emprego na indústria - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83088,7 +83088,7 @@
 "title": "Índice de horas trabalhadas na indústria - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83096,7 +83096,7 @@
 "title": "Índice de horas trabalhadas na indústria - ajustado de efeitos de calendário (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83104,7 +83104,7 @@
 "title": "Índice de volume de negócios na indústria - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83112,7 +83112,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83120,7 +83120,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83128,7 +83128,7 @@
 "title": "Índice de volume de negócios na indústria - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83136,7 +83136,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83144,7 +83144,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83152,7 +83152,7 @@
 "title": "Índice de remunerações na indústria - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83160,7 +83160,7 @@
 "title": "Índice de emprego na indústria - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83168,7 +83168,7 @@
 "title": "Índice de horas trabalhadas na indústria - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83176,7 +83176,7 @@
 "title": "Índice de horas trabalhadas na indústria - ajustado de efeitos de calendário (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83184,7 +83184,7 @@
 "title": "Índice de volume de negócios na indústria - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83192,7 +83192,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83200,7 +83200,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83208,7 +83208,7 @@
 "title": "Índice de volume de negócios na indústria - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83216,7 +83216,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83224,7 +83224,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83232,7 +83232,7 @@
 "title": "Índice de remunerações na indústria - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83240,7 +83240,7 @@
 "title": "Índice de emprego na indústria - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83248,7 +83248,7 @@
 "title": "Índice de horas trabalhadas na indústria - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83256,7 +83256,7 @@
 "title": "Índice de horas trabalhadas na indústria - ajustado de efeitos de calendário (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83264,7 +83264,7 @@
 "title": "Índice de volume de negócios na indústria - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83272,7 +83272,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83280,7 +83280,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83288,7 +83288,7 @@
 "title": "Índice de volume de negócios na indústria - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83296,7 +83296,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83304,7 +83304,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83312,7 +83312,7 @@
 "title": "Índice de remunerações na indústria - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83320,7 +83320,7 @@
 "title": "Índice de emprego na indústria - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83328,7 +83328,7 @@
 "title": "Índice de horas trabalhadas na indústria - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83336,7 +83336,7 @@
 "title": "Índice de horas trabalhadas na indústria - ajustado de efeitos de calendário (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83344,7 +83344,7 @@
 "title": "Índice de volume de negócios na indústria - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83352,7 +83352,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83360,7 +83360,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83368,7 +83368,7 @@
 "title": "Índice de volume de negócios na indústria - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83376,7 +83376,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83384,7 +83384,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83392,7 +83392,7 @@
 "title": "Índice de remunerações na indústria - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83400,7 +83400,7 @@
 "title": "Índice de emprego na indústria - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83408,7 +83408,7 @@
 "title": "Índice de horas trabalhadas na indústria - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83416,7 +83416,7 @@
 "title": "Índice de horas trabalhadas na indústria - ajustado de efeitos de calendário (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83424,7 +83424,7 @@
 "title": "Índice de volume de negócios na indústria - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83432,7 +83432,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83440,7 +83440,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83448,7 +83448,7 @@
 "title": "Índice de volume de negócios na indústria - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83456,7 +83456,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83464,7 +83464,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83472,7 +83472,7 @@
 "title": "Índice de remunerações na indústria - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83480,7 +83480,7 @@
 "title": "Índice de emprego na indústria - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83488,7 +83488,7 @@
 "title": "Índice de horas trabalhadas na indústria - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83496,7 +83496,7 @@
 "title": "Índice de horas trabalhadas na indústria - ajustado de efeitos de calendário (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83504,7 +83504,7 @@
 "title": "Índice de volume de negócios na indústria - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83512,7 +83512,7 @@
 "title": "Índice de volume de negócios na indústria no mercado interno - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83520,7 +83520,7 @@
 "title": "Índice de volume de negócios na indústria no mercado externo - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -84312,7 +84312,7 @@
 "title": "Importações (€) de bens",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -84320,7 +84320,7 @@
 "title": "Exportações (€) de bens",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -84392,7 +84392,7 @@
 "title": "Edifícios licenciados (N.º)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos projetos de obras de edificação e de demolição de edifícios"
 },
 {
@@ -84400,7 +84400,7 @@
 "title": "Fogos licenciados (N.º) em construções novas para habitação familiar",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos projetos de obras de edificação e de demolição de edifícios"
 },
 {
@@ -84408,7 +84408,7 @@
 "title": "Fogos licenciados em construções novas para habitação familiar nos últimos 3 meses (N.º)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito aos projetos de obras de edificação e de demolição de edifícios"
 },
 {
@@ -89720,7 +89720,7 @@
 "title": "Fogos concluídos (N.º) em construções novas para habitação familiar",
 "geo": "NUTS II",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Estatísticas das obras concluídas"
 },
 {
@@ -89728,7 +89728,7 @@
 "title": "Índice de volume de negócios nos serviços - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89736,7 +89736,7 @@
 "title": "Índice de volume de negócios nos serviços - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89744,7 +89744,7 @@
 "title": "Índice de remunerações nos serviços - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89752,7 +89752,7 @@
 "title": "Índice de emprego nos serviços - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89760,7 +89760,7 @@
 "title": "Índice de horas trabalhadas nos serviços - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89768,7 +89768,7 @@
 "title": "Índice de horas trabalhadas nos serviços - ajustado de efeitos de calendário (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89848,7 +89848,7 @@
 "title": "Índice de volume de negócios nos serviços - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89856,7 +89856,7 @@
 "title": "Índice de volume de negócios nos serviços - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89864,7 +89864,7 @@
 "title": "Índice de volume de negócios nos serviços - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89872,7 +89872,7 @@
 "title": "Índice de emprego nos serviços - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89880,7 +89880,7 @@
 "title": "Índice de emprego nos serviços - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89888,7 +89888,7 @@
 "title": "Índice de emprego nos serviços - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89896,7 +89896,7 @@
 "title": "Índice de remunerações nos serviços - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89904,7 +89904,7 @@
 "title": "Índice de remunerações nos serviços - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89912,7 +89912,7 @@
 "title": "Índice de remunerações nos serviços - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89920,7 +89920,7 @@
 "title": "Índice de horas trabalhadas nos serviços - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89928,7 +89928,7 @@
 "title": "Índice de horas trabalhadas nos serviços - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89936,7 +89936,7 @@
 "title": "Índice de horas trabalhadas nos serviços - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89944,7 +89944,7 @@
 "title": "Índice de horas trabalhadas nos serviços - ajustado de efeitos de calendário (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89952,7 +89952,7 @@
 "title": "Índice de horas trabalhadas nos serviços - ajustado de efeitos de calendário (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89960,7 +89960,7 @@
 "title": "Índice de horas trabalhadas nos serviços - ajustado de efeitos de calendário (Taxa de variação média anual - Base 2021- %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89968,7 +89968,7 @@
 "title": "Índice de volume de negócios nos serviços - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89976,7 +89976,7 @@
 "title": "Índice de volume de negócios nos serviços - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -89984,7 +89984,7 @@
 "title": "Índice de volume de negócios nos serviços - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -90368,7 +90368,7 @@
 "title": "Camas (N.º) dos hospitais",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90376,7 +90376,7 @@
 "title": "Hospitais (N.º)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90384,7 +90384,7 @@
 "title": "Salas de operação (N.º) dos hospitais",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90392,7 +90392,7 @@
 "title": "Internamentos (N.º) nos hospitais",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90400,7 +90400,7 @@
 "title": "Período de internamento (Dia) nos hospitais",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90408,7 +90408,7 @@
 "title": "Consultas médicas na unidade de consulta externa (N.º) dos hospitais",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90416,7 +90416,7 @@
 "title": "Cirurgias (exceto pequenas cirurgias) por dia (N.º) nos hospitais",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90432,7 +90432,7 @@
 "title": "Atendimentos em serviço de urgência (N.º) nos hospitais",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90568,7 +90568,7 @@
 "title": "Partos (N.º) nos hospitais",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90576,7 +90576,7 @@
 "title": "Hospitais (N.º)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90584,7 +90584,7 @@
 "title": "Camas dos hospitais por 100 000 habitantes (N.º)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90592,7 +90592,7 @@
 "title": "Scanners para tomografias axiais computadorizadas dos hospitais por 100 000 habitantes (N.º)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90600,7 +90600,7 @@
 "title": "Unidades de ressonância magnética dos hospitais por 100 000 habitantes (N.º)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90608,7 +90608,7 @@
 "title": "Camas (lotação praticada) nos hospitais por 1000 habitantes (N.º)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90616,7 +90616,7 @@
 "title": "Internamentos nos hospitais por 1000 habitantes (N.º)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90624,7 +90624,7 @@
 "title": "Consultas médicas na unidade de consulta externa dos hospitais por habitante (N.º)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90632,7 +90632,7 @@
 "title": "Taxa de ocupação das camas nos hospitais (%)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90640,7 +90640,7 @@
 "title": "Camas (N.º) dos hospitais públicos de acesso universal e hospitais em parceria público-privada",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90648,7 +90648,7 @@
 "title": "Salas de operação (N.º) dos hospitais públicos de acesso universal e hospitais em parceria público-privada",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90656,7 +90656,7 @@
 "title": "Internamentos (N.º) nos hospitais públicos de acesso universal e hospitais em parceria público-privada",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90664,7 +90664,7 @@
 "title": "Período de internamento (Dia) nos hospitais públicos de acesso universal e hospitais em parceria público-privada",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90672,7 +90672,7 @@
 "title": "Consultas médicas na unidade de consulta externa (N.º) dos hospitais públicos de acesso universal e hospitais em parceria público-privada",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90680,7 +90680,7 @@
 "title": "Cirurgias (exceto pequenas cirurgias) por dia (N.º) nos hospitais públicos de acesso universal e hospitais em parceria público-privada",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90696,7 +90696,7 @@
 "title": "Atendimentos em serviço de urgência (N.º) nos hospitais públicos de acesso universal e hospitais em parceria público-privada",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90704,7 +90704,7 @@
 "title": "Partos (N.º) nos hospitais públicos de acesso universal e hospitais em parceria público-privada",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -90712,7 +90712,7 @@
 "title": "Hospitais públicos de acesso universal e hospitais em parceria público-privada (N.º)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos hospitais"
 },
 {
@@ -91392,7 +91392,7 @@
 "title": "Proporção da população residente em risco de pobreza ou exclusão social (Europa 2030) (%)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2025",
+"last": "S7A2026",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -91400,7 +91400,7 @@
 "title": "Diferencial entre mulheres e homens em risco de pobreza (pp)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -91408,7 +91408,7 @@
 "title": "Diferencial entre mulheres e homens em privação material e social (pp)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2025",
+"last": "S7A2026",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -91416,7 +91416,7 @@
 "title": "Proporção da população residente (%)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2025",
+"last": "S7A2026",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -94128,7 +94128,7 @@
 "title": "Taxa de risco de pobreza (Após transferências sociais - %) da população residente com 18 e mais anos de idade",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -98672,7 +98672,7 @@
 "title": "Superfície das áreas protegidas (ha)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Entidades responsáveis pela conservação da natureza e das florestas do Continente, Açores e Madeira"
 },
 {
@@ -98776,7 +98776,7 @@
 "title": "Superfície da Rede Natura 2000 (ha)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Entidades responsáveis pela conservação da natureza e das florestas do Continente, Açores e Madeira"
 },
 {
@@ -98784,7 +98784,7 @@
 "title": "Superfície dos Sítios (ha) da Rede Natura 2000",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Entidades responsáveis pela conservação da natureza e das florestas do Continente, Açores e Madeira"
 },
 {
@@ -98792,7 +98792,7 @@
 "title": "Superfície das Zonas de Proteção Especial (ha) da Rede Natura 2000",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Entidades responsáveis pela conservação da natureza e das florestas do Continente, Açores e Madeira"
 },
 {
@@ -98800,7 +98800,7 @@
 "title": "Superfície dos Sítios (ha) da Convenção de Ramsar",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Entidades responsáveis pela conservação da natureza e das florestas do Continente, Açores e Madeira"
 },
 {
@@ -98808,7 +98808,7 @@
 "title": "Proporção de superfície da Rede Natura 2000 (%)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Entidades responsáveis pela conservação da natureza e das florestas do Continente, Açores e Madeira"
 },
 {
@@ -98816,7 +98816,7 @@
 "title": "Proporção de superfície dos sítios (%) da Rede Natura 2000",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Entidades responsáveis pela conservação da natureza e das florestas do Continente, Açores e Madeira"
 },
 {
@@ -98824,7 +98824,7 @@
 "title": "Proporção de superfície de zonas de proteção especial (%) da Rede Natura 2000",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Entidades responsáveis pela conservação da natureza e das florestas do Continente, Açores e Madeira"
 },
 {
@@ -98832,7 +98832,7 @@
 "title": "Proporção de superfície dos sítios (%) da Convenção de Ramsar",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Entidades responsáveis pela conservação da natureza e das florestas do Continente, Açores e Madeira"
 },
 {
@@ -98840,7 +98840,7 @@
 "title": "Proporção de superfície das áreas protegidas (%)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Entidades responsáveis pela conservação da natureza e das florestas do Continente, Açores e Madeira"
 },
 {
@@ -99944,7 +99944,7 @@
 "title": "Proporção da população residente em risco de pobreza ou exclusão social (Europa 2030) (%)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2025",
+"last": "S7A2026",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -99952,7 +99952,7 @@
 "title": "Taxa de privação material e social (%)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2025",
+"last": "S7A2026",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -99960,7 +99960,7 @@
 "title": "Taxa de privação material e social severa (%)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2025",
+"last": "S7A2026",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -99968,7 +99968,7 @@
 "title": "Taxa de risco de pobreza (Após transferências sociais - %)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -99976,7 +99976,7 @@
 "title": "Taxa de risco de pobreza (Após transferências sociais - %) da população empregada com 18 e mais anos de idade",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -99984,7 +99984,7 @@
 "title": "Proporção da população residente com menos de 65 anos de idade que vive em agregados com intensidade laboral per capita muito reduzida (Europa 2030) (%)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -99992,7 +99992,7 @@
 "title": "Coeficiente de Gini do rendimento monetário líquido por adulto equivalente (%)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -100000,7 +100000,7 @@
 "title": "Desigualdade na distribuição de rendimentos S80/S20 (N.º)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -101288,7 +101288,7 @@
 "title": "Índice de volume de negócios nos serviços - bruto deflacionado (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -101296,7 +101296,7 @@
 "title": "Índice de volume de negócios nos serviços deflacionado - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -101304,7 +101304,7 @@
 "title": "Índice de volume de negócios nos serviços - bruto deflacionado (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -101312,7 +101312,7 @@
 "title": "Índice de volume de negócios nos serviços - bruto deflacionado (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -101320,7 +101320,7 @@
 "title": "Índice de volume de negócios nos serviços - bruto deflacionado (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -101328,7 +101328,7 @@
 "title": "Índice de volume de negócios nos serviços deflacionado - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -101336,7 +101336,7 @@
 "title": "Índice de volume de negócios nos serviços deflacionado - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -101344,7 +101344,7 @@
 "title": "Índice de volume de negócios nos serviços deflacionado - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -101576,7 +101576,7 @@
 "title": "Dependência energética nacional (%)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "DGEG, Estatísticas do carvão, petróleo, energia elétrica e gás natural"
 },
 {
@@ -101712,7 +101712,7 @@
 "title": "Preço do petróleo Brent (€/ barril)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "DGEG, Direção-Geral de Energia e Geologia; Banco de Portugal"
 },
 {
@@ -101720,7 +101720,7 @@
 "title": "Preço do petróleo Brent (Taxa de variação homóloga - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "DGEG, Direção-Geral de Energia e Geologia; Banco de Portugal"
 },
 {
@@ -101728,7 +101728,7 @@
 "title": "Vendas de combustíveis no mercado interno (t)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "DGEG, Direção-Geral de Energia e Geologia"
 },
 {
@@ -101736,7 +101736,7 @@
 "title": "Vendas de combustíveis no mercado interno (Taxa de variação homóloga - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "DGEG, Direção-Geral de Energia e Geologia"
 },
 {
@@ -101744,7 +101744,7 @@
 "title": "Consumo de eletricidade corrigido de dias úteis e temperatura (GWh)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "REN - Redes Energéticas Nacionais"
 },
 {
@@ -101752,7 +101752,7 @@
 "title": "Consumo de eletricidade corrigido de dias úteis e temperatura (Taxa de variação homóloga - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "REN - Redes Energéticas Nacionais"
 },
 {
@@ -102320,7 +102320,7 @@
 "title": "Capacidade instalada de energias renováveis (MW)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "DGEG, Estatísticas do carvão, petróleo, energia elétrica e gás natural"
 },
 {
@@ -102328,7 +102328,7 @@
 "title": "Produção de eletricidade a partir de energias renováveis (GWh)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "DGEG, Direção-Geral de Energia e Geologia"
 },
 {
@@ -102392,7 +102392,7 @@
 "title": "População residente em risco de pobreza ou exclusão social (Europa 2030) (N.º)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2025",
+"last": "S7A2026",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -102400,7 +102400,7 @@
 "title": "População residente em risco de pobreza (após transferências sociais) (N.º)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -102464,7 +102464,7 @@
 "title": "Proporção da população residente (%)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2025",
+"last": "S7A2026",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -102968,7 +102968,7 @@
 "title": "Matrículas de veículos comerciais ligeiros novos (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Associação do Comércio Automóvel de Portugal"
 },
 {
@@ -102976,7 +102976,7 @@
 "title": "Matrículas de veículos pesados de mercadorias novos (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Associação do Comércio Automóvel de Portugal"
 },
 {
@@ -102984,7 +102984,7 @@
 "title": "Matrículas de veículos pesados de passageiros novos (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Associação do Comércio Automóvel de Portugal"
 },
 {
@@ -102992,7 +102992,7 @@
 "title": "Matrículas de veículos ligeiros de passageiros importados usados (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Associação do Comércio Automóvel de Portugal"
 },
 {
@@ -103000,7 +103000,7 @@
 "title": "Matrículas de veículos ligeiros de passageiros importados usados (N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Associação do Comércio Automóvel de Portugal"
 },
 {
@@ -103232,7 +103232,7 @@
 "title": "Índice de preços no consumidor (IPC, Base - 2025)",
 "geo": "PT/Continente",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103240,7 +103240,7 @@
 "title": "Índice de preços no consumidor (IPC, Base - 2025)",
 "geo": "PT/Continente",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103280,7 +103280,7 @@
 "title": "Índice de preços no consumidor (Taxa de variação mensal - Base 2025 - %)",
 "geo": "PT/Continente",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103288,7 +103288,7 @@
 "title": "Índice de preços no consumidor (Taxa de variação mensal - Base 2025 - %)",
 "geo": "PT/Continente",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103296,7 +103296,7 @@
 "title": "Índice de preços no consumidor (Taxa de variação homóloga - Base 2025 - %)",
 "geo": "PT/Continente",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103304,7 +103304,7 @@
 "title": "Índice de preços no consumidor (Taxa de variação homóloga - Base 2025 - %)",
 "geo": "PT/Continente",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103312,7 +103312,7 @@
 "title": "Índice de preços no consumidor (Taxa de variação média dos últimos 12 meses - Base 2025 - %)",
 "geo": "PT/Continente",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103320,7 +103320,7 @@
 "title": "Índice de preços no consumidor (Taxa de variação média dos últimos 12 meses - Base 2025 - %)",
 "geo": "PT/Continente",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103328,7 +103328,7 @@
 "title": "Índice harmonizado de preços no consumidor (IHPC, Base - 2025)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103336,7 +103336,7 @@
 "title": "Índice harmonizado de preços no consumidor (IHPC, Base - 2025)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103344,7 +103344,7 @@
 "title": "Índice harmonizado de preços no consumidor (Taxa de variação mensal - Base 2025 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103352,7 +103352,7 @@
 "title": "Índice harmonizado de preços no consumidor (Taxa de variação mensal - Base 2025 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103360,7 +103360,7 @@
 "title": "Índice harmonizado de preços no consumidor (Taxa de variação homóloga - Base 2025 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103368,7 +103368,7 @@
 "title": "Índice harmonizado de preços no consumidor (Taxa de variação homóloga - Base 2025 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103376,7 +103376,7 @@
 "title": "Índice harmonizado de preços no consumidor (Taxa de variação média dos últimos 12 meses - Base 2025 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103384,7 +103384,7 @@
 "title": "Índice harmonizado de preços no consumidor (Taxa de variação média dos últimos 12 meses - Base 2025 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103392,7 +103392,7 @@
 "title": "Índice de preços no consumidor (IPC, Base - 2025)",
 "geo": "NUTS",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103400,7 +103400,7 @@
 "title": "Índice de preços no consumidor (IPC, Base - 2025)",
 "geo": "NUTS",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103408,7 +103408,7 @@
 "title": "Índice de preços no consumidor (Taxa de variação mensal - Base 2025 - %)",
 "geo": "NUTS",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103416,7 +103416,7 @@
 "title": "Índice de preços no consumidor (Taxa de variação mensal - Base 2025 - %)",
 "geo": "NUTS",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103424,7 +103424,7 @@
 "title": "Índice de preços no consumidor (Taxa de variação homóloga - Base 2025 - %)",
 "geo": "NUTS",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103432,7 +103432,7 @@
 "title": "Índice de preços no consumidor (Taxa de variação homóloga - Base 2025 - %)",
 "geo": "NUTS",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103440,7 +103440,7 @@
 "title": "Índice de preços no consumidor (Taxa de variação média dos últimos 12 meses - Base 2025 - %)",
 "geo": "NUTS",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103448,7 +103448,7 @@
 "title": "Índice de preços no consumidor (Taxa de variação média dos últimos 12 meses - Base 2025 - %)",
 "geo": "NUTS",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços no consumidor"
 },
 {
@@ -103536,7 +103536,7 @@
 "title": "Importações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -103544,7 +103544,7 @@
 "title": "Exportações (€) de bens",
 "geo": "Agrupamento/País",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -103824,7 +103824,7 @@
 "title": "Proporção da população residente a viver em agregados sem capacidade financeira para manter a casa adequadamente aquecida (%)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2025",
+"last": "S7A2026",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -103840,7 +103840,7 @@
 "title": "Proporção da população residente que vive em alojamentos em que o teto deixa passar água ou existe humidade nas paredes ou apodrecimento das janelas ou soalho (%)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2025",
+"last": "S7A2026",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -103856,7 +103856,7 @@
 "title": "Proporção da população residente a viver em habitações não confortavelmente frescas durante o verão (%)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2025",
+"last": "S7A2026",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
@@ -103872,7 +103872,7 @@
 "title": "Proporção da população residente a viver em agregados em que se verificou algum atraso nos pagamentos regulares relativos a despesas correntes com a residência principal devido a dificuldades financeiras (%)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2025",
+"last": "S7A2026",
 "source": "INE, Inquérito às condições de vida e rendimento"
 },
 {
