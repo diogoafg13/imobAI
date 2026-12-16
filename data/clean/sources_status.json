@@ -84,7 +84,7 @@
   "eurostat_hpi": "ok (74 pontos, 2026Q2)",
   "eurostat_hicp": "ok (123 pontos, 2026Q3)",
   "eurostat_hpi_eu": "ok (2086 pontos, 2026Q2)",
-  "eurostat_hicp_eu": "CACHE (IHPC indisponível em todas as bases: I15: 500 Server Error: Internal Server Error for url: https://ec.europa.eu/eurostat/api/dissemination/statistics/)",
+  "eurostat_hicp_eu": "ok (3305 pontos, 2026Q3)",
   "bis_credit_gap": "ok (223 pontos, 2026Q2)"
  },
  "at": {
