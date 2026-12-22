@@ -1,5 +1,5 @@
 {
- "date": "20261221",
+ "date": "20261222",
  "ine": {
   "sales_price_annual": "sem código (config)",
   "building_permits": "sem código (config)",
@@ -73,12 +73,12 @@
   "euribor_3m": "ok (395 pontos, 2026-11)",
   "euribor_6m": "ok (395 pontos, 2026-11)",
   "euribor_12m": "ok (395 pontos, 2026-11)",
-  "mortgage_rate_pt": "ok (322 pontos, 2026-10)",
-  "mortgage_volume_pt": "ok (286 pontos, 2026-10)",
+  "mortgage_rate_pt": "CACHE (HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=60))",
+  "mortgage_volume_pt": "CACHE (HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=60))",
   "mortgage_volume_pure_pt": "ok (111 pontos, 2026-10)",
-  "mortgage_rate_pt_fix_f": "ok (322 pontos, 2026-10)",
-  "mortgage_rate_pt_fix_i": "ok (229 pontos, 2026-10)",
-  "mortgage_rate_pt_fix_o": "ok (229 pontos, 2026-10)",
+  "mortgage_rate_pt_fix_f": "CACHE (HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=60))",
+  "mortgage_rate_pt_fix_i": "CACHE (HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=60))",
+  "mortgage_rate_pt_fix_o": "CACHE (HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=60))",
   "mortgage_rate_pt_fix_p": "ok (222 pontos, 2026-10)",
   "mortgage_share_variable_pt": "ok (286 pontos, 2026-10)",
   "eurostat_hpi": "ok (74 pontos, 2026Q2)",
@@ -91,10 +91,10 @@
   "imi_rates": "ok (cache: taxas de 2025; 2026 ainda incompleto)"
  },
  "turismo": {
-  "al_rnal": "ok (cache de 2026-12-15: 111726 registos)"
+  "al_rnal": "ok (111640 registos, https://dadosabertos.turismodeportugal.pt/api/download/v1/items/4e62eb1977564991bd01e61d7aa8266f/csv?layers=6)"
  },
  "osm": {
-  "osm_points": "ok (cache de 2026-12-15: 14632 pontos)"
+  "osm_points": "ok (school: 9409, health: 4402, station: 832; 10 quadrículas novas; 8 falhas ((36, -8, 37, -7): Expecting value: line 1 column 1 (char 0)))"
  },
  "apa": {
   "flood_zones": "ok (cache de 2026-12-15: 63 polígonos, pretorno=T0100)"
@@ -102,8 +102,8 @@
  "stale": [],
  "discover": {
   "ine_probe": "nada novo (17 já sondados)",
-  "ine_catalog": "ok (cache: 13297 indicadores)",
-  "ogc": "ok (cache: dgt: 96 coleções, ^crus: 1, cadastro: 1, srup_: 19; exemplos com dados: crus, cadastro, srup_ran, srup_ren_areal, srup_areas_protegidas, srup_zec, srup_zpe, srup_perigosidade_inc_rural)",
+  "ine_catalog": "ok (13330 indicadores; opc=2: 13330)",
+  "ogc": "dgt: 96 coleções, ^crus: 1, cadastro: 1, srup_: 19; exemplos com dados: crus, cadastro, srup_ran, srup_ren_areal, srup_areas_protegidas, srup_zec, srup_zpe, srup_perigosidade_inc_rural",
   "services": "apa_inundacoes: 8 camadas"
  }
 }

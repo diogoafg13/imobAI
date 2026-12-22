@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15",
+"updated": "2026-12-22",
 "complete": true,
 "scanned": [],
 "items": [
@@ -2112,7 +2112,7 @@
 "title": "Despesa consolidada em ambiente (€) dos organismos de administração central",
 "geo": "Continente",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas das despesas da administração central e regional em proteção do ambiente"
 },
 {
@@ -2120,7 +2120,7 @@
 "title": "Despesa consolidada em ambiente (€) dos organismos de administração regional",
 "geo": "Região autónoma",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas das despesas da administração central e regional em proteção do ambiente"
 },
 {
@@ -9432,7 +9432,7 @@
 "title": "Movimento de passageiros em vias navegáveis interiores (N.º)",
 "geo": "Carreira fluvial",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito ao transporte fluvial de passageiros e veículos"
 },
 {
@@ -9440,7 +9440,7 @@
 "title": "Movimento de veículos em vias navegáveis interiores (N.º)",
 "geo": "Carreira fluvial",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito ao transporte fluvial de passageiros e veículos"
 },
 {
@@ -14520,7 +14520,7 @@
 "title": "Valor dos trabalhos realizados (€) por Empresas com 20 e mais pessoas ao serviço",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito anual às empresas de construção"
 },
 {
@@ -14528,7 +14528,7 @@
 "title": "Estrutura do valor dos trabalhos realizados (%) por Empresas com 20 e mais pessoas ao serviço",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito anual às empresas de construção"
 },
 {
@@ -28448,7 +28448,7 @@
 "title": "Fêmeas de raças autóctones (N.º)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2023",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos indicadores agroambientais"
 },
 {
@@ -28528,7 +28528,7 @@
 "title": "Consumo de energia por superfície agrícola utilizada (GJ/ ha)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos indicadores agroambientais"
 },
 {
@@ -41688,7 +41688,7 @@
 "title": "Taxa de juro implícita (Série 2012 - %) nos contratos de crédito à habitação",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Indicador de taxas de juro implícitas no crédito à habitação"
 },
 {
@@ -41696,7 +41696,7 @@
 "title": "Taxa de juro implícita (Série 2012 - %) nos contratos de crédito à habitação",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Indicador de taxas de juro implícitas no crédito à habitação"
 },
 {
@@ -41704,7 +41704,7 @@
 "title": "Capital médio em dívida (Série 2012 - €) nos contratos de crédito à habitação",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Indicador de taxas de juro implícitas no crédito à habitação"
 },
 {
@@ -41712,7 +41712,7 @@
 "title": "Prestação média vencida (Série 2012 - €) nos contratos de crédito à habitação",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Indicador de taxas de juro implícitas no crédito à habitação"
 },
 {
@@ -41720,7 +41720,7 @@
 "title": "Juros totais (Série 2012 - €) nos contratos de crédito à habitação",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Indicador de taxas de juro implícitas no crédito à habitação"
 },
 {
@@ -41728,7 +41728,7 @@
 "title": "Capital amortizado (Série 2012 - €) nos contratos de crédito à habitação",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Indicador de taxas de juro implícitas no crédito à habitação"
 },
 {
@@ -45432,7 +45432,7 @@
 "title": "Venda de suportes publicitários (€) das Empresas",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos serviços prestados às empresas"
 },
 {
@@ -45440,7 +45440,7 @@
 "title": "Custo de suportes publicitários (€) das Empresas",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito aos serviços prestados às empresas"
 },
 {
@@ -46760,7 +46760,7 @@
 "title": "Gastos (€) das empresas com atividade de gestão e proteção do ambiente",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -46768,7 +46768,7 @@
 "title": "Rendimentos (€) das empresas com atividade de gestão e proteção do ambiente",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -46776,7 +46776,7 @@
 "title": "Investimentos (€) das empresas com atividade de gestão e proteção do ambiente",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -46792,7 +46792,7 @@
 "title": "Empresas com atividade de gestão e proteção do ambiente com garantia financeira (% da CAE)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -46800,7 +46800,7 @@
 "title": "Empresas com atividade de gestão e proteção do ambiente e redução de emissões de GEE (% da CAE)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -46808,7 +46808,7 @@
 "title": "Empresas com atividade de gestão e proteção do ambiente e práticas ambientais correntes (% da CAE)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -50352,7 +50352,7 @@
 "title": "Óbitos de menos de 1 ano (N.º)",
 "geo": "Continente/R.A.",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Óbitos"
 },
 {
@@ -52072,7 +52072,7 @@
 "title": "Gastos (€) das empresas com atividade de gestão e proteção do ambiente",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -52080,7 +52080,7 @@
 "title": "Rendimentos (€) das empresas com atividade de gestão e proteção do ambiente",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -52088,7 +52088,7 @@
 "title": "Investimentos (€) das empresas com atividade de gestão e proteção do ambiente",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -53944,7 +53944,7 @@
 "title": "Acidentes de viação com vítimas (N.º)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Autoridade Nacional de Segurança Rodoviária"
 },
 {
@@ -54288,7 +54288,7 @@
 "title": "Empresas com atividade de gestão e proteção do ambiente com garantia financeira (% do total de empresas com atividade de gestão e proteção do ambiente)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -54296,7 +54296,7 @@
 "title": "Empresas com atividade de gestão e proteção do ambiente e redução de emissões de GEE (% do total de empresas com atividade de gestão e proteção do ambiente)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -54304,7 +54304,7 @@
 "title": "Empresas com atividade de gestão e proteção do ambiente e práticas ambientais correntes (% do total de empresas com atividade de gestão e proteção do ambiente)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -59016,7 +59016,7 @@
 "title": "Acidentes de viação com vítimas (N.º)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Autoridade Nacional de Segurança Rodoviária"
 },
 {
@@ -59024,7 +59024,7 @@
 "title": "Vítimas de acidentes de viação (N.º)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Autoridade Nacional de Segurança Rodoviária"
 },
 {
@@ -59032,7 +59032,7 @@
 "title": "Índice de gravidade (N.º) dos acidentes de viação com vítimas",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Autoridade Nacional de Segurança Rodoviária"
 },
 {
@@ -60840,7 +60840,7 @@
 "title": "Taxa de juro implícita (Série 2012 - %) nos contratos de crédito à habitação",
 "geo": "NUTS I",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Indicador de taxas de juro implícitas no crédito à habitação"
 },
 {
@@ -60848,7 +60848,7 @@
 "title": "Capital médio em dívida (Série 2012 - €) nos contratos de crédito à habitação",
 "geo": "NUTS I",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Indicador de taxas de juro implícitas no crédito à habitação"
 },
 {
@@ -60856,7 +60856,7 @@
 "title": "Prestação média vencida (Série 2012 - €) nos contratos de crédito à habitação",
 "geo": "NUTS I",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Indicador de taxas de juro implícitas no crédito à habitação"
 },
 {
@@ -60864,7 +60864,7 @@
 "title": "Juros totais (Série 2012 - €) nos contratos de crédito à habitação",
 "geo": "NUTS I",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Indicador de taxas de juro implícitas no crédito à habitação"
 },
 {
@@ -60872,7 +60872,7 @@
 "title": "Capital amortizado (Série 2012 - €) nos contratos de crédito à habitação",
 "geo": "NUTS I",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Indicador de taxas de juro implícitas no crédito à habitação"
 },
 {
@@ -63408,7 +63408,7 @@
 "title": "Consumo interno de materiais per capita (t/ hab.)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Conta satélite do ambiente"
 },
 {
@@ -63416,7 +63416,7 @@
 "title": "Consumo interno de materiais por unidade do PIB (t/ € )",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Conta satélite do ambiente"
 },
 {
@@ -66104,7 +66104,7 @@
 "title": "Mercadoria transportada (t) das empresas exploradoras de sistema ferroviário pesado",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito ao tráfego por caminho de ferro"
 },
 {
@@ -66112,7 +66112,7 @@
 "title": "Mercadoria transportada (tkm) das empresas exploradoras de sistema ferroviário pesado",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito ao tráfego por caminho de ferro"
 },
 {
@@ -69728,7 +69728,7 @@
 "title": "Produtividade de recursos (milhões €/ t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Conta satélite do ambiente"
 },
 {
@@ -69744,7 +69744,7 @@
 "title": "Entrada direta de materiais per capita (t/ hab.)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Conta satélite do ambiente"
 },
 {
@@ -71520,7 +71520,7 @@
 "title": "Proporção de acidentes de viação com vítimas em autoestradas (%)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Autoridade Nacional de Segurança Rodoviária"
 },
 {
@@ -71536,7 +71536,7 @@
 "title": "Consumo interno de materiais (Base 2016 - t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Conta satélite do ambiente"
 },
 {
@@ -71544,7 +71544,7 @@
 "title": "Entrada direta de materiais (Base 2016 - t)",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Conta satélite do ambiente"
 },
 {
@@ -74176,7 +74176,7 @@
 "title": "Dormidas (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -74184,7 +74184,7 @@
 "title": "Hóspedes (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -83528,7 +83528,7 @@
 "title": "Índices de preços na produção industrial - Total - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83536,7 +83536,7 @@
 "title": "Índices de preços na produção industrial no mercado interno - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83544,7 +83544,7 @@
 "title": "Índices de preços na produção industrial no mercado externo - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83552,7 +83552,7 @@
 "title": "Índices de preços na produção industrial - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83560,7 +83560,7 @@
 "title": "Índices de preços na produção industrial - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83568,7 +83568,7 @@
 "title": "Índices de preços na produção industrial - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83576,7 +83576,7 @@
 "title": "Índices de preços na produção industrial - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83584,7 +83584,7 @@
 "title": "Índices de preços na produção industrial no mercado interno - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83592,7 +83592,7 @@
 "title": "Índices de preços na produção industrial no mercado interno - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83600,7 +83600,7 @@
 "title": "Índices de preços na produção industrial no mercado interno - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83608,7 +83608,7 @@
 "title": "Índices de preços na produção industrial no mercado externo - bruto (Taxa de variação mensal - Base 2021 %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83616,7 +83616,7 @@
 "title": "Índices de preços na produção industrial no mercado externo - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83624,7 +83624,7 @@
 "title": "Índices de preços na produção industrial no mercado externo - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83632,7 +83632,7 @@
 "title": "Índices de preços na produção industrial - Total - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83640,7 +83640,7 @@
 "title": "Índices de preços na produção industrial - Total - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -83648,7 +83648,7 @@
 "title": "Índices de preços na produção industrial - Total - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índice de preços na produção de produtos industriais (Base 2021)"
 },
 {
@@ -84328,7 +84328,7 @@
 "title": "Dormidas (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -84336,7 +84336,7 @@
 "title": "Hóspedes (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -84376,7 +84376,7 @@
 "title": "Nados-vivos (N.º)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Nados-vivos"
 },
 {
@@ -84384,7 +84384,7 @@
 "title": "Casamentos celebrados (N.º)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Casamentos"
 },
 {
@@ -84416,7 +84416,7 @@
 "title": "Óbitos (N.º)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Óbitos"
 },
 {
@@ -84424,7 +84424,7 @@
 "title": "Óbitos (N.º)",
 "geo": "NUTS III",
 "periodicity": "Semanal",
-"last": "1A202644_2",
+"last": "1A202649_2",
 "source": "INE, Óbitos"
 },
 {
@@ -84448,7 +84448,7 @@
 "title": "Compras através de Terminais de Pagamento Automático (€)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "SIBS, Estatísticas das operações da Rede Multibanco"
 },
 {
@@ -84456,7 +84456,7 @@
 "title": "Levantamentos nacionais em Caixas Automáticos Multibanco (€)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "SIBS, Estatísticas das operações da Rede Multibanco"
 },
 {
@@ -89688,7 +89688,7 @@
 "title": "Acidentes de viação com vítimas (N.º)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Autoridade Nacional de Segurança Rodoviária"
 },
 {
@@ -89696,7 +89696,7 @@
 "title": "Vítimas de acidentes de viação (N.º)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Autoridade Nacional de Segurança Rodoviária"
 },
 {
@@ -89704,7 +89704,7 @@
 "title": "Índice de gravidade (N.º) dos acidentes de viação com vítimas",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Autoridade Nacional de Segurança Rodoviária"
 },
 {
@@ -89712,7 +89712,7 @@
 "title": "Proporção de acidentes de viação com vítimas em autoestradas (%)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Autoridade Nacional de Segurança Rodoviária"
 },
 {
@@ -90256,7 +90256,7 @@
 "title": "Levantamentos em Caixas Automáticos Multibanco (N.º)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "SIBS, Estatísticas das operações da Rede Multibanco"
 },
 {
@@ -90264,7 +90264,7 @@
 "title": "Levantamentos em Caixas Automáticos Multibanco (€)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "SIBS, Estatísticas das operações da Rede Multibanco"
 },
 {
@@ -90272,7 +90272,7 @@
 "title": "Compras através de Terminais de Pagamento Automático (N.º)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "SIBS, Estatísticas das operações da Rede Multibanco"
 },
 {
@@ -90280,7 +90280,7 @@
 "title": "Compras através de Terminais de Pagamento Automático (€)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "SIBS, Estatísticas das operações da Rede Multibanco"
 },
 {
@@ -92000,7 +92000,7 @@
 "title": "Prémios brutos emitidos pelos estabelecimentos de empresas de seguros por habitante (€/ hab.)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos seguros e resseguros"
 },
 {
@@ -92008,7 +92008,7 @@
 "title": "Pessoal ao serviço (N.º) nos estabelecimentos de empresas de seguros",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos seguros e resseguros"
 },
 {
@@ -92016,7 +92016,7 @@
 "title": "Custos com o pessoal (€) nos estabelecimentos de empresas de seguros",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos seguros e resseguros"
 },
 {
@@ -92024,7 +92024,7 @@
 "title": "Prémios brutos emitidos (€) pelos estabelecimentos de empresas de seguros",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos seguros e resseguros"
 },
 {
@@ -92032,7 +92032,7 @@
 "title": "Estabelecimentos de empresas de seguros (N.º)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas dos seguros e resseguros"
 },
 {
@@ -94416,7 +94416,7 @@
 "title": "Bombeiros (N.º)",
 "geo": "NUTS III",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às entidades detentoras de corpos de bombeiros"
 },
 {
@@ -94424,7 +94424,7 @@
 "title": "Bombeiros (N.º)",
 "geo": "NUTS III",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às entidades detentoras de corpos de bombeiros"
 },
 {
@@ -94432,7 +94432,7 @@
 "title": "Investimentos, gastos e rendimentos (€) das entidades detentoras de corpos de bombeiros",
 "geo": "NUTS III",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às entidades detentoras de corpos de bombeiros"
 },
 {
@@ -94440,7 +94440,7 @@
 "title": "Serviços prestados (N.º) pelos corpos de bombeiros",
 "geo": "NUTS III",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às entidades detentoras de corpos de bombeiros"
 },
 {
@@ -94448,7 +94448,7 @@
 "title": "Bombeiros (N.º)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às entidades detentoras de corpos de bombeiros"
 },
 {
@@ -94456,7 +94456,7 @@
 "title": "Corpos de bombeiros (N.º)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às entidades detentoras de corpos de bombeiros"
 },
 {
@@ -99896,7 +99896,7 @@
 "title": "Empresas que realizaram atividades de proteção ambiental (% da CAE)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -99904,7 +99904,7 @@
 "title": "Emprego equivalente a tempo completo em atividades de ambiente (N.º)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -99912,7 +99912,7 @@
 "title": "Empresas com atividade de gestão e proteção do ambiente e certificação ambiental (% da CAE)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -99920,7 +99920,7 @@
 "title": "Empresas com atividade de gestão e proteção do ambiente e certificação ambiental (% do total de empresas com atividade de gestão e proteção do ambiente)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -99928,7 +99928,7 @@
 "title": "Empresas que realizaram atividades de proteção ambiental (% do total de empresas)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -99936,7 +99936,7 @@
 "title": "Investimentos (€) das empresas com atividade de gestão e proteção do ambiente",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Inquérito às empresas - gestão e proteção do ambiente"
 },
 {
@@ -100152,7 +100152,7 @@
 "title": "Proporção do produto interno bruto face ao total de Portugal (Base 2021 - %)",
 "geo": "NUTS 3",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100160,7 +100160,7 @@
 "title": "Produto interno bruto (B.1*g) por habitante a preços correntes (Base 2021 - €)",
 "geo": "NUTS 3",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100168,7 +100168,7 @@
 "title": "Produto interno bruto por habitante (PT=100) (Base 2021 - %)",
 "geo": "NUTS 3",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100176,7 +100176,7 @@
 "title": "Produto interno bruto por habitante em PPC (UE27=100) (Base 2021 - %)",
 "geo": "NUTS 3",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100184,7 +100184,7 @@
 "title": "Remuneração média dos empregados (Base 2021 - €)",
 "geo": "NUTS 3",
 "periodicity": "Anual",
-"last": "S7A2023",
+"last": "S7A2024",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100192,7 +100192,7 @@
 "title": "Rendimento disponível bruto (B.6g) das famílias por habitante (Base 2021 - €)",
 "geo": "NUTS 2",
 "periodicity": "Anual",
-"last": "S7A2023",
+"last": "S7A2024",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100200,7 +100200,7 @@
 "title": "Proporção de formação bruta de capital fixo no valor acrescentado bruto (Base 2021 - %)",
 "geo": "NUTS 2",
 "periodicity": "Anual",
-"last": "S7A2023",
+"last": "S7A2024",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100208,7 +100208,7 @@
 "title": "Proporção do valor acrescentado bruto no total da região (%)",
 "geo": "NUTS 2",
 "periodicity": "Anual",
-"last": "S7A2023",
+"last": "S7A2024",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100216,7 +100216,7 @@
 "title": "Produtividade aparente do trabalho (Base 2021 - €)",
 "geo": "NUTS 2",
 "periodicity": "Anual",
-"last": "S7A2023",
+"last": "S7A2024",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100224,7 +100224,7 @@
 "title": "Remuneração média dos empregados (Base 2021 - €)",
 "geo": "NUTS 2",
 "periodicity": "Anual",
-"last": "S7A2023",
+"last": "S7A2024",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100232,7 +100232,7 @@
 "title": "Remuneração dos empregados no valor acrescentado bruto (Base 2021 - %)",
 "geo": "NUTS 2",
 "periodicity": "Anual",
-"last": "S7A2023",
+"last": "S7A2024",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100256,7 +100256,7 @@
 "title": "Valor acrescentado bruto (B.1g) a preços correntes (Base 2021 - €)",
 "geo": "NUTS 2",
 "periodicity": "Anual",
-"last": "S7A2023",
+"last": "S7A2024",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100264,7 +100264,7 @@
 "title": "Emprego - indivíduos totais (Base 2021 - N.º)",
 "geo": "NUTS 2",
 "periodicity": "Anual",
-"last": "S7A2023",
+"last": "S7A2024",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100376,7 +100376,7 @@
 "title": "Produtividade aparente do trabalho (Base 2021 - €)",
 "geo": "NUTS 3",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100384,7 +100384,7 @@
 "title": "Produto interno bruto (B.1*g) a preços correntes (Base 2021 - €)",
 "geo": "NUTS 3",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100392,7 +100392,7 @@
 "title": "Remunerações dos empregados (Base 2021 - €)",
 "geo": "NUTS 3",
 "periodicity": "Anual",
-"last": "S7A2023",
+"last": "S7A2024",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100400,7 +100400,7 @@
 "title": "Rendimento disponível bruto (B.6g) das famílias (Base 2021 - €)",
 "geo": "NUTS 2",
 "periodicity": "Anual",
-"last": "S7A2023",
+"last": "S7A2024",
 "source": "INE, Contas económicas regionais"
 },
 {
@@ -100408,7 +100408,7 @@
 "title": "Grau de abertura (%)",
 "geo": "NUTS III",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -100416,7 +100416,7 @@
 "title": "Intensidade exportadora (%)",
 "geo": "NUTS 3",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "INE, Estatísticas do comércio internacional de bens"
 },
 {
@@ -100728,7 +100728,7 @@
 "title": "Índice de emprego total - bruto (Taxa de variação homóloga - Base 2021 - %) das empresas",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Síntese mensal de conjuntura"
 },
 {
@@ -100736,7 +100736,7 @@
 "title": "Índice de produção industrial dos principais países clientes de Portugal - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Total",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Síntese mensal de conjuntura"
 },
 {
@@ -100744,7 +100744,7 @@
 "title": "Indicador de formação bruta de capital fixo - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Síntese mensal de conjuntura"
 },
 {
@@ -100752,7 +100752,7 @@
 "title": "Indicador de formação bruta de capital fixo em construção - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Síntese mensal de conjuntura"
 },
 {
@@ -100760,7 +100760,7 @@
 "title": "Indicador de formação bruta de capital fixo em outras máquinas e equipamentos - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Síntese mensal de conjuntura"
 },
 {
@@ -100768,7 +100768,7 @@
 "title": "Indicador de formação bruta de capital fixo em equipamento de transporte - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Síntese mensal de conjuntura"
 },
 {
@@ -100776,7 +100776,7 @@
 "title": "Indicador de consumo privado - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Síntese mensal de conjuntura"
 },
 {
@@ -100784,7 +100784,7 @@
 "title": "Indicador de consumo privado em bens duradouros - ajustado de efeitos de calendário e de sazonalidade (Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Síntese mensal de conjuntura"
 },
 {
@@ -100792,7 +100792,7 @@
 "title": "Indicador de consumo privado em bens não duradouros e serviços - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Síntese mensal de conjuntura"
 },
 {
@@ -100968,7 +100968,7 @@
 "title": "Apreciação sobre a evolução da carteira de encomendas na indústria transformadora dos principais países clientes de Portugal (SRE - Valores corrigidos de sazonalidade)",
 "geo": "Total",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Síntese económica de conjuntura"
 },
 {
@@ -100984,7 +100984,7 @@
 "title": "Indicador de atividade económica (Série 1996 - Taxa de variação homóloga - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Síntese económica de conjuntura"
 },
 {
@@ -101928,7 +101928,7 @@
 "title": "Desempregados inscritos em centros de emprego do IEFP (movimento ao longo do mês - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Instituto do Emprego e Formação Profissional"
 },
 {
@@ -101936,7 +101936,7 @@
 "title": "Ofertas de emprego em centros de emprego do IEFP (movimento ao longo do mês - N.º)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Instituto do Emprego e Formação Profissional"
 },
 {
@@ -103496,7 +103496,7 @@
 "title": "Indicador de vendas de cimento no mercado interno (Taxa de variação homóloga - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Síntese mensal de conjuntura"
 },
 {
@@ -103504,7 +103504,7 @@
 "title": "Indicador de vendas de varão para betão no mercado interno (Taxa de variação homóloga - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202609",
+"last": "S3A202610",
 "source": "INE, Síntese mensal de conjuntura"
 },
 {
@@ -103768,7 +103768,7 @@
 "title": "Compras através de Terminais de Pagamento Automático (N.º)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "SIBS, Estatísticas das instituições de crédito e sociedades financeiras"
 },
 {
@@ -103776,7 +103776,7 @@
 "title": "Compras através de Terminais de Pagamento Automático (€)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "SIBS, Estatísticas das instituições de crédito e sociedades financeiras"
 },
 {
@@ -105948,6 +105948,30 @@
 "source": "Instituto da Mobilidade e dos Transportes"
 },
 {
+"varcd": "0014983",
+"title": "Entidades produtoras de bens e serviços de ambiente (N.º)",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito ao setor dos bens e serviços do ambiente"
+},
+{
+"varcd": "0014984",
+"title": "Volume de negócios (€) das entidades produtoras de bens e serviços de ambiente",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito ao setor dos bens e serviços do ambiente"
+},
+{
+"varcd": "0014985",
+"title": "Volume de negócios ambiental (€) das entidades produtoras de bens e serviços de ambiente",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito ao setor dos bens e serviços do ambiente"
+},
+{
 "varcd": "0014987",
 "title": "Proporção de empresas com 10 e mais pessoas ao serviço com presença na Internet (%)",
 "geo": "Portugal",
@@ -106378,6 +106402,246 @@
 "periodicity": "Anual",
 "last": "S7A2025",
 "source": "INE, Inquérito aos estabelecimentos comerciais - unidades comerciais de dimensão relevante"
+},
+{
+"varcd": "0015041",
+"title": "Volume de negócios (€) das empresas de comércio por grosso",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos serviços prestados às empresas"
+},
+{
+"varcd": "0015042",
+"title": "Volume de negócios (€) das empresas de comércio a retalho",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos serviços prestados às empresas"
+},
+{
+"varcd": "0015043",
+"title": "Distribuição do volume de negócios (%) das empresas de comércio por grosso",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos serviços prestados às empresas"
+},
+{
+"varcd": "0015044",
+"title": "Distribuição do volume de negócios (%) das empresas de comércio a retalho",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos serviços prestados às empresas"
+},
+{
+"varcd": "0015045",
+"title": "Estabelecimentos de outra intermediação monetária por 10 000 habitantes (Série CAE Rev. 4 - N.º)",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015046",
+"title": "Crédito à habitação por habitante (Série CAE Rev. 4 - €)",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015047",
+"title": "Depósitos de clientes (Série CAE Rev. 4 - €) nos estabelecimentos de outra intermediação monetária",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015048",
+"title": "Crédito concedido (Série CAE Rev. 4 - €) por estabelecimentos de outra intermediação monetária",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015049",
+"title": "Taxa de depósitos de emigrantes (Série CAE Rev. 4 - %)",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015050",
+"title": "Taxa de crédito à habitação (Série CAE Rev. 4 - %)",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015051",
+"title": "Juros e custos equiparados (Série CAE Rev.4 - €) dos estabelecimentos de outra intermediação monetária",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015052",
+"title": "Juros e proveitos equiparados (Série CAE Rev. 4 - €) dos estabelecimentos de outra intermediação monetária",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015053",
+"title": "Juros de depósitos de clientes (Série CAE Rev. 4 - €) dos estabelecimentos de outra intermediação monetária",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015054",
+"title": "Comissões (Recebidas) dos estabelecimentos de outra intermediação monetária (Série CAE Rev. 4 - €)",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015055",
+"title": "Estabelecimentos de bancos e caixas económicas (Série CAE Rev.4 - N.º)",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015056",
+"title": "Pessoal ao serviço (Série CAE Rev. 4 - N.º) nos estabelecimentos de bancos e caixas económicas",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015057",
+"title": "Custos com o pessoal (Série CAE Rev. 4 - €) nos estabelecimentos de bancos e caixas económicas",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015058",
+"title": "Estabelecimentos de caixas de crédito agrícola mútuo (Série CAE Rev. 4 - N.º)",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015059",
+"title": "Pessoal ao serviço (Série CAE Rev. 4 - N.º) nos estabelecimentos de caixas de crédito agrícola mútuo",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015060",
+"title": "Custos com o pessoal (Série CAE Rev. 4 - €) nos estabelecimentos de caixas de crédito agrícola mútuo",
+"geo": "Município",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Estatísticas das instituições de crédito e sociedades financeiras"
+},
+{
+"varcd": "0015061",
+"title": "Prestações de serviços em atividades informáticas e conexas (€) das empresas",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos serviços prestados às empresas"
+},
+{
+"varcd": "0015062",
+"title": "Prestações de serviços em atividades jurídicas (€) das empresas",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos serviços prestados às empresas"
+},
+{
+"varcd": "0015063",
+"title": "Prestações de serviços em atividades de contabilidade, auditoria e consultoria (€) das empresas",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos serviços prestados às empresas"
+},
+{
+"varcd": "0015064",
+"title": "Prestações de serviços em atividades de arquitetura, engenharia e técnicas afins (€) das empresas",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos serviços prestados às empresas"
+},
+{
+"varcd": "0015065",
+"title": "Prestações de serviços em atividades de ensaios e análises técnicas (€) das empresas",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos serviços prestados às empresas"
+},
+{
+"varcd": "0015066",
+"title": "Prestações de serviços em atividades de publicidade (€) das empresas",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos serviços prestados às empresas"
+},
+{
+"varcd": "0015067",
+"title": "Prestações de serviços em atividades de estudos de mercado e sondagens de opinião (€) das empresas",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos serviços prestados às empresas"
+},
+{
+"varcd": "0015068",
+"title": "Prestações de serviços em atividades de emprego (€) das empresas",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito aos serviços prestados às empresas"
+},
+{
+"varcd": "0015069",
+"title": "Diferencial das pensões medianas entre mulheres e homens (65 ou mais anos - %)",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito às condições de vida e rendimento"
+},
+{
+"varcd": "0015070",
+"title": "Diferencial das pensões médias entre mulheres e homens (65 ou mais anos - %)",
+"geo": "Portugal",
+"periodicity": "Anual",
+"last": "S7A2025",
+"source": "INE, Inquérito às condições de vida e rendimento"
 }
 ]
 }
