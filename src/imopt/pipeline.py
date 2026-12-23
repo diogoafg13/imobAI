@@ -45,12 +45,30 @@ def ingest_ine(cfg: dict, data_dir: Path, today: str, pause: float = 60.0) -> tu
     fetched: dict[tuple, pd.DataFrame] = {}   # o mesmo indicador com outras categorias: um só pedido
     errors: dict[str, Exception] = {}
 
+    def by_year(varcd: str, spec: dict) -> pd.DataFrame:
+        """Os últimos `years_back` anos civis, um pedido por ano (o INE recusa códigos com demasiadas linhas). Um ano
+        recusado ou vazio ainda não foi publicado; se nenhum vier, a recusa é do código."""
+        last, parts, refused = dt.date.today().year - 1, [], None
+        for y in range(last, last - spec["years_back"], -1):
+            dims = {**(spec.get("dims") or {}), "api_Dim1": f"S7A{y}"}
+            try:
+                part = ine.parse_response(ine.fetch(base, varcd, lang, dims, **fetch_kw), varcd)
+            except ine.RefusedError as e:
+                refused = e
+                continue
+            if not part.empty:
+                parts.append(part)
+        if not parts and refused:
+            raise refused
+        return pd.concat(parts, ignore_index=True) if parts else pd.DataFrame()
+
     def one(key: str, spec: dict) -> None:
         varcd = spec["varcd"]
-        ckey = (varcd, tuple(sorted((k, v) for k, v in (spec.get("dims") or {}).items() if k.startswith("api_"))))
+        years = spec.get("years_back")
+        ckey = (varcd, years, tuple(sorted((k, v) for k, v in (spec.get("dims") or {}).items() if k.startswith("api_"))))
         if ckey not in fetched:
-            payload = ine.fetch(base, varcd, lang, spec.get("dims"), **fetch_kw)
-            raw = ine.parse_response(payload, varcd)
+            raw = by_year(varcd, spec) if years else ine.parse_response(
+                ine.fetch(base, varcd, lang, spec.get("dims"), **fetch_kw), varcd)
             if raw.empty:
                 raise ValueError("resposta vazia")
             _write_parquet(raw, data_dir / "raw" / "ine" / varcd / f"{today}.parquet")
@@ -58,7 +76,11 @@ def ingest_ine(cfg: dict, data_dir: Path, today: str, pause: float = 60.0) -> tu
         raw = fetched[ckey]
         filt = {k: v for k, v in (spec.get("dims") or {}).items() if not k.startswith("api_")}
         df = ine.apply_dim_filters(raw, filt, varcd)
-        _write_parquet(df, data_dir / "clean" / f"ine_{key}.parquet")
+        prev = data_dir / "clean" / f"ine_{key}.parquet"
+        if years and prev.exists():      # os anos que não se pediram agora
+            old = pd.read_parquet(prev)
+            df = pd.concat([old[~old["period"].isin(df["period"].unique())], df], ignore_index=True)
+        _write_parquet(df, prev)
         frames[key] = df
         chosen = ine.dim_labels(raw, filt)
         status[key] = f"ok ({len(df)} linhas, {df['period'].max()})" + (f" [{chosen}]" if chosen else "")

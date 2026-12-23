@@ -338,3 +338,47 @@ def test_refused_code_does_not_repeat_the_build_but_no_contact_does(tmp_path, mo
     assert pipeline.ine_live(status)["live"] is False
     only_refused = {"a": status["refused"]}
     assert pipeline.ine_live(only_refused)["live"] is False      # tudo recusado: não é um build com dados do INE
+
+
+def test_years_back_asks_one_year_at_a_time_and_keeps_older_years(tmp_path, monkeypatch):
+    import datetime as dt
+    from imopt import pipeline
+    last = dt.date.today().year - 1
+    cfg = {"ine": {"base_url": "http://x", "indicators": {
+        "lic": {"varcd": "0000087", "optional": True, "years_back": 3, "dims": {"dim_3": "T"}}}}}
+    unpublished, asked = {last}, []
+
+    def year(y, v):
+        return [{"Dados": {str(y): [{"geocod": "1701106", "geodsg": "Lisboa", "valor": v, "dim_3": "T", "dim_3_t": "Total"},
+                                    {"geocod": "1701106", "geodsg": "Lisboa", "valor": "9", "dim_3": "1", "dim_3_t": "T0"}]}}]
+
+    def fetch(base, varcd, lang, dims, **k):
+        y = int(dims["api_Dim1"].removeprefix("S7A"))
+        asked.append(y)
+        return REFUSAL if y in unpublished else year(y, "2")
+    monkeypatch.setattr(pipeline.ine, "fetch", fetch)
+    monkeypatch.setenv("IMOPT_INE_MODE", "auto")
+    old = ine.apply_dim_filters(pd.concat([ine.parse_response(year(y, "1"), "x") for y in (last - 5, last - 1)]), {"dim_3": "T"}, "x")
+    (tmp_path / "clean").mkdir()
+    old.to_parquet(tmp_path / "clean" / "ine_lic.parquet")
+
+    frames, status = pipeline.ingest_ine(cfg, tmp_path, "d", pause=0)
+    assert asked == [last, last - 1, last - 2]
+    got = {k: list(g["value"]) for k, g in frames["lic"].groupby("period")}
+    # o ano por publicar não estraga nada; os pedidos substituem os antigos; o mais antigo fica; nada repetido
+    assert got == {str(last - 5): [1.0], str(last - 2): [2.0], str(last - 1): [2.0]}
+    assert status["lic"].startswith("ok")
+    assert len(pd.read_parquet(tmp_path / "clean" / "ine_lic.parquet")) == 3
+
+    unpublished.update({last - 1, last - 2})                     # tudo recusado: usa o snapshot e diz porquê
+    frames, status = pipeline.ingest_ine(cfg, tmp_path, "d", pause=0)
+    assert status["lic"].startswith(pipeline.REFUSED) and len(frames["lic"]) == 3
+
+
+def test_census_config_asks_ine_for_a_single_period():
+    import yaml
+    from pathlib import Path
+    ind = yaml.safe_load((Path(__file__).parent.parent / "config" / "sources.yml").read_text(encoding="utf-8"))["ine"]["indicators"]
+    census = [s for s in ind.values() if s.get("varcd") == "0012502"]
+    assert len(census) == 4 and all(s["dims"]["api_Dim1"] == "S7A2021" for s in census)
+    assert ind["lic_dwellings"]["years_back"] >= 4               # 3 publicados + o que ainda pode não ter saído

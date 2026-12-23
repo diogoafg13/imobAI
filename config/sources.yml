@@ -144,6 +144,9 @@ ine:
       description: Fogos licenciados em construções novas para habitação (N.º)
       level: parish
       dims: {dim_3: "T"}
+      # O INE recusa os 31 anos num só pedido (limite de linhas, dezembro de 2026): pede os últimos 4 anos civis, um de
+      # cada vez, e mantém os anteriores do snapshot. A tabela por freguesia usa os 3 últimos anos publicados.
+      years_back: 4
       period_kind: year
       optional: true
     rent_contracts:
@@ -249,11 +252,13 @@ ine:
     # Censos 2021 (0012502): geocod de 4 dígitos = concelho (DICO), 6 = freguesia. dim_3 = forma de ocupação
     # (1 habitual, 2 secundária, 3 vago para venda/arrendamento, 4 vago por outros motivos, T total);
     # dim_4 = tipo de edifício, dim_5 = n.º de alojamentos no edifício (ambos T = Total).
+    # api_Dim1: desde dezembro de 2026 o INE recusa este código com todos os períodos ("excede o limite de linhas";
+    # pede períodos individuais). S7A2021 = o único período, segundo o catálogo do INE.
     census_total:
       varcd: "0012502"
       description: Alojamentos familiares clássicos, Censos 2021 (N.º)
       level: municipality
-      dims: {dim_3: "T", dim_4: "T", dim_5: "T"}
+      dims: {api_Dim1: "S7A2021", dim_3: "T", dim_4: "T", dim_5: "T"}
       optional: true
       static: true            # Censos 2021: só muda com o próximo censo (sem alerta de série parada)
     # Censos 2021, edifícios por época de construção (dim_3: 01 antes de 1919, 02 1919–1945, 03 1946–1960, … T) e
@@ -305,21 +310,21 @@ ine:
       varcd: "0012502"
       description: Alojamentos de residência secundária, Censos 2021 (N.º)
       level: municipality
-      dims: {dim_3: "2", dim_4: "T", dim_5: "T"}
+      dims: {api_Dim1: "S7A2021", dim_3: "2", dim_4: "T", dim_5: "T"}
       optional: true
       static: true            # Censos 2021: só muda com o próximo censo (sem alerta de série parada)
     census_vacant_market:
       varcd: "0012502"
       description: Alojamentos vagos para venda ou arrendamento, Censos 2021 (N.º)
       level: municipality
-      dims: {dim_3: "3", dim_4: "T", dim_5: "T"}
+      dims: {api_Dim1: "S7A2021", dim_3: "3", dim_4: "T", dim_5: "T"}
       optional: true
       static: true            # Censos 2021: só muda com o próximo censo (sem alerta de série parada)
     census_vacant_other:
       varcd: "0012502"
       description: Alojamentos vagos por outros motivos, Censos 2021 (N.º)
       level: municipality
-      dims: {dim_3: "4", dim_4: "T", dim_5: "T"}
+      dims: {api_Dim1: "S7A2021", dim_3: "4", dim_4: "T", dim_5: "T"}
       optional: true
       static: true            # Censos 2021: só muda com o próximo censo (sem alerta de série parada)
     irs_median:
