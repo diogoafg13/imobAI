@@ -2178,13 +2178,14 @@ function renderSources() {
   // séries que deixaram de ser atualizadas na fonte (ex.: mudança de código ou de base), sem dar erro
   const stale = (META.stale || []).filter((r) => r && r.key);
   const bad = all.filter((r) => /^(CACHE|ERRO|AVISO)/.test(r[2]));
-  const cache = bad.filter((r) => r[0] === 'INE' && r[2].startsWith('CACHE'));
+  // só os que ficaram por contactar; os códigos que o INE recusou contam como séries com dados anteriores
+  const cache = bad.filter((r) => r[0] === 'INE' && r[2].startsWith('CACHE') && !r[2].startsWith('CACHE (INE recusou'));
   const day = META.built_at.slice(0, 10);
   let head;
   if (cache.length) head = `⚠ O INE não respondeu neste build (${day}): ${cache.length} ${cache.length === 1 ? 'indicador usa' : 'indicadores usam'} os dados do último build que chegou ao INE${sum && sum.last_live ? ` (${sum.last_live})` : ''}. Nova tentativa automática mais tarde.`;
   else if (bad.length) {
     const old = bad.filter((r) => r[2].startsWith('CACHE')).length, err = bad.length - old;
-    head = `Fontes atualizadas em ${day}${old ? `; ${old} ${old === 1 ? 'série usa' : 'séries usam'} os dados do último build que a obteve` : ''}${err ? `; ${err} ${err === 1 ? 'indicador opcional' : 'indicadores opcionais'} com erro (fora do painel)` : ''}.`;
+    head = `Fontes atualizadas em ${day}${old ? `; ${old} ${old === 1 ? 'série usa' : 'séries usam'} os dados do último build que ${old === 1 ? 'a' : 'as'} obteve` : ''}${err ? `; ${err} ${err === 1 ? 'indicador opcional' : 'indicadores opcionais'} com erro (fora do painel)` : ''}.`;
   }
   else head = `✓ Todas as fontes atualizadas em ${day}.`;
   if (stale.length) head += ` ⚠ ${stale.length} ${stale.length === 1 ? 'série parece parada' : 'séries parecem paradas'} na fonte (último dado mais antigo do que o normal).`;
@@ -2195,7 +2196,7 @@ function renderSources() {
   const staleTxt = stale.length ? `<p class="muted">Séries paradas: ${stale.map((r) => `${esc(r.source)} ${esc(r.key)} (último período ${esc(qpt(r.last))}, há ${r.months} meses; normal até ${r.limit})`).join('; ')}. A fonte pode ter mudado de código ou de base: os números que dependem destas séries podem estar desatualizados.</p>` : '';
   $('#sources-body').innerHTML = `<p class="muted">${ok} de ${all.length} fontes descarregadas neste build.</p>${staleTxt}` + (bad.length
     ? `<div class="table-wrap"><table class="ol-table"><thead><tr><th>Fonte</th><th>Indicador</th><th>Estado</th></tr></thead><tbody>${bad.map((r) =>
-      `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td style="text-align:left">${esc(r[2].slice(0, 140))}</td></tr>`).join('')}</tbody></table></div>` : '');
+      `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td style="text-align:left">${esc(r[2].slice(0, 260))}</td></tr>`).join('')}</tbody></table></div>` : '');
 }
 // ---------- separadores: cada secção pertence a um tema; os links entre secções mudam de separador sozinhos
 // ---------- guia: perguntas -> concelhos e freguesias que melhor encaixam

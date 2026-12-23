@@ -289,8 +289,52 @@ def test_ine_live_summary_drives_workflow_retries(tmp_path):
     import json
     from imopt import pipeline
     st = {"a": "ok (10 linhas, 2026Q1)", "b": "ERRO: dims", "c": "sem código (config)", "geo": "CACHE (download falhou)"}
-    assert pipeline.ine_live(st) == {"live": True, "n_ok": 1, "n_cache": 0, "n_error": 1}
+    assert pipeline.ine_live(st) == {"live": True, "n_ok": 1, "n_cache": 0, "n_refused": 0, "n_error": 1}
     st["d"] = "CACHE (INE indisponível)"
     assert pipeline.ine_live(st)["live"] is False
     pipeline.write_ine_status(st, tmp_path)
     assert json.loads((tmp_path / "clean" / "ine_status.json").read_text())["live"] is False
+
+
+REFUSAL = [{"Sucesso": {"Falso": [{"IndicadorCod": "0012502", "Lingua": "PT", "DataExtracao": "2026-12-22",
+                                   "Msg": "motivo do INE"}]}}]
+
+
+def test_refusal_keeps_the_reason_ine_gives():
+    with pytest.raises(ine.RefusedError, match="motivo do INE") as e:
+        ine.parse_response(REFUSAL, "0012502")
+    assert "Lingua" not in str(e.value)
+    with pytest.raises(ine.RefusedError, match="outra coisa"):   # outro formato: o início da resposta
+        ine.parse_response({"outra coisa": 1}, "0012502")
+
+
+def test_refused_code_does_not_repeat_the_build_but_no_contact_does(tmp_path, monkeypatch):
+    """Dezembro de 2026: o INE respondia a 59 indicadores e recusava 5; o build inteiro repetia-se todos os dias."""
+    from imopt import pipeline
+    clean = tmp_path / "clean"
+    clean.mkdir()
+    keys = ["good", "refused", "after"]
+    for k in keys:
+        pd.DataFrame({"dico": ["1106"], "value": [1.0]}).to_parquet(clean / f"ine_{k}.parquet")
+    cfg = {"ine": {"base_url": "http://x", "indicators": {k: {"varcd": k, "optional": True} for k in keys}}}
+    data = [{"Dados": {"2024": [{"geocod": "1701106", "geodsg": "Lisboa", "valor": "1"}]}}]
+    down = set()
+
+    def fetch(base, varcd, *a, **k):
+        if varcd in down:
+            raise RuntimeError("connect timeout")
+        return REFUSAL if varcd == "refused" else data
+    monkeypatch.setattr(pipeline.ine, "fetch", fetch)
+    monkeypatch.setenv("IMOPT_INE_MODE", "auto")
+
+    frames, status = pipeline.ingest_ine(cfg, tmp_path, "d", pause=0)
+    assert set(frames) == set(keys)                              # o recusado usa o snapshot
+    assert status["refused"].startswith(pipeline.REFUSED) and "motivo do INE" in status["refused"]
+    out = pipeline.write_ine_status(status, tmp_path)
+    assert out["live"] is True and (out["n_ok"], out["n_refused"]) == (2, 1) and out["last_live"] == out["date"]
+
+    down.add("after")                                            # um por contactar: tenta-se outra vez mais tarde
+    _, status = pipeline.ingest_ine(cfg, tmp_path, "d", pause=0)
+    assert pipeline.ine_live(status)["live"] is False
+    only_refused = {"a": status["refused"]}
+    assert pipeline.ine_live(only_refused)["live"] is False      # tudo recusado: não é um build com dados do INE

@@ -358,6 +358,8 @@ no snapshot bruto do build de 2026-10-01 (ver `config/sources.yml`). Nenhum entr
 - **Estado das fontes** no topo do site: diz se todas as fontes vieram neste build; se o INE não respondeu,
   quantos indicadores usam os dados do último build que chegou ao INE e de que dia (`meta.json`:
   `ine_summary`, a partir de `data/clean/ine_status.json`). A lista dos que falharam abre ao clicar.
+  Um código que o INE **recusa** (responde "Sucesso: Falso", sem dados) usa também os dados anteriores, mas não conta
+  como falta de contacto: não repete o build, e aparece como aviso no workflow com o motivo dado pelo INE.
 - **Novas tentativas automáticas**: além do build semanal (segunda, 06:17 UTC), o workflow corre todos os
   dias às 10:47 e 16:47 UTC, mas só constrói e publica se o último build não chegou ao INE (o passo
   "Decidir se é preciso tentar outra vez" lê `ine_status.json` do branch `data`). Push e execução manual

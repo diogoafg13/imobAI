@@ -28,6 +28,24 @@ class AmbiguousDimensionError(RuntimeError):
     """Vários valores por (local, período) por causa de dimensões extra não filtradas."""
 
 
+class RefusedError(ValueError):
+    """O INE respondeu, mas sem dados para este código ("Sucesso: Falso"): não é falha de ligação."""
+
+
+def refusal_reason(payload: Any) -> str:
+    """O motivo que o INE dá em [{"Sucesso": {"Falso": [{"IndicadorCod": …, "Msg": …}]}}], sem os campos que só
+    repetem o pedido; se o formato for outro, o início da resposta."""
+    try:
+        items = payload[0]["Sucesso"]["Falso"]
+        reasons = [str(v) for it in items for k, v in it.items()
+                   if v and k not in ("IndicadorCod", "Lingua") and not k.startswith("Data")]
+        if reasons:
+            return "; ".join(dict.fromkeys(reasons))[:300]
+    except (KeyError, IndexError, TypeError, AttributeError):
+        pass
+    return str(payload)[:300]
+
+
 @dataclass(frozen=True)
 class Period:
     label: str      # forma normalizada: 2024, 2024Q3, 2024-03
@@ -112,7 +130,7 @@ def parse_response(payload: Any, varcd: str) -> pd.DataFrame:
     elif isinstance(payload, dict) and "Dados" in payload:
         block = payload
     if block is None:
-        raise ValueError(f"resposta INE sem 'Dados' para {varcd}: {str(payload)[:200]}")
+        raise RefusedError(f"resposta INE sem 'Dados' para {varcd}: {refusal_reason(payload)}")
 
     rows = []
     for raw_period, records in (block["Dados"] or {}).items():

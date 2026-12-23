@@ -29,6 +29,9 @@ def _write_parquet(df: pd.DataFrame, path: Path) -> None:
 
 
 # ---------------------------------------------------------------- ingestão
+REFUSED = "CACHE (INE recusou o código"
+
+
 def ingest_ine(cfg: dict, data_dir: Path, today: str, pause: float = 60.0) -> tuple[dict[str, pd.DataFrame], dict[str, str]]:
     frames: dict[str, pd.DataFrame] = {}
     status: dict[str, str] = {}
@@ -96,7 +99,9 @@ def ingest_ine(cfg: dict, data_dir: Path, today: str, pause: float = 60.0) -> tu
         cached = data_dir / "clean" / f"ine_{key}.parquet"
         if cached.exists() and not isinstance(e, ine.AmbiguousDimensionError):
             frames[key] = pd.read_parquet(cached)
-            status[key] = f"CACHE (INE indisponível, dados do último snapshot): {str(e)[:120]}"
+            # REFUSED: o INE respondeu mas não dá este código; repetir o build no mesmo dia não resolve (ver ine_live)
+            status[key] = (f"{REFUSED}, dados do último snapshot): {str(e)[:300]}" if isinstance(e, ine.RefusedError)
+                           else f"CACHE (INE indisponível, dados do último snapshot): {str(e)[:120]}")
             log.warning("indicador %s (%s): INE falhou, a usar snapshot anterior: %s", key, varcd, e)
             continue
         status[key] = f"ERRO: {e}"
@@ -494,11 +499,14 @@ def run(data_dir: str | Path | None = None, out_dir: str | Path | None = None, s
 
 
 def ine_live(status: dict) -> dict:
-    """Resumo do contacto com o INE neste build: ao vivo se pelo menos um indicador veio do INE e nenhum da cache."""
+    """Resumo do contacto com o INE neste build: ao vivo se pelo menos um indicador veio do INE e nenhum ficou por
+    contactar. Os que o INE recusou (respondeu, mas sem dados) não contam como falta de contacto: em dezembro de 2026
+    dois códigos recusados repetiam o build inteiro até duas vezes por dia e mostravam no site uma data errada."""
     vals = [str(v) for k, v in status.items() if k != "geo" and not str(v).startswith("sem código")]
     n_ok = sum(v.startswith("ok") for v in vals)
     n_cache = sum(v.startswith("CACHE") for v in vals)
-    return {"live": n_ok > 0 and n_cache == 0, "n_ok": n_ok, "n_cache": n_cache,
+    n_refused = sum(v.startswith(REFUSED) for v in vals)
+    return {"live": n_ok > 0 and n_cache == n_refused, "n_ok": n_ok, "n_cache": n_cache, "n_refused": n_refused,
             "n_error": sum(v.startswith("ERRO") for v in vals)}
 
 
