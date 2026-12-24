@@ -1,6 +1,6 @@
 /* Contas puras do painel (sem DOM): carregado antes do app.js e testado em Node (tests/js). Tudo o que muda por
    lei ou regra anual fica aqui, com o ano a que se refere (TAX_YEAR): ver o aviso no site e no build. */
-const TAX_YEAR = 2026;           // ano das tabelas de IMT/Imposto do Selo e das regras do Banco de Portugal abaixo
+const TAX_YEAR = 2027;           // ano das tabelas de IMT/Imposto do Selo e das regras do Banco de Portugal abaixo
 const taxTablesStale = (now = new Date()) => now.getFullYear() > TAX_YEAR;
 
 // Banco de Portugal (Recomendação macroprudencial, contratos avaliados desde 1/08/2026): prestação calculada com a
@@ -10,16 +10,17 @@ const taxTablesStale = (now = new Date()) => now.getFullYear() > TAX_YEAR;
 // ~36% do salário bruto (IRS e Segurança Social ~20%) e ~40% do rendimento após IRS (falta a Segurança Social, ~11%).
 const BDP = { dsti: 0.45, shock: 1.5, ltv: { hpp: 0.9, sec: 0.8 }, years: { young: 40, other: 35 } };
 const LIMIT = { wage: 0.36, irs: 0.40 };
-// IMT e Imposto do Selo na compra, 2026 (continente; OE 2026, Lei 73-A/2025: escalões +2%). [limite, taxa, parcela
-// a abater]; parcela null = taxa única sobre o valor. Jovens até 35 anos (1.ª habitação própria e permanente, não
-// dependentes): IMT e Imposto do Selo isentos até 330 539 €; até 660 982 € pagam só sobre o excesso.
-const IMT26 = {
-  hpp: [[106346, 0, 0], [145470, 0.02, 2126.92], [198347, 0.05, 6491.02], [330539, 0.07, 10457.96], [660982, 0.08, 13763.35], [1150853, 0.06, null], [Infinity, 0.075, null]],
-  sec: [[106346, 0.01, 0], [145470, 0.02, 1063.46], [198347, 0.05, 5427.56], [330539, 0.07, 9394.50], [633931, 0.08, 12699.89], [1150853, 0.06, null], [Infinity, 0.075, null]],
+// IMT e Imposto do Selo na compra, 2027 (continente; OE 2027, artigo 17.º do Código do IMT: escalões +2,3%, mesmas
+// taxas). [limite, taxa, parcela a abater]; parcela null = taxa única sobre o valor. As parcelas saem da continuidade
+// entre escalões e batem com as taxas médias da lei (ver tests/js). Jovens até 35 anos (1.ª habitação própria e
+// permanente, não dependentes): IMT e Imposto do Selo isentos até 338 141 €; até 676 185 € pagam só sobre o excesso.
+const IMT = {
+  hpp: [[108792, 0, 0], [148816, 0.02, 2175.84], [202909, 0.05, 6640.32], [338141, 0.07, 10698.50], [676185, 0.08, 14079.91], [1177323, 0.06, null], [Infinity, 0.075, null]],
+  sec: [[108792, 0.01, 0], [148816, 0.02, 1087.92], [202909, 0.05, 5552.40], [338141, 0.07, 9610.58], [648511, 0.08, 12991.99], [1177323, 0.06, null], [Infinity, 0.075, null]],
 };
-const YOUNG_FULL = 330539, YOUNG_PART = 660982, IS_BUY = 0.008, IS_LOAN = 0.006;
+const YOUNG_FULL = 338141, YOUNG_PART = 676185, IS_BUY = 0.008, IS_LOAN = 0.006;
 // Açores e Madeira: limites dos escalões 25% acima dos do continente (arredondados ao euro), mesmas taxas; as
-// parcelas a abater saem da continuidade entre escalões (para a habitação própria coincidem com as publicadas no
+// parcelas a abater saem da continuidade entre escalões (o mesmo cálculo com os escalões de 2026 dava as publicadas no
 // ofício circulado 40129/2026 da AT da Madeira, ver tests/js). Os limites do IMT Jovem sobem na mesma proporção.
 const RA = 1.25;
 function regional(table) {
@@ -34,13 +35,13 @@ function regional(table) {
   }
   return out;
 }
-IMT26.hpp_ra = regional(IMT26.hpp);
-IMT26.sec_ra = regional(IMT26.sec);
+IMT.hpp_ra = regional(IMT.hpp);
+IMT.sec_ra = regional(IMT.sec);
 const youngLim = (ra) => (ra ? [Math.round(YOUNG_FULL * RA), Math.round(YOUNG_PART * RA)] : [YOUNG_FULL, YOUNG_PART]);
 function imtOf(v, use, young, ra = false) {
   const [yf, yp] = youngLim(ra);
   if (use === 'hpp' && young && v <= yp) return v <= yf ? 0 : 0.08 * (v - yf);
-  const [, r, ded] = IMT26[(use === 'sec' ? 'sec' : 'hpp') + (ra ? '_ra' : '')].find(([lim]) => v <= lim);
+  const [, r, ded] = IMT[(use === 'sec' ? 'sec' : 'hpp') + (ra ? '_ra' : '')].find(([lim]) => v <= lim);
   return ded == null ? r * v : Math.max(0, r * v - ded);
 }
 function isBuyOf(v, use, young, ra = false) {
@@ -115,14 +116,17 @@ function shareAbove(m, annual) {
   return annual <= 32500 ? { v: tot + sh[5], exact: true } : { v: sh[5], exact: false };
 }
 
-// ---------- arrendar e investir (regras de 2026; ver TAX_YEAR)
+// ---------- arrendar e investir (ver TAX_YEAR)
 // Coeficiente de atualização das rendas para 2027 (INE, Aviso n.º 24199/2026/2, DR de 1/10/2026): o máximo que o
 // senhorio pode aplicar a uma renda em curso no ano seguinte, se o contrato não disser outra coisa.
 const RENT_COEF = { year: 2027, value: 1.0256 };
-// IRS sobre rendas de habitação (taxa autónoma): 25%; com contrato de 5 a 10 anos −10 p.p., de 10 ou mais −15 p.p.;
-// rendas até 2 300 €/mês: 10% até 31/12/2029 (Decreto-Lei 97/2026). Incide sobre a renda menos IMI, condomínio e
-// conservação; os juros do crédito não se deduzem.
-const IRS_RENT = { base: 0.25, cut5: 0.10, cut10: 0.15, moderate: 0.10, moderateMax: 2300, moderateUntil: 2029 };
+// IRS sobre rendas de habitação (taxa autónoma): 25%; com contrato de 5 a 10 anos −10 p.p., de 10 ou mais −15 p.p.
+// Incide sobre a renda menos IMI, condomínio e conservação; os juros do crédito não se deduzem.
+// As rendas até 2 300 €/mês pagavam 10% (Decreto-Lei 97/2026, até
+// 2029): o artigo 106.º, n.º 1, do OE 2027 acabou com essa taxa a partir de 1/1/2027. O Presidente vai pedir a
+// fiscalização dessa norma ao Tribunal Constitucional, e a AT ainda não disse se os contratos que já a tinham a mantêm:
+// a conta usa a taxa geral, que é a mais prudente.
+const IRS_RENT = { base: 0.25, cut5: 0.10, cut10: 0.15, moderate: 0.10, moderateMax: 2300, moderateUntil: 2026 };
 function irsRentRate(rentMonthly, contractYears = 1, year = TAX_YEAR) {
   if (rentMonthly <= IRS_RENT.moderateMax && year <= IRS_RENT.moderateUntil) return IRS_RENT.moderate;
   return IRS_RENT.base - (contractYears >= 10 ? IRS_RENT.cut10 : contractYears >= 5 ? IRS_RENT.cut5 : 0);
@@ -315,8 +319,8 @@ function holdOptions(o) {
 
 // Garantia pública para jovens (Decreto-Lei 44/2024, Portaria 236-A/2024): o Estado garante até 15% do valor da
 // transação, para o banco poder financiar até 100%; 18 a 35 anos, 1.ª habitação própria e permanente até 450 000 €,
-// rendimento até ao 8.º escalão do IRS, sem outra casa em nome próprio; contratos até 31/12/2026 (salvo prorrogação).
-const YOUNG_GUARANTEE = { share: 0.15, maxPrice: 450000, until: '2026-12-31', ageMax: 35 };
+// rendimento até ao 8.º escalão do IRS, sem outra casa em nome próprio; contratos até 31/12/2027 (Portaria 564/2026/1).
+const YOUNG_GUARANTEE = { share: 0.15, maxPrice: 450000, until: '2027-12-31', ageMax: 35 };
 // Primeira casa: com os apoios (IMT/IS jovem, garantia, prazo de 40 anos) e sem eles (entrada de 10%, 30 anos).
 // o = { price, savings, income, rate, closing, ra, guarantee (cumpre as condições), young (até 35 anos) }
 function youngPlan(o) {
@@ -557,7 +561,7 @@ function parseLL(txt) {
 }
 
 if (typeof module !== 'undefined') {
-  module.exports = { TAX_YEAR, taxTablesStale, BDP, LIMIT, IMT26, YOUNG_FULL, YOUNG_PART, IS_BUY, IS_LOAN, imtOf, isBuyOf, buyTaxes,
+  module.exports = { TAX_YEAR, taxTablesStale, BDP, LIMIT, IMT, YOUNG_FULL, YOUNG_PART, IS_BUY, IS_LOAN, regional, imtOf, isBuyOf, buyTaxes,
     islands, annuity, qOfMonth, serVal, qAdd, qIdx, at12, serGrowth, TAX_EDGES, shareAbove,
     RENT_COEF, IRS_RENT, irsRentRate, irr, invest, maxPrice, rankBy,
     schedule, LOAN_PLANS, loanPlans, LEASES, landlord, holdOptions, YOUNG_GUARANTEE, youngPlan, LAND_TAX, landResidual, parseLL,

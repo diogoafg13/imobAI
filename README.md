@@ -418,8 +418,8 @@ preço de mercado).
   usa a tipologia ou o concelho.
 
 **Acrescentos:**
-- **IMT e Imposto do Selo 2026** (continente; OE 2026, Lei 73-A/2025): habitação própria e permanente e 2.ª
-  habitação, IMT Jovem (até 35 anos: isento até 330 539 €, só sobre o excesso até 660 982 €; o mesmo para o Imposto
+- **IMT e Imposto do Selo 2027** (continente; OE 2027, artigo 17.º do Código do IMT): habitação própria e permanente e 2.ª
+  habitação, IMT Jovem (até 35 anos: isento até 338 141 €, só sobre o excesso até 676 185 €; o mesmo para o Imposto
   do Selo da compra), Imposto do Selo de 0,8% na compra e 0,6% no crédito. Na calculadora: impostos e dinheiro à
   cabeça (entrada + impostos). Nas regiões autónomas os escalões do IMT são diferentes (dito no texto).
 - **Regras do Banco de Portugal** (contratos avaliados desde 1/08/2026): prestação com a taxa +1,5 p.p. até 45% do
@@ -447,8 +447,8 @@ preço de mercado).
 - **Valores com prazo**: `TAX_YEAR` em `site/calc.js` diz o ano das tabelas de IMT/Imposto do Selo e das regras
   do Banco de Portugal. Num ano posterior, o site avisa na calculadora e o build deixa um aviso no resumo do
   workflow (sem parar o build). Atualizar com cada Orçamento do Estado.
-- **Açores e Madeira**: escalões do IMT 25% acima dos do continente, mesmas taxas (parcelas pela continuidade; os da
-  habitação própria conferem com o ofício circulado 40129/2026 da AT da Madeira); IMT Jovem até 413 174 €. A ficha
+- **Açores e Madeira**: escalões do IMT 25% acima dos do continente, mesmas taxas (parcelas pela continuidade; o
+  mesmo cálculo com os escalões de 2026 dá os do ofício circulado 40129/2026 da AT da Madeira); IMT Jovem até 422 676 €. A ficha
   de cada concelho das regiões autónomas usa estas tabelas.
 - **Workflow**: `actions/checkout@v5`, `actions/setup-python@v6`, `configure-pages@v6`, `upload-pages-artifact@v5` e `deploy-pages@v5` (Node 24; o Node 20 foi retirado dos runners) e
   `runs-on: ubuntu-24.04` fixo (o `ubuntu-latest` passa a Ubuntu 26 a 19/10/2026; mudar de propósito, depois de
@@ -463,8 +463,8 @@ preço de mercado).
   24199/2026/2).
 - **Separador Investir** (contas em `site/calc.js`, `invest`, com testes): dinheiro à cabeça (entrada, IMT e Imposto
   do Selo de 2.ª habitação, escritura), prestação, rendas menos meses vazios, IMI do concelho, condomínio, seguro,
-  manutenção, IRS sobre rendas pelas regras de 2026 (25%; −10/−15 p.p. com contratos de 5–10 / 10+ anos; 10% para
-  rendas até 2 300 €/mês até 2029, Decreto-Lei 97/2026; sobre a renda menos IMI, condomínio e conservação, sem
+  manutenção, IRS sobre rendas pelas regras de 2027 (25%; −10/−15 p.p. com contratos de 5–10 / 10+ anos; a taxa de
+  10% para rendas até 2 300 €/mês acabou com o OE 2027, artigo 106.º, n.º 1; sobre a renda menos IMI, condomínio e conservação, sem
   juros), venda no fim (custos, crédito em dívida, mais-valia: metade do ganho à taxa marginal, sem coeficientes de
   desvalorização — por excesso). Dá fluxo de caixa, rendibilidade bruta e líquida, TIR e uma tabela de sensibilidade
   (valorização × taxa). Avisa se a entrada fica abaixo dos 20% que o Banco de Portugal exige fora da habitação
@@ -501,8 +501,8 @@ Além do "Onde procurar casa", quatro guias curtos, com as contas em `site/calc.
   Euribor −1, igual ou +2 p.p.; a variável muda a partir da 1.ª revisão, as mistas passam à variável de hoje + a
   variação no fim dos anos fixos. Para cada opção, quanto teria de subir a Euribor, em média, para compensar face à
   variável. Taxas por omissão: médias dos créditos novos por prazo de fixação (BCE); dá para escrever as propostas.
-- **Senhorio** (`landlord`): líquido por duração do contrato (até 4, 5 a 9, 10 ou mais anos) com o IRS de 2026
-  (10% até 2029 em rendas até 2300 €/mês, DL 97/2026), comparação com englobar à taxa marginal, coeficiente de
+- **Senhorio** (`landlord`): líquido por duração do contrato (até 4, 5 a 9, 10 ou mais anos) com o IRS de 2027
+  (sem a taxa de 10% das rendas até 2300 €/mês, que acabou com o OE 2027), comparação com englobar à taxa marginal, coeficiente de
   atualização de 2027, posição da renda face aos quartis do concelho.
 - **Inquilino**: renda pedida face à mediana e aos quartis (INE), peso no rendimento, subida máxima legal, e freguesias
   e concelhos até X km com mediana pelo menos 10% mais baixa.
@@ -511,9 +511,9 @@ Além do "Onde procurar casa", quatro guias curtos, com as contas em `site/calc.
   escolhida), com uma tabela por valorização da casa.
 
 - **Primeira casa até aos 35** (`youngPlan`): com e sem apoios — isenção de IMT e Imposto do Selo da compra (até
-  330 539 €, parcial até 660 982 €), garantia pública do Estado (Decreto-Lei 44/2024, Portaria 236-A/2024: até 15%
+  338 141 €, parcial até 676 185 €), garantia pública do Estado (Decreto-Lei 44/2024, Portaria 236-A/2024: até 15%
   do valor, primeira habitação própria até 450 000 €, rendimento até ao 8.º escalão do IRS, sem outra casa; contratos
-  até 31/12/2026 salvo prorrogação) e prazo de 40 anos; dinheiro à cabeça, prestação e teste do Banco de Portugal.
+  até 31/12/2027, Portaria 564/2026/1) e prazo de 40 anos; dinheiro à cabeça, prestação e teste do Banco de Portugal.
 - **Ligações para partilhar**: cada guia tem "Copiar ligação"; os valores vão no próprio endereço (`#guia?g=…&d=…`,
   JSON em base64), sem servidor. Quem abre a ligação vê o mesmo resultado.
 
