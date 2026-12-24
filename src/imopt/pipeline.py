@@ -104,12 +104,25 @@ def ingest_ine(cfg: dict, data_dir: Path, today: str, pause: float = 60.0) -> tu
                 if isinstance(e, RuntimeError):      # falha de rede (ine.fetch esgotou as tentativas)
                     streak += 1
 
+    def saved(key: str, spec: dict) -> bool:
+        """Censos (`static`): só mudam com o censo seguinte, por isso o que já está guardado não se volta a pedir. Para
+        pedir outra vez, apagar o parquet de data/clean (no branch `data`)."""
+        path = data_dir / "clean" / f"ine_{key}.parquet"
+        if not spec.get("static") or not path.exists():
+            return False
+        df = pd.read_parquet(path)
+        if df.empty:
+            return False
+        frames[key] = df
+        status[key] = f"ok (cache: {len(df)} linhas de {df['period'].max()}, que não mudam)"
+        return True
+
     keys = []
     for key, spec in cfg["ine"]["indicators"].items():
-        if spec.get("varcd"):
-            keys.append(key)
-        else:
+        if not spec.get("varcd"):
             status[key] = "sem código (config)"
+        elif not saved(key, spec):
+            keys.append(key)
     run_pass(keys)
     retry = [k for k, e in errors.items() if not isinstance(e, ine.AmbiguousDimensionError)]
     if mode == "auto" and retry:

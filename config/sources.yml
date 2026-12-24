@@ -252,6 +252,7 @@ ine:
     # Censos 2021 (0012502): geocod de 4 dígitos = concelho (DICO), 6 = freguesia. dim_3 = forma de ocupação
     # (1 habitual, 2 secundária, 3 vago para venda/arrendamento, 4 vago por outros motivos, T total);
     # dim_4 = tipo de edifício, dim_5 = n.º de alojamentos no edifício (ambos T = Total).
+    # `static`: com uma cópia guardada em data/clean, não se volta a pedir ao INE (os Censos não mudam).
     # api_Dim1: desde dezembro de 2026 o INE recusa este código com todos os períodos ("excede o limite de linhas";
     # pede períodos individuais). S7A2021 = o único período, segundo o catálogo do INE.
     census_total:

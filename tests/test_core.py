@@ -296,6 +296,33 @@ def test_ine_live_summary_drives_workflow_retries(tmp_path):
     assert json.loads((tmp_path / "clean" / "ine_status.json").read_text())["live"] is False
 
 
+def test_static_series_are_asked_for_only_once(tmp_path, monkeypatch):
+    """Censos 2021: com uma cópia guardada não se pede ao INE; sem ela (ou vazia), pede-se."""
+    from imopt import pipeline
+    clean = tmp_path / "clean"
+    clean.mkdir()
+    cfg = {"ine": {"base_url": "http://x", "indicators": {
+        "census": {"varcd": "0012502", "optional": True, "static": True},
+        "price": {"varcd": "0012234", "optional": True}}}}
+    pd.DataFrame({"period": ["2021"], "value": [5970677.0]}).to_parquet(clean / "ine_census.parquet")
+    pd.DataFrame({"period": ["2026Q2"], "value": [1.0]}).to_parquet(clean / "ine_price.parquet")
+    asked = []
+
+    def refuse(base, varcd, *a, **k):
+        asked.append(varcd)
+        raise RuntimeError("timeout")
+    monkeypatch.setattr(pipeline.ine, "fetch", refuse)
+    frames, status = pipeline.ingest_ine(cfg, tmp_path, "d")
+    assert asked == ["0012234"]
+    assert frames["census"]["value"].iloc[0] == 5970677.0 and status["census"].startswith("ok (cache: 1 linhas de 2021")
+    # um build que não chegou ao INE continua a contar como tal, e é repetido
+    assert pipeline.ine_live(status)["live"] is False
+    asked.clear()
+    pd.DataFrame({"period": [], "value": []}).to_parquet(clean / "ine_census.parquet")
+    pipeline.ingest_ine(cfg, tmp_path, "d")
+    assert "0012502" in asked
+
+
 REFUSAL = [{"Sucesso": {"Falso": [{"IndicadorCod": "0012502", "Lingua": "PT", "DataExtracao": "2026-12-22",
                                    "Msg": "motivo do INE"}]}}]
 
