@@ -1,13 +1,10 @@
 {
- "date": "20261223",
+ "date": "20261228",
  "ine": {
   "sales_price_annual": "sem código (config)",
   "building_permits": "sem código (config)",
   "completed_dwellings": "sem código (config)",
-  "sales_price_12m": "ok (25137 linhas, 2026Q2) [dim_3=H1 'Total']",
-  "sales_price_new": "ok (25137 linhas, 2026Q2) [dim_3=H11 'Novos']",
   "sales_price_existing": "ok (25137 linhas, 2026Q2) [dim_3=H12 'Existentes']",
-  "sales_price_domestic": "ok (25137 linhas, 2026Q2) [dim_3=1 'Território nacional']",
   "sales_price_foreign": "ok (25137 linhas, 2026Q2) [dim_3=2 'Estrangeiro']",
   "sales_price_households": "ok (25137 linhas, 2026Q2) [dim_3=S1400000 'Famílias']",
   "sales_price_companies": "ok (25137 linhas, 2026Q2) [dim_3=S3000000 'Restantes setores institucionais']",
@@ -22,7 +19,6 @@
   "rent_parish": "ok (3828 linhas, 2025)",
   "lic_dwellings": "ok (171554 linhas, 2025) [dim_3=T 'Total']",
   "rent_contracts": "ok (3828 linhas, 2025)",
-  "hpi": "ok (71 linhas, 2026Q3) [dim_3=H1 'Total']",
   "bank_valuation": "ok (65930 linhas, 2026-10) [dim_3=T 'Total']",
   "valuation_count": "ok (65930 linhas, 2026-10) [dim_3=T 'Total']",
   "valuation_count_apartments": "ok (65930 linhas, 2026-10) [dim_3=1 'Apartamentos']",
@@ -64,10 +60,14 @@
   "migration_balance": "ok (1735 linhas, 2025)",
   "tourism_nights": "ok (5160 linhas, 2025) [dim_3=T 'Total']",
   "housing_credit_pc": "ok (1041 linhas, 2024)",
+  "sales_price_12m": "ok (25137 linhas, 2026Q2) [dim_3=H1 'Total']",
+  "sales_price_new": "ok (25137 linhas, 2026Q2) [dim_3=H11 'Novos']",
+  "sales_price_domestic": "ok (25137 linhas, 2026Q2) [dim_3=1 'Território nacional']",
+  "hpi": "ok (71 linhas, 2026Q3) [dim_3=H1 'Total']",
   "census_total": "CACHE (INE recusou o código, dados do último snapshot): resposta INE sem 'Dados' para 0012502: O indicador seleccionado excede o limite de linhas definido por defeito.Deverá ser extraído com o recurso a períodos temporais individuais.Para mais informações deverá consultar o manual da API, disponível no Portal do INE.; 7",
   "census_secondary": "CACHE (INE recusou o código, dados do último snapshot): resposta INE sem 'Dados' para 0012502: O indicador seleccionado excede o limite de linhas definido por defeito.Deverá ser extraído com o recurso a períodos temporais individuais.Para mais informações deverá consultar o manual da API, disponível no Portal do INE.; 7",
-  "census_vacant_market": "CACHE (INE recusou o código, dados do último snapshot): resposta INE sem 'Dados' para 0012502: O indicador seleccionado excede o limite de linhas definido por defeito.Deverá ser extraído com o recurso a períodos temporais individuais.Para mais informações deverá consultar o manual da API, disponível no Portal do INE.; 7",
-  "census_vacant_other": "CACHE (INE recusou o código, dados do último snapshot): resposta INE sem 'Dados' para 0012502: O indicador seleccionado excede o limite de linhas definido por defeito.Deverá ser extraído com o recurso a períodos temporais individuais.Para mais informações deverá consultar o manual da API, disponível no Portal do INE.; 7"
+  "census_vacant_market": "CACHE (INE indisponível, dados do último snapshot): falha a obter 0012502 do INE: 503 Server Error: Service Unavailable for url: https://www.ine.pt/ine/json_indicador/pindi",
+  "census_vacant_other": "CACHE (INE indisponível, dados do último snapshot): falha a obter 0012502 do INE: 503 Server Error: Service Unavailable for url: https://www.ine.pt/ine/json_indicador/pindi"
  },
  "macro": {
   "euribor_3m": "ok (395 pontos, 2026-11)",
