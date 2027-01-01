@@ -1,7 +1,7 @@
 (() => {
 'use strict';
 // o fim da taxa de 10% (OE 2027, artigo 106.º, n.º 1), dito onde se faz a conta do IRS das rendas
-const MODERATE_ENDED = 'A taxa de 10% para rendas até 2 300 €/mês acabou com o Orçamento de 2027. A norma vai ser fiscalizada pelo Tribunal Constitucional, e falta saber se os contratos que já tinham essa taxa a mantêm: confirma nas Finanças.';
+const MODERATE_ENDED = 'O Orçamento de 2027 acabou com a taxa de 10% para rendas até 2 300 €/mês, e por isso a conta usa a taxa geral. Ainda pode mudar: o Governo disse que mantinha os 10% e o Presidente pediu ao Tribunal Constitucional que avalie a norma. Falta também saber se os contratos que já tinham essa taxa a mantêm: confirma nas Finanças.';
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();

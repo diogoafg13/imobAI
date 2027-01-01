@@ -10,13 +10,15 @@ const taxTablesStale = (now = new Date()) => now.getFullYear() > TAX_YEAR;
 // ~36% do salário bruto (IRS e Segurança Social ~20%) e ~40% do rendimento após IRS (falta a Segurança Social, ~11%).
 const BDP = { dsti: 0.45, shock: 1.5, ltv: { hpp: 0.9, sec: 0.8 }, years: { young: 40, other: 35 } };
 const LIMIT = { wage: 0.36, irs: 0.40 };
-// IMT e Imposto do Selo na compra, 2027 (continente; OE 2027, artigo 17.º do Código do IMT: escalões +2,3%, mesmas
+// IMT e Imposto do Selo na compra, 2027 (continente; OE 2027, Lei 71-D/2026, artigo 110.º: escalões +2,3%, mesmas
 // taxas). [limite, taxa, parcela a abater]; parcela null = taxa única sobre o valor. As parcelas saem da continuidade
 // entre escalões e batem com as taxas médias da lei (ver tests/js). Jovens até 35 anos (1.ª habitação própria e
 // permanente, não dependentes): IMT e Imposto do Selo isentos até 338 141 €; até 676 185 € pagam só sobre o excesso.
+// Na 2.ª habitação, o Parlamento levou o escalão dos 8% até 676 185 € (a proposta dizia 648 511 €): acima desse valor,
+// a taxa única de 6% dá um pouco menos de imposto. É o que está na lei.
 const IMT = {
   hpp: [[108792, 0, 0], [148816, 0.02, 2175.84], [202909, 0.05, 6640.32], [338141, 0.07, 10698.50], [676185, 0.08, 14079.91], [1177323, 0.06, null], [Infinity, 0.075, null]],
-  sec: [[108792, 0.01, 0], [148816, 0.02, 1087.92], [202909, 0.05, 5552.40], [338141, 0.07, 9610.58], [648511, 0.08, 12991.99], [1177323, 0.06, null], [Infinity, 0.075, null]],
+  sec: [[108792, 0.01, 0], [148816, 0.02, 1087.92], [202909, 0.05, 5552.40], [338141, 0.07, 9610.58], [676185, 0.08, 12991.99], [1177323, 0.06, null], [Infinity, 0.075, null]],
 };
 const YOUNG_FULL = 338141, YOUNG_PART = 676185, IS_BUY = 0.008, IS_LOAN = 0.006;
 // Açores e Madeira: limites dos escalões 25% acima dos do continente (arredondados ao euro), mesmas taxas; as
@@ -123,9 +125,9 @@ const RENT_COEF = { year: 2027, value: 1.0256 };
 // IRS sobre rendas de habitação (taxa autónoma): 25%; com contrato de 5 a 10 anos −10 p.p., de 10 ou mais −15 p.p.
 // Incide sobre a renda menos IMI, condomínio e conservação; os juros do crédito não se deduzem.
 // As rendas até 2 300 €/mês pagavam 10% (Decreto-Lei 97/2026, até
-// 2029): o artigo 106.º, n.º 1, do OE 2027 acabou com essa taxa a partir de 1/1/2027. O Presidente vai pedir a
-// fiscalização dessa norma ao Tribunal Constitucional, e a AT ainda não disse se os contratos que já a tinham a mantêm:
-// a conta usa a taxa geral, que é a mais prudente.
+// 2029): o artigo 106.º, n.º 1, do OE 2027 acabou com essa taxa a partir de 1/1/2027. O Presidente pediu a
+// fiscalização dessa norma ao Tribunal Constitucional (o pedido não a suspende), o Governo disse em novembro que mantinha
+// a taxa, e a AT ainda não disse se os contratos que já a tinham a mantêm: a conta usa a taxa geral, a mais prudente.
 const IRS_RENT = { base: 0.25, cut5: 0.10, cut10: 0.15, moderate: 0.10, moderateMax: 2300, moderateUntil: 2026 };
 function irsRentRate(rentMonthly, contractYears = 1, year = TAX_YEAR) {
   if (rentMonthly <= IRS_RENT.moderateMax && year <= IRS_RENT.moderateUntil) return IRS_RENT.moderate;

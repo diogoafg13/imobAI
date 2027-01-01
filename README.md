@@ -418,7 +418,7 @@ preço de mercado).
   usa a tipologia ou o concelho.
 
 **Acrescentos:**
-- **IMT e Imposto do Selo 2027** (continente; OE 2027, artigo 17.º do Código do IMT): habitação própria e permanente e 2.ª
+- **IMT e Imposto do Selo 2027** (continente; OE 2027, Lei 71-D/2026, artigo 110.º): habitação própria e permanente e 2.ª
   habitação, IMT Jovem (até 35 anos: isento até 338 141 €, só sobre o excesso até 676 185 €; o mesmo para o Imposto
   do Selo da compra), Imposto do Selo de 0,8% na compra e 0,6% no crédito. Na calculadora: impostos e dinheiro à
   cabeça (entrada + impostos). Nas regiões autónomas os escalões do IMT são diferentes (dito no texto).

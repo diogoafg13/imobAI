@@ -40,6 +40,8 @@ test('IMT 2027: sem saltos entre escalões com parcela a abater (o salto para a 
 
 test('IMT 2027 2.ª habitação e IMT Jovem', () => {
   near(c.imtOf(250000, 'sec', false), 7889.42);
+  near(c.imtOf(660000, 'sec', false), 39808.01);      // 8% até 676 185 € (Lei 71-D/2026), não até 648 511 €
+  near(c.imtOf(676186, 'sec', false), 40571.16);      // acima, taxa única de 6%
   near(c.imtOf(338141, 'hpp', true), 0);
   near(c.imtOf(400000, 'hpp', true), 0.08 * (400000 - c.YOUNG_FULL));
   near(c.imtOf(700000, 'hpp', true), c.imtOf(700000, 'hpp', false));   // acima de 676 185 € paga como os outros
