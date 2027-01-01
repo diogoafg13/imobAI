@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22",
+"updated": "2027-01-01",
 "complete": true,
 "scanned": [],
 "items": [
@@ -7208,7 +7208,7 @@
 "title": "Praticantes inscritos (N.º) em federações desportivas",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Instituto Português do Desporto e Juventude"
 },
 {
@@ -7280,7 +7280,7 @@
 "title": "Clubes (N.º)",
 "geo": "Distrito",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Instituto Português do Desporto e Juventude"
 },
 {
@@ -7288,7 +7288,7 @@
 "title": "Praticantes inscritos (N.º) em federações desportivas",
 "geo": "Distrito",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Instituto Português do Desporto e Juventude"
 },
 {
@@ -67000,7 +67000,7 @@
 "title": "Cobertura vacinal a indivíduos que completam 6 anos de idade (2017 - %)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Direção-Geral da Saúde"
 },
 {
@@ -67016,7 +67016,7 @@
 "title": "Cobertura vacinal a indivíduos que completam 1 ano de idade (2017 - %)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Direção-Geral da Saúde"
 },
 {
@@ -67024,7 +67024,7 @@
 "title": "Cobertura vacinal a indivíduos que completam 2 anos de idade (2017 - %)",
 "geo": "NUTS II",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Direção-Geral da Saúde"
 },
 {
@@ -67344,7 +67344,7 @@
 "title": "Saldo das Administrações Públicas no ano terminado no trimestre (% do PIB)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Contas nacionais trimestrais"
 },
 {
@@ -67432,7 +67432,7 @@
 "title": "Dormidas (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -67464,7 +67464,7 @@
 "title": "Hóspedes (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -67472,7 +67472,7 @@
 "title": "Proveitos totais (€) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -67480,7 +67480,7 @@
 "title": "Proveitos de aposento (€) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -71952,7 +71952,7 @@
 "title": "Dormidas (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -71960,7 +71960,7 @@
 "title": "Hóspedes (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -78288,7 +78288,7 @@
 "title": "Clubes inscritos (N.º) em federações desportivas",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Instituto Português do Desporto e Juventude"
 },
 {
@@ -83656,7 +83656,7 @@
 "title": "Índice de volume de negócios no comércio - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83664,7 +83664,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83672,7 +83672,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83680,7 +83680,7 @@
 "title": "Índice de volume de negócios no comércio - bruto deflacionado (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83688,7 +83688,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário deflacionado (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83696,7 +83696,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade deflacionado (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83704,7 +83704,7 @@
 "title": "Índice de remunerações no comércio - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83712,7 +83712,7 @@
 "title": "Índice de emprego no comércio - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83720,7 +83720,7 @@
 "title": "Índice de horas trabalhadas no comércio - bruto (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83728,7 +83728,7 @@
 "title": "Índice de horas trabalhadas no comércio - ajustado de efeitos de calendário (Taxa de variação mensal - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83736,7 +83736,7 @@
 "title": "Índice de volume de negócios no comércio - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83744,7 +83744,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83752,7 +83752,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83760,7 +83760,7 @@
 "title": "Índice de volume de negócios no comércio - bruto deflacionado (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83768,7 +83768,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário deflacionado (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83776,7 +83776,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade deflacionado (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83784,7 +83784,7 @@
 "title": "Índice de remunerações no comércio - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83792,7 +83792,7 @@
 "title": "Índice de emprego no comércio - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83800,7 +83800,7 @@
 "title": "Índice de horas trabalhadas no comércio - bruto (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83808,7 +83808,7 @@
 "title": "Índice de horas trabalhadas no comércio - ajustado de efeitos de calendário (Taxa de variação homóloga - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83816,7 +83816,7 @@
 "title": "Índice de volume de negócios no comércio - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83824,7 +83824,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83832,7 +83832,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83840,7 +83840,7 @@
 "title": "Índice de volume de negócios no comércio - bruto deflacionado (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83848,7 +83848,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário deflacionado (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83856,7 +83856,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade deflacionado (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83864,7 +83864,7 @@
 "title": "Índice de remunerações no comércio - bruto (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83872,7 +83872,7 @@
 "title": "Índice de emprego no comércio - bruto (Taxa de variação média anual - Base 2021 %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83880,7 +83880,7 @@
 "title": "Índice de horas trabalhadas no comércio - bruto (Taxa de variação média anual - Base 2021 %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83888,7 +83888,7 @@
 "title": "Índice de horas trabalhadas no comércio - ajustado de efeitos de calendário (Taxa de variação média anual - Base 2021 - %)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83896,7 +83896,7 @@
 "title": "Índice de volume de negócios no comércio - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83904,7 +83904,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83912,7 +83912,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83920,7 +83920,7 @@
 "title": "Índice de volume de negócios no comércio - bruto deflacionado (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83928,7 +83928,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário deflacionado (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83936,7 +83936,7 @@
 "title": "Índice de volume de negócios no comércio - ajustado de efeitos de calendário e de sazonalidade deflacionado (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83944,7 +83944,7 @@
 "title": "Índice de remunerações no comércio - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83952,7 +83952,7 @@
 "title": "Índice de emprego no comércio - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83960,7 +83960,7 @@
 "title": "Índice de horas trabalhadas no comércio - bruto (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -83968,7 +83968,7 @@
 "title": "Índice de horas trabalhadas no comércio - ajustado de efeitos de calendário (Base - 2021)",
 "geo": "Portugal",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Índices de volume de negócios e emprego (Base 2021)"
 },
 {
@@ -84344,7 +84344,7 @@
 "title": "Proveitos totais (€) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -84352,7 +84352,7 @@
 "title": "Proveitos de aposento (€) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -84360,7 +84360,7 @@
 "title": "Dormidas (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -84368,7 +84368,7 @@
 "title": "Hóspedes (N.º) nos estabelecimentos de alojamento turístico",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos"
 },
 {
@@ -85576,7 +85576,7 @@
 "title": "Constituição de pessoas coletivas e entidades equiparadas (N.º)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "DGPJ - Direção Geral da Política da Justiça, Constituição e dissolução de pessoas coletivas e entidades equiparadas"
 },
 {
@@ -85584,7 +85584,7 @@
 "title": "Dissolução de pessoas coletivas e entidades equiparadas (N.º)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "DGPJ - Direção Geral da Política da Justiça, Constituição e dissolução de pessoas coletivas e entidades equiparadas"
 },
 {
@@ -85600,7 +85600,7 @@
 "title": "Avaliações bancárias de alojamentos familiares nos últimos 3 meses",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à avaliação bancária na habitação"
 },
 {
@@ -85608,7 +85608,7 @@
 "title": "Valor mediano de avaliação bancária (€/ m²)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à avaliação bancária na habitação"
 },
 {
@@ -85616,7 +85616,7 @@
 "title": "Valor mediano de avaliação bancária (Taxa de variação mensal - %)",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à avaliação bancária na habitação"
 },
 {
@@ -85624,7 +85624,7 @@
 "title": "Valor mediano de avaliação bancária (Taxa de variação homóloga - %)",
 "geo": "NUTS II",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "INE, Inquérito à avaliação bancária na habitação"
 },
 {
@@ -85632,7 +85632,7 @@
 "title": "Sessões de cinema (Metodologia 2006 - N.º)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Instituto do Cinema e Audiovisual"
 },
 {
@@ -85640,7 +85640,7 @@
 "title": "Espectadores de cinema (Metodologia 2006 - N.º)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Instituto do Cinema e Audiovisual"
 },
 {
@@ -85648,7 +85648,7 @@
 "title": "Receitas de cinema (Metodologia 2006 - €)",
 "geo": "NUTS III",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "Instituto do Cinema e Audiovisual"
 },
 {
@@ -88433,7 +88433,7 @@
 "geo": "Município",
 "periodicity": "Anual",
 "last": "7A2025_3",
-"source": "Direção-Geral de Estatísticas da Educação e Ciência"
+"source": "Direção-Geral de Estatísticas da Educação e Ciência. Secretaria Regional de Educação, Ciência e Tecnologia - Observatório de Educação da Região Autónoma da Madeira"
 },
 {
 "varcd": "0012612",
@@ -88441,7 +88441,7 @@
 "geo": "Município",
 "periodicity": "Anual",
 "last": "7A2025_3",
-"source": "Direção-Geral de Estatísticas da Educação e Ciência"
+"source": "Direção-Geral de Estatísticas da Educação e Ciência. Secretaria Regional de Educação, Ciência e Tecnologia - Observatório de Educação da Região Autónoma da Madeira"
 },
 {
 "varcd": "0012613",
@@ -89776,7 +89776,7 @@
 "title": "Transações (N.º) de alojamentos familiares",
 "geo": "NUTS II",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Índice de preços da habitação"
 },
 {
@@ -89784,7 +89784,7 @@
 "title": "Transações (€) de alojamentos familiares",
 "geo": "NUTS II",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Índice de preços da habitação"
 },
 {
@@ -94176,7 +94176,7 @@
 "title": "Proporção quinquenal de nados-vivos de mães adolescentes (%)",
 "geo": "Município",
 "periodicity": "Anual",
-"last": "S11A20202024",
+"last": "S11A20212025",
 "source": "INE, Nados-vivos"
 },
 {
@@ -100912,7 +100912,7 @@
 "title": "Transações (Taxa de variação trimestral (número) - %) de alojamentos familiares",
 "geo": "NUTS II",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Índice de preços da habitação"
 },
 {
@@ -100920,7 +100920,7 @@
 "title": "Transações (Taxa de variação homóloga (número) - %) de alojamentos familiares",
 "geo": "NUTS II",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Índice de preços da habitação"
 },
 {
@@ -100928,7 +100928,7 @@
 "title": "Transações (Taxa de variação trimestral (valor) - %) de alojamentos familiares",
 "geo": "NUTS II",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Índice de preços da habitação"
 },
 {
@@ -100936,7 +100936,7 @@
 "title": "Transações (Taxa de variação homóloga (valor) - %) de alojamentos familiares",
 "geo": "NUTS II",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Índice de preços da habitação"
 },
 {
@@ -101080,7 +101080,7 @@
 "title": "Constituição de pessoas coletivas e entidades equiparadas (N.º)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "DGPJ - Direção Geral da Política da Justiça, Constituição e dissolução de pessoas coletivas e entidades equiparadas"
 },
 {
@@ -101088,7 +101088,7 @@
 "title": "Dissolução de pessoas coletivas e entidades equiparadas (N.º)",
 "geo": "Município",
 "periodicity": "Mensal",
-"last": "S3A202610",
+"last": "S3A202611",
 "source": "DGPJ - Direção Geral da Política da Justiça, Constituição e dissolução de pessoas coletivas e entidades equiparadas"
 },
 {
@@ -101096,7 +101096,7 @@
 "title": "Treinadores inscritos (N.º) em federações desportivas",
 "geo": "Distrito",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Instituto Português do Desporto e Juventude"
 },
 {
@@ -101104,7 +101104,7 @@
 "title": "Treinadores inscritos (N.º) em federações desportivas",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Instituto Português do Desporto e Juventude"
 },
 {
@@ -101112,7 +101112,7 @@
 "title": "Árbitros inscritos (N.º) em federações desportivas",
 "geo": "Distrito",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Instituto Português do Desporto e Juventude"
 },
 {
@@ -101120,7 +101120,7 @@
 "title": "Árbitros inscritos (N.º) em federações desportivas",
 "geo": "Portugal",
 "periodicity": "Anual",
-"last": "S7A2024",
+"last": "S7A2025",
 "source": "Instituto Português do Desporto e Juventude"
 },
 {
@@ -104216,7 +104216,7 @@
 "title": "Índice de preços da habitação (Base - 2025)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Índice de preços da habitação"
 },
 {
@@ -104224,7 +104224,7 @@
 "title": "Índice de preços da habitação (Taxa de variação trimestral - Base 2025 - %)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Índice de preços da habitação"
 },
 {
@@ -104232,7 +104232,7 @@
 "title": "Índice de preços da habitação (Taxa de variação homóloga - Base 2025 - %)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Índice de preços da habitação"
 },
 {
@@ -104240,7 +104240,7 @@
 "title": "Índice de preços da habitação (Taxa de variação média - Base 2025 - %)",
 "geo": "Portugal",
 "periodicity": "Trimestral",
-"last": "S5A20262",
+"last": "S5A20263",
 "source": "INE, Índice de preços da habitação"
 },
 {
